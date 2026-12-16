@@ -8,11 +8,13 @@ description: "Effort allocation, ROI and residual income, and a worked materials
 ## Required route and preparation
 
 Read through **Design a report around a decision**, including calculations. Week 12 questions 1–3 are due before Tuesday April 6, 4–5 before Thursday April 8. Read Holmstrom–Milgrom (1991), **Introduction, printed pp. 24–26**, and the short CFPB excerpt specified in Canvas. Drills **1–2 and 5–6** are due Sunday April 11, 2027, 11:59 p.m. Eastern. Labor-variance drills 3–4, EVA drill 7 and the final extension are optional. This chapter is in Quiz 4. No separate performance-evaluation report is submitted.
+
+The worked two-task plans, investment project and base materials variances below are retrieval for the April 6 and April 8 classes. The class changes the conditions; those changes are not worked here.
 :::
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 12 company prompt](../appendices/a04-tesla-rivian.qmd#company-c12) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Company connection: Wells Fargo's enforcement record"}
+On April 6 the class applies this chapter's incentive mechanism to the documented 2016 Wells Fargo enforcement action described below. Write your own diagnosis first. An optional constructed EV service-center prompt remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c12).
 :::
 <!-- company-context-end -->
 
@@ -39,15 +41,40 @@ Reducing the sale-only bonus from $5 to $1 leaves pay at **6 versus 10**, so it 
 
 In September 2016 the CFPB reported unauthorized account practices at Wells Fargo and linked them to sales goals and compensation incentives. The action required refunds and a $100 million CFPB penalty; contemporaneous combined fines from the CFPB, OCC and Los Angeles totaled $185 million. These are historical enforcement findings, not a controlled comparison of incentive systems. [CFPB action summary](https://www.consumerfinance.gov/enforcement/actions/wells-fargo-bank-2016/) and [September 8, 2016 remarks](https://www.consumerfinance.gov/archive/newsroom/prepared-remarks-richard-cordray-director-consumer-financial-protection-bureau-wells-fargo-enforcement-action-press-call/).
 
-Identify the rewarded measure, the customer outcome it could miss, behavior that changes the measure, and controls that could detect it. Reducing pressure on account counts, checking customer authorization independently and protecting escalation channels address different parts of the problem. Evaluate the benefit and cost of each. Do not assert that a particular reform would certainly have prevented every violation.
+Separate three kinds of claim as you read: a documented fact from the enforcement record, a plausible incentive mechanism, and the evidence a causal claim would still need. Then diagnose the problem in your own words:
 
-In class, write your diagnosis **and two proposed reforms before AI**. Then critique an AI answer or a supplied printed answer. Credit a sound answer when it is sound. Better measurement is not automatically inconsistent with multitasking theory.
+- What measure was rewarded?
+- What customer outcome could that measure miss?
+- What behavior could raise the measure without serving the customer?
+
+In class, write your diagnosis **and two proposed reforms** before you see either critique route, the supplied printed answer or an optional AI answer. Then test each reform against four criteria:
+
+| Criterion | Question to ask of your reform |
+|---|---|
+| Measure | Which rewarded number does it change, and how? |
+| Omitted outcome | Which customer outcome does it now capture or protect? |
+| Cost | Who bears the cost of collecting, verifying or acting on it? |
+| Evidence | What evidence would show whether it worked, and what would it still miss? |
+
+Do not assert that a particular reform would certainly have prevented every violation. Credit a sound critique when it is sound. Better measurement is not automatically inconsistent with multitasking theory.
 
 ## ROI and residual income use a specified accounting basis
 
 For required cases, taxes are ignored, operating profit and average operating assets are supplied, and the required return is on that same stated basis:
 
-$$ROI=\frac{Operating\ profit}{Average\ operating\ assets};\qquad RI=Operating\ profit-r(Average\ operating\ assets).$$
+$$ROI=\frac{Operating\ profit}{Average\ operating\ assets};$$
+
+$$RI=Operating\ profit-r(Average\ operating\ assets).$$
+
+Each measure pairs a numerator with a capital base. Match them before comparing managers:
+
+| Measure | Numerator | Capital base | Unit |
+|---|---|---|---|
+| Return on equity (ROE) | Net income | Average equity | Rate |
+| Operating ROI | Operating profit | Average operating assets | Rate |
+| Residual income (RI) | Operating profit | A charge of r × the same average operating assets, subtracted | Dollars |
+
+Net income is measured after interest, and equity is what remains after debt, so ROE also reflects how the unit was financed. Operating ROI and RI use the operating base, before financing. Before ranking two managers on any of these, ask who chose each part of the numerator and the base.
 
 A division earns $40 million on average operating assets of $200 million. The supplied capital charge is 10%. ROI is **20%** and RI is **20 million**. A project adds profit $7 million and average operating assets $50 million. Its accounting return is **14%**. After acceptance, division ROI becomes 47/250 = **18.8%**; RI becomes 47−.10(250) = **22 million**.
 
@@ -59,7 +86,7 @@ RI is in dollars and ROI is a rate. A large division can earn more RI with a low
 
 ## A materials-variance bridge, step by step
 
-A standard says each completed unit should use 3 pounds at $5 per pound. Actual output is 2,000 units. The firm purchases and uses 6,300 pounds at $5.30; no materials inventory changes. The standard is a benchmark, not an observed fact about what production must require.
+A standard says each completed unit should use 3 pounds at $5 per pound. Actual output is 2,000 units. The firm **purchases** 6,300 pounds at $5.30 and **uses** the same 6,300 pounds in production; no materials inventory changes. The standard is a benchmark, not an observed fact about what production must require. Keep three quantities apart: pounds purchased, pounds used, and the standard pounds allowed for the output actually produced. Here the first two happen to be equal.
 
 Standard quantity allowed for actual output = 2,000 × 3 = **6,000 pounds**. Allowed cost = 6,000 × $5 = **30,000**. Actual cost = 6,300 × $5.30 = **33,390**. The **3,390 unfavorable** difference decomposes as:
 

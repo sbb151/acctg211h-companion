@@ -8,11 +8,13 @@ description: "Cash-flow timelines, NPV, flexibility and investment decisions wit
 ## Required route and preparation
 
 Read through **Information changes the allocation problem** and work the examples. Week 13 questions 1–3 are due before Tuesday April 13; 4–5 before Thursday April 15. Required external reading is **Graham–Harvey (2001) abstract** and **Antle–Eppen (1985) abstract**, supported by the briefs below. Drills **1–5** are due Sunday April 18, 2027, 11:59 p.m. Eastern; 6–8 and the final extensions are optional. Quiz 4 on April 15 covers **Chapters 10–12 only**. This chapter's required material is assessed on the cumulative final.
+
+The five-year project, the matched flexibility example and the budget self-check are worked retrieval for April 13. The class then changes one input in each; those changes are not worked here.
 :::
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 13 company prompt](../appendices/a04-tesla-rivian.qmd#company-c13) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Classroom cases this week"}
+April 13 uses the free five-year case in this chapter; no case purchase or additional reading is required. If your instructor substitutes a licensed case, it will be supplied in class. April 15 is an allocation game with private role cards; the chapter explains its incentive but not its cash amounts. An optional constructed EV project prompt remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c13).
 :::
 <!-- company-context-end -->
 
@@ -51,9 +53,11 @@ The abstract of @grahamharvey2001 describes a survey of **392 CFOs** about finan
 
 A rigid plan and a contingent plan must use the **same states and payoffs** if their difference is to measure flexibility. Consider a two-stage project, amounts in millions. Assume risk neutrality, a 10% discount rate, and no cash flows beyond those specified.
 
-Pay 4 now to learn at time 1 whether demand is strong or weak, each with probability .5. Commercialization at time 1 costs 8. Its cash payoff at time 2 is 16 in the strong state and 4 in the weak state.
+There are two decisions at two dates. At **time 0**, the firm decides whether to pay 4 for research that reveals at time 1 whether demand is strong or weak, each with probability .5. At **time 1**, after demand is known, it decides whether to launch: commercialization then costs 8, and its cash payoff at time 2 is 16 in the strong state and 4 in the weak state.
 
-At time 1, commercialization NPV is −8+16/1.10 = **6.545** if strong and −8+4/1.10 = **−4.364** if weak. A flexible manager commercializes only if strong.
+**The time 1 launch decision, valued at time 1.** Commercialization NPV is −8+16/1.10 = **6.545** if strong and −8+4/1.10 = **−4.364** if weak. A flexible manager commercializes only if strong.
+
+**The time 0 research decision, valued at time 0.** Discount the time 1 values back one more year and subtract the research cost:
 
 | Policy after paying for research | Value at time 0 |
 |---|---:|
@@ -74,9 +78,14 @@ $$NPV=-Investment+\frac{Terminal\ cash}{1.10}.$$
 
 For investment 40 and terminal cash 48, NPV is **3.636**, not 48−.10(40). If accounting profit were 8 and average capital 40 on a compatible one-period basis, RI would be 4; discounted RI is 4/1.10 = 3.636. These quantities have different timing and names.
 
-Managers in the game earn a bonus for funded capital; headquarters scores total NPV. The bonus therefore creates a reason to request funds even for a negative-NPV project. Headquarters must consider evidence and its verification cost. In a second round, one independently checked claim provides information before allocation. Compare outcomes with the feasible optimum, but do not interpret a few classroom rounds as an equilibrium estimate or a causal test of a general theory.
+In the game, **headquarters (HQ)** allocates a fixed budget among project managers. Managers earn a bonus for funded capital; HQ scores total NPV. The bonus therefore creates a reason to request funds even for a negative-NPV project. HQ must weigh each manager's claim against the evidence and its cost. The rules for the two rounds are:
 
-**Self-check.** With budget 60, indivisible project A costs 40 and has NPV 8; B costs 30 with NPV 7; C costs 30 with NPV 7. Fund **B+C**, NPV 14, rather than A alone. Ranking individual projects by absolute NPV misses the combination constraint.
+- **Round 1.** HQ chooses without inspecting any claim, then signs and dates its allocation before the next round begins.
+- **Round 2.** The same budget and projects are reset, and managers may revise their requests. After all claims are in, the classroom rule applies: **"HQ may inspect zero or one claim in round 2 and records which claim or why it declined."** Only HQ sees the actual cash for a project it selects. HQ again signs and dates its allocation, and the round 1 decision is preserved unchanged.
+
+The true project values are revealed only after both allocations are final. Then compare each round with the feasible optimum. Ask what remained uncertain even after an inspection, and whether a difference between rounds could reflect learning or the order of play rather than the information itself. A few classroom rounds are not an equilibrium estimate or a causal test of a general theory.
+
+**Self-check (worked practice, not the game).** With budget 60, indivisible project A costs 40 and has NPV 8; B costs 30 with NPV 7; C costs 30 with NPV 7. Fund **B+C**, NPV 14, rather than A alone. Ranking individual projects by absolute NPV misses the combination constraint. On April 13 you sign a choice at this budget and then sign a second choice after the instructor changes the budget; the answer to the changed budget is not given here.
 
 {{< include ../drills/drill-wk13.qmd >}}
 

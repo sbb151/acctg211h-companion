@@ -7,22 +7,24 @@ description: "Local knowledge, delegated decisions, contribution margin and the 
 ::: {.callout-note}
 ## Required route and preparation
 
-Read through **What cost information can establish** and work the examples. The final extension is optional. Week 11 questions 1–3 are due before Tuesday March 30; 4–5 before Thursday April 1. Read Hayek (1945), **Sections III–IV only**, through Canvas. Drills **2–5 and 7–8** are due Sunday April 4, 2027, 11:59 p.m. Eastern; 1 and 6 are optional. This chapter is in Quiz 4. The supplied-data project proposal is due March 30; its separate brief and files are available from Week 10. No new individual lab is assigned.
+Read through **What cost information can establish** and work the examples. The final extension is optional. Week 11 questions 1–3 are due before Tuesday March 30; 4–5 before Thursday April 1. Read Hayek (1945), **Sections III–IV only**, through Canvas. Drills **2–5 and 7–8** are due Sunday April 4, 2027, 11:59 p.m. Eastern; 1 and 6 are optional. This chapter is in Quiz 4. The supplied-data project proposal is due March 30 before 9:05 a.m. Eastern; keep your dated prediction and sensitivity rule as submitted. Its separate brief and files are available from Week 10. No new individual lab is assigned.
+
+The Lake Service figures and the Summit Sound Festival below are the same constructed cases used in class on March 30 and April 1. Their worked base cases are retrieval. The class adds facts that are not in this chapter.
 :::
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 11 company prompt](../appendices/a04-tesla-rivian.qmd#company-c11) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Company connection: Rivian's reported totals"}
+Day 22 opens with one page of Rivian's fiscal 2025 Form 10-K (p. 75), discussed in *What cost information can establish* below. It is the one place this unit uses a company's reported cost figures, and the question is what those totals leave out. The [company appendix](../appendices/a04-tesla-rivian.qmd#company-c11) repeats the Rivian calculation with a self-check; other EV prompts there are optional.
 :::
 <!-- company-context-end -->
 
 ## Who should decide?
 
-Imagine a service network for Tesla or Rivian with three locations. This is a constructed organizational case, not a description of either company's actual delegation policy. A local manager knows service queues, staffing, and parts delays; headquarters sees capital needs and purchasing opportunities across locations. Who should set service hours, approve suppliers, and authorize a new facility?
+Lake Service, a constructed business, runs two EV repair shops, A and B. It describes no actual company's delegation policy. Each shop's manager knows its service queues, staffing, and parts delays; headquarters sees capital needs and purchasing opportunities across both shops. Who should schedule shifts, hire staff, approve suppliers, and authorize a new facility?
 
 @hayek1945 emphasizes knowledge of particular circumstances held by people close to the activity. Moving every decision to the center can discard that information or require costly communication. Delegation lets the local manager act on it. Delegation also gives someone with their own preferences discretion over the organization's resources. A manager might prefer convenient hours, an oversized staff or a project that expands their role.
 
-The choice depends on both **information and incentives**. Let a local manager adapt opening hours within a budget, coordinate repair-quality procedures across locations, and have the center evaluate a large capital investment using local forecasts and independent evidence. No single organizational level must own every decision. The same reasoning applies to charities, hospital departments and university colleges.
+The choice depends on both **information and incentives**. One arrangement lets a shop manager adapt opening hours within a budget, coordinates repair-quality procedures across both shops, and has the center evaluate a large capital investment using local forecasts and independent evidence. No single organizational level must own every decision. The same reasoning applies to charities, hospital departments and university colleges.
 
 Internal accounting helps the manager choose and helps others evaluate that choice. These uses can conflict. A cost allocated for performance reporting need not be avoidable when making a particular decision.
 
@@ -53,7 +55,7 @@ Contribution margin pays for fixed costs and then contributes to operating incom
 
 ## A complete contribution-margin example
 
-A constructed ticket business charges $40, incurs $25 variable cost per attendee and has $120,000 fixed cost. At 11,000 attendees:
+Lake Service's shop A charges $40 per job, incurs $25 variable cost per job and has $120,000 of fixed cost per month. Each month it handles 11,000 jobs:
 
 | Item | Calculation | Dollars |
 |---|---|---:|
@@ -69,7 +71,7 @@ Degree of operating leverage is total contribution margin divided by operating i
 
 ## Comparing two ways to run a festival
 
-Our in-class Summit Sound Festival retains the constructed numbers from the earlier activity, but all required work uses a calculator.
+The Summit Sound Festival is the assigned case for the April 1 class, and this section is its free worked route. A constructed festival can keep its current contract B or switch to A. All required work uses a calculator, and the cost terms hold from zero through 12,000 attendees.
 
 | Input | Automated stage A | Modular rental B |
 |---|---:|---:|
@@ -77,30 +79,34 @@ Our in-class Summit Sound Festival retains the constructed numbers from the earl
 | Variable cost per attendee | $15 | $45 |
 | Fixed cost | $450,000 | $150,000 |
 
-At 12,000 attendees, A earns 12,000(110)−450,000 = **870,000**; B earns 12,000(80)−150,000 = **810,000**. Their profits are equal when 110Q−450,000 = 80Q−150,000, or **Q = 10,000**, yielding profit of 650,000 each. Above 10,000, A's larger contribution margin wins; below it, B's lower fixed commitment helps. Break-even attendance, rounded up, is **4,091** for A and **1,875** for B. The indifference point is not a break-even point.
+At 12,000 attendees, A earns 12,000(110)−450,000 = **870,000**; B earns 12,000(80)−150,000 = **810,000**.
 
-At 9,600 attendees, income is **606,000** and **618,000**. The 20% attendance decline reduces income by **30.345%** and **23.704%**, respectively. Operating leverage depends on starting volume and profit as well as cost structure. Choosing B might buy flexibility but sacrifices contribution margin when attendance is high. A forecast and the decision-maker's objectives are needed for a recommendation.
+**Break-even and crossover answer different questions.** A **break-even point** compares one contract with zero profit: the attendance at which that contract's contribution just covers its own fixed cost. Break-even attendance is 450,000/110 = 4,090.9 for A and 150,000/80 = 1,875 for B. Rounded up to whole people, A needs **4,091**; at that attendance A's contribution is 4,091 × 110 = 450,010, which covers its fixed cost and leaves \$10. B needs exactly **1,875**. A **crossover point** (here, an indifference point) compares the two contracts with each other: the attendance at which they earn the same profit. Setting 110Q−450,000 = 80Q−150,000 gives **Q = 10,000**, where both contracts earn **650,000**. Above 10,000, A's larger contribution margin wins; below it, B's lower fixed commitment helps. Neither contract is anywhere near zero profit at the crossover.
+
+**Stress the forecast directly, then check with leverage.** Suppose attendance falls 20% from 12,000 to 9,600, with prices and cost terms unchanged. Compute each profit directly first: A earns 9,600(110)−450,000 = **606,000**; B earns 9,600(80)−150,000 = **618,000**. B now earns more. Profit falls by 264,000 for A and 192,000 for B, or **30.345%** and **23.704%** of base profit.
+
+Operating leverage gives the same percentages as a check. At 12,000 attendees A's leverage is 1,320,000/870,000 = 1.517 and B's is 960,000/810,000 = 1.185. Multiplying each by −20% gives −30.345% and −23.704%. The check works because the cost model is linear over this range; the direct calculation does not depend on that shortcut. Operating leverage depends on starting volume and profit as well as cost structure. Choosing B might buy flexibility but sacrifices contribution margin when attendance is high. A forecast and the decision-maker's objectives are needed for a recommendation.
 
 ## Allocation changes the reported comparison
 
-Two divisions earn contribution after their own traceable fixed costs of $8 million and $7 million. They share $4 million of corporate overhead. Consumer generates 60% of revenue but occupies only 25% of floor space.
+Return to Lake Service and use separate annual figures for all services at both shops. Before shared costs, shop A earns $8 million and shop B earns $7 million, each after its own traceable fixed costs. They share $4 million of headquarters overhead. A generates 60% of revenue but occupies only 25% of the floor space.
 
-| Allocation | Consumer overhead | Industrial overhead | Consumer profit | Industrial profit |
+| Allocation | A overhead | B overhead | A profit | B profit |
 |---|---:|---:|---:|---:|
 | Revenue shares 60%/40% | 2.4 | 1.6 | 5.6 | 5.4 |
 | Floor-space shares 25%/75% | 1.0 | 3.0 | 7.0 | 4.0 |
 
-All figures are millions. Total profit remains **11 million**. The base changes each manager's reported performance without changing total resources used. A plausible base relates to resource consumption, but floor space may explain occupancy cost better than legal support. Use separate bases if their information benefits justify the effort.
+All figures are millions. Total profit remains **11 million**. The base changes each manager's reported performance without changing total resources used. Under floor space, the gap between the two shops widens from 0.2 million to 3.0 million. Ask whether a larger reported gap should change which manager you reward, and what each manager could do to reduce the charge. A plausible base relates to resource consumption, but floor space may explain occupancy cost better than legal support. Use separate bases if their information benefits justify the effort.
 
 If a division appears unprofitable after allocation, closing it creates value only if the revenue and avoidable costs lost support that conclusion. Allocated corporate rent that continues after closure is not saved. Ask what changes, over what period, and who controls it.
 
 ## What cost information can establish
 
-Rivian's fiscal 2025 Form 10-K reports **revenue of $5.387 billion**, **gross profit of $0.144 billion**, and an **operating loss of $3.585 billion**. Its 2024 comparative figures are revenue $4.970 billion, gross loss $1.200 billion, and operating loss $4.689 billion. Gross profit improves by $1.344 billion, but it is neither operating profit nor contribution margin. [Rivian 2025 Form 10-K, printed p. 75](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000008/rivn-20251231.htm).
+Rivian's fiscal 2025 Form 10-K reports **revenue of $5.387 billion**, **gross profit of $0.144 billion**, and an **operating loss of $3.585 billion**. Gross profit less operating expenses of $3.729 billion reconciles to that loss. Its 2024 comparative figures are revenue $4.970 billion, gross loss $1.200 billion, and operating loss $4.689 billion. Gross profit improves by $1.344 billion, but it is neither operating profit nor contribution margin. [Rivian 2025 Form 10-K, printed p. 75](https://www.sec.gov/Archives/edgar/data/1874178/000187417826000008/rivn-20251231.htm).
 
-Use the festival model to learn the calculation, then ask which assumptions a Rivian or Tesla application needs. The reported totals do not identify variable cost per vehicle or fixed cost. Changes in mix, prices, production and other circumstances can affect the comparison. Do not label assumed costs as observed 10-K data or interpret the revenue/profit association as a causal estimate of operating leverage.
+Keep the reported totals separate from the cost split they do not show. Use the festival model to learn the calculation, then ask which assumptions a company application needs. Changes in mix, prices, production and other circumstances can affect the comparison. Do not label assumed costs as observed 10-K data or interpret the revenue/profit association as a causal estimate of operating leverage.
 
-**Self-check.** Why does fixed cost per attendee fall from 15 at break-even to about 10.91 at 11,000 attendees? The same 120,000 commitment is divided among more attendees. The decrease in the average does not itself save cash.
+**Self-check.** Why does shop A's fixed cost per job fall from 15 at break-even to about 10.91 at 11,000 jobs? The same 120,000 commitment is divided among more jobs. The decrease in the average does not itself save cash.
 
 {{< include ../drills/drill-wk11.qmd >}}
 

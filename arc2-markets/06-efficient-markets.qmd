@@ -10,19 +10,21 @@ description: "Earnings expectations, revenue timing, abnormal returns, and the l
 Allow about **45 minutes** for this chapter and worked examples, excluding the separately budgeted drills and paper excerpt. Bring Chapter 4's distinction between information and a decision, Chapter 5's revenue/cash distinction, and a calculator. Read through the lab instructions below; the final extension is optional. All numerical company examples are constructed.
 
 Week 6: reading questions 1–3 before Tuesday February 16, 4–5 before Thursday February 18. Use the five questions in the Canvas packet; there is no second chapter question set. Lab 1 and all six drills are due Sunday February 21, 2027, at 11:59 p.m. Eastern.
+
+Use Cedar and the worked months to practice the method. In Lab 1, record your own calculations for Elm and the Table 5 comparisons before we discuss them in class. Keep your first attempt and mark any corrections separately before you submit your own work.
 :::
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 6 company prompt](../appendices/a04-tesla-rivian.qmd#company-c06) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="From NVIDIA's timing to a dated benchmark"}
+On Day 6 you located when NVIDIA's news reached the market, but you had no dated measure of what investors expected. Day 11 supplies that missing piece. Before a hypothetical release, your table records a dated forecast card; after the release, you compare the actual result with your card and then with another table's card. The cards stay in class and are ungraded. An optional EV prompt on expectations remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c06).
 :::
 <!-- company-context-end -->
 
 ## An increase can still disappoint
 
-Elm Devices announces earnings per share (EPS) of \$1.20. Last year's comparable EPS was \$1.00, but a forecast available before the announcement was \$1.40. Earnings **increased by \$0.20** and **fell short of the forecast by \$0.20**. These comparisons answer different questions. News is the difference between what was learned and what was expected; it is not simply the sign of profit or its change from last year.
+Cedar Outfitters, a constructed retailer, announces annual earnings per share (EPS) of \$2.30. Last year's comparable EPS was \$2.05. A forecast published two weeks before the announcement was \$2.42. Earnings **increased by \$0.25** and **fell short of the forecast by \$0.12**. These comparisons answer different questions. News is the difference between what was learned and what was expected; it is not simply the sign of profit or its change from last year.
 
-The forecast and actual number must use the same accounting definition and share basis. A forecast of adjusted EPS cannot automatically be compared with GAAP EPS. Nor does a forecast necessarily describe every investor's expectations. In this exercise it is a supplied benchmark, not an observed consensus we have independently verified.
+A useful benchmark carries a date. The forecast must have been available **before** the announcement, or it cannot describe what investors expected when the news arrived. The forecast and actual number must also use the same accounting definition and share basis. A forecast of adjusted EPS cannot automatically be compared with GAAP EPS. Nor does a forecast necessarily describe every investor's expectations. In this example it is a supplied benchmark, not an observed consensus we have independently verified.
 
 A job candidate might investigate whether disappointing news changes expected hiring or the firm's ability to pay wages. A lender might investigate cash available for repayment. An investor might revise expected distributions. A report can be useful even when its news is unwelcome, as in @sec-stewardship.
 
@@ -49,15 +51,17 @@ A stock's return includes influences shared with other stocks. A **market-adjust
 
 $$AR_t=R_{stock,t}-R_{market,t},\qquad CAR[a,b]=\sum_{t=a}^{b}AR_t.$$
 
-CAR is a sum over a specified event window. It is not a price level. Here day 0 is the trading day on which the release becomes public **before trading opens**; each return is close-to-close for that day. An after-close release would first enter the following trading day's close-to-close window.
+CAR is a sum over a specified event window. It is not a price level. Day 0 is the first trading day whose return can reflect the release. Each return is close-to-close for that day. A release **before trading opens** enters that same day's close-to-close return. A release **after the close** first enters the following trading day's return, as NVIDIA's did on Day 6.
 
-| Day | Elm return | Market return | AR |
+Cedar released its results after the close on a Tuesday, so day 0 is Wednesday. These returns are invented:
+
+| Day | Cedar return | Market return | AR |
 |---:|---:|---:|---:|
-| −1 | 0.4% | 0.1% | 0.3% |
-| 0 | −2.0% | −0.5% | −1.5% |
-| +1 | 0.3% | 0.2% | 0.1% |
+| −1 | 0.6% | 0.4% | 0.2% |
+| 0 | −3.1% | −0.8% | −2.3% |
+| +1 | 0.5% | 0.7% | −0.2% |
 
-The three-day CAR is **−1.1%**. The release also reduced sales guidance. Even with correct arithmetic, this window cannot identify the EPS-only effect: investors received a bundle of news. A negative CAR does not establish impending bankruptcy or job losses.
+The three-day CAR is 0.2% − 2.3% − 0.2% = **−2.3%**. The same release also announced a plan to close stores. Even with correct arithmetic, this window cannot identify the EPS-only effect: investors received a bundle of news. A negative CAR does not establish impending bankruptcy or job losses.
 
 A **market model** supplies a different benchmark, $\alpha+\beta R_{market}$. You need not estimate one. With supplied $\alpha=0$, $\beta=1.2$, a market return of 1.5%, and a stock return of 3.2%, the predicted return is 1.8% and AR is **1.4%**. Beta and the benchmark choice matter. Keep all returns in compatible units.
 
@@ -77,18 +81,20 @@ An empirical test also needs a model of the return required for risk. An apparen
 
 Their return analysis uses **monthly**, not daily, observations. The abnormal-performance index (API) averages firm-level compounded monthly residual-return paths, starting at 1 before month −11. It is a different statistic from our summed three-day CAR. Month 0 is the annual-announcement month.
 
-| Selected Table 5 observation | Positive forecast error API | Negative forecast error API |
-|---|---:|---:|
-| Month −1 | 1.060 | 0.914 |
-| Month 0 | 1.071 | 0.907 |
+Here is how to compare the two groups at a pair of months. We use months −6 and −5, well before the announcement:
 
-The group gap is 0.146 before month 0 and 0.164 at month 0: an increase of **0.018 index units**. Much of the separation appears earlier. Other information can reach investors before the annual report, while some news remains at announcement. Neither “the report says nothing” nor “the whole year's separation was caused by the announcement” follows.
+| Selected Table 5 observation | Positive forecast error API | Negative forecast error API | Gap (positive minus negative) |
+|---|---:|---:|---:|
+| Month −6 | 1.033 | 0.949 | 0.084 |
+| Month −5 | 1.038 | 0.941 | 0.097 |
 
-The sample excludes many firms, and its long window contains other events. Classification uses annual earnings information unavailable throughout the preceding year. A graph formed with hindsight can illuminate an association without supplying an implementable trading strategy.
+The gap widens by 0.097 − 0.084 = **0.013 index units** over that month. The unit matters: an API is an index that starts at 1, so a change in the gap is not a percentage return and not a CAR.
+
+Lab 1 asks you to make the same comparison at months −1 and 0 and to draw both columns from month −11 through month +6. Before Day 12, look at the whole table and ask two questions. Where does most of the separation between the groups occur? What would an investor need to know, and when, to buy one group and not the other?
 
 ## Required evidence and Lab 1
 
-Read **Ball–Brown printed pp. 168–171**, especially Figure 1 and Table 5, using the library/Canvas copy. Budget about 25 minutes. The Canvas lab supplies the complete selected columns, source locations, and a hand-graph route. Analyze the historical table and the separate daily example; write one **300–400-word interpretation**. No code, modern sample, regression, t-test, or extra chapter essay is required. Lab 1 is an individual submission worth **5% of the course grade**.
+Read **Ball–Brown printed pp. 168–171**, especially Figure 1 and Table 5, using the library/Canvas copy. Budget about 25 minutes. The Canvas lab supplies the complete selected columns, source locations, and a hand-graph route. Analyze the historical table and the lab's separate Elm Devices example, which uses its own forecast and return series rather than Cedar's; write one **300–400-word interpretation**. No code, modern sample, regression, t-test, or extra chapter essay is required. Lab 1 is an individual submission worth **5% of the course grade**.
 
 Write your first calculations and interpretation yourself. Optional later AI critique requires retained initial work and the syllabus's AI Engagement Appendix; disclosure alone does not permit an AI first draft. No AI is permitted on reading answers or mechanics drills.
 

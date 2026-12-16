@@ -15,8 +15,10 @@ You should be able to distinguish shared uncertainty, hidden information, and hi
 
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 1 company prompt](../appendices/a04-tesla-rivian.qmd#company-c01) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Company connection: Starbucks in Seattle"}
+On Day 1 your table receives a hypothetical decision: a job offer at a Starbucks location in Seattle, or a bakery order from a Starbucks buyer there. Record your first choice on workbook p. 1 before the class opens any evidence. You will then see two public documents in a set order: the company's restructuring note for the fiscal year ended September 28, 2025, and a September 25, 2025 announcement about Seattle locations. The announcement came first, although you read it second.
+
+As you read this chapter, ask which kind of evidence speaks to the whole company and which speaks to the particular site, job, or order you care about. Keep both links for reference after class: [Starbucks FY2025 restructuring note](https://www.sec.gov/Archives/edgar/data/829224/000082922425000114/R26.htm) · [Starbucks Seattle announcement](https://about.starbucks.com/press/2025/seattle-is-our-hometown/). An optional used-EV prompt remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c01). Neither adds a submission.
 :::
 <!-- company-context-end -->
 ## Would you entrust your money to Campus Curb?
@@ -53,7 +55,7 @@ A nonprofit director and a donor both know that next month's fundraising revenue
 
 Suppose students are selling used scooters. Half are reliable and half need repairs. A buyer values a reliable scooter at \$1,200 and a repair-prone scooter at \$600. A reliable scooter's owner will sell for at least \$1,000; a repair-prone scooter's owner will sell for at least \$400.
 
-If condition is observable, both kinds can trade. A reliable scooter can sell between \$1,000 and \$1,200, making both parties better off. A repair-prone scooter can sell between \$400 and \$600. For each scooter, the buyer values it more than its current owner does.
+If condition is observable, both kinds can trade. A reliable scooter can sell at any price between \$1,000 and \$1,200, and a repair-prone scooter at any price between \$400 and \$600. For each scooter, the buyer values it more than its current owner does. A price inside the interval makes both parties better off. A price at an endpoint leaves one party indifferent (i.e., no better or worse off than without the trade): at \$1,000 the reliable seller gains nothing, and at \$1,200 the buyer gains nothing. The total gain from a reliable trade is \$200 wherever the price falls; the price only divides it.
 
 Now suppose sellers know condition but buyers cannot tell the difference. If both types were offered, the buyer's average valuation would be
 
@@ -67,9 +69,13 @@ The result is a market in repair-prone scooters, with reliable scooters excluded
 
 An average price is not automatically an equilibrium price. Ask: *Who would accept it? Given those participants, what would buyers pay?* Beliefs about quality and participation must be consistent.
 
+In class you will play this market twice. In the public round each seller shows the scooter's type. Before the concealed round, every card is collected, the whole balanced set is privately shuffled, and each seller receives a fresh card face down. A seller's new type therefore tells no one anything about the first round. Every seller records a response to the \$900 offer before anyone reveals a type. A small class can trade differently from this benchmark, which is why the class tally records refusals as well as sales.
+
 ### Would an inspection help?
 
-Suppose a trusted inspector can perfectly verify condition for \$50, paid by the seller. A reliable scooter sold for \$1,100 leaves the seller \$1,050 after inspection, exceeding the seller's \$1,000 minimum, while the buyer receives something worth \$1,200. Inspection can restore that trade.
+Suppose a trusted inspector can perfectly verify condition for \$50, paid by the buyer. The scooter proves reliable and sells for \$1,100. The buyer receives something worth \$1,200 and pays \$1,150 in total, a gain of \$50. The seller receives \$1,100 for a scooter worth \$1,000 to them, a gain of \$100. Together they gain \$150, the \$200 surplus less the fee. Inspection can restore that trade.
+
+The buyer pays the fee once the inspection occurs, whether or not a sale follows. A buyer who inspects and then walks away has lost the fee. A buyer who declines inspection in advance pays nothing. The fee is a cost of learning, incurred before the buyer knows what the inspection will show.
 
 The assumptions matter: the inspection is accurate, buyers trust it, the result cannot be forged, and the fee is small enough relative to the gains from trade. An inspection costing \$250 would exceed the \$200 total gains available from trading this reliable scooter.
 

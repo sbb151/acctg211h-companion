@@ -7,14 +7,16 @@ description: "Operating cash flows, ordinary accruals, and the distinction betwe
 ::: {.callout-note}
 ## Required route and preparation
 
-Allow **55 minutes** for the chapter and worked examples. Bring Chapter 5's December operating case and the Chapter 6 contract liability idea; each example below starts independently. No balances carry over. All company examples are constructed.
+Allow **55 minutes** for the chapter and worked examples. Bring Chapter 5's December operating case and the Chapter 6 contract liability idea; each example below starts independently. No balances carry over. Every firm in the worked examples is constructed; the only filed company numbers you will use this week are the Best Buy row in class and the published Sloan tables.
 
 Week 7 reading questions 1–3 are due before Tuesday February 23; 4–5 before Thursday February 25. All eight drills are due Sunday February 28, 2027, 11:59 p.m. Eastern. **Lab 2 is due Tuesday March 2 at 11:59 p.m.**, after the in-class synthesis. The final extension is optional.
+
+The chapter uses Lantern and Firm C. In Lab 2, record your own Harbor reconciliation, forecasts for Firms A and B and Sloan calculations before each class discussion. Keep your first attempt and mark any corrections separately before you submit your own work.
 :::
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 7 company prompt](../appendices/a04-tesla-rivian.qmd#company-c07) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Company connection: Best Buy's cash flows"}
+Day 13 ends with one row from Best Buy's comparative cash-flow statement for the year ended **January 29, 2022**, in millions of dollars: net income, operating cash flow, and the inventory adjustment. Your table acts as a lender. Best Buy calls that year fiscal 2022; some databases label the same year fiscal 2021, so match the year-end date, not the label. The public source is the [Best Buy Form 10-K for the year ended February 3, 2024](https://www.sec.gov/Archives/edgar/data/764478/000076447824000010/bby-20240203x10k.htm), which shows that year as a comparative column. The retailer data for the course project stay in the enrolled-course materials. An optional EV prompt on CFO and income remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c07).
 :::
 <!-- company-context-end -->
 
@@ -22,18 +24,18 @@ Use [the Chapter 7 company prompt](../appendices/a04-tesla-rivian.qmd#company-c0
 
 In @sec-first-accruals, earning revenue, collecting cash, consuming resources, and paying suppliers could occur at different dates. Those timing differences do not disappear when an organization grows. A customer receivable records a claim from a sale; a payable records an obligation to a supplier. Not every accrual is a forecast of an unobservable amount. Some arise from ordinary contractual timing, while allowances and useful lives require estimates.
 
-Harbor Learning reports net income of 80,000. Its operating balances change as shown below; there are no acquisitions, currency effects, or other reconciling items. The **indirect method** starts with income and removes the effects that differ from operating cash receipts and payments.
+Lantern Tutoring, a constructed tutoring business, reports net income of 50,000. Its operating balances change as shown below; there are no acquisitions, currency effects, or other reconciling items. These are changes during the year, not ending balances. The **indirect method** starts with income and removes the effects that differ from operating cash receipts and payments.
 
 | Step | CFO adjustment | Why? | Running total |
 |---|---:|---|---:|
-| Net income | 80,000 | Starting point | 80,000 |
-| Depreciation | +10,000 | Expense without current cash payment | 90,000 |
-| Receivables rise | −25,000 | Revenue exceeds collections by this change | 65,000 |
-| Inventory rises | −5,000 | Purchases exceed inventory cost expensed | 60,000 |
-| Payables rise | +8,000 | Some operating purchases remain unpaid | 68,000 |
-| Contract liabilities rise | +12,000 | Cash precedes the corresponding service revenue | 80,000 |
+| Net income | 50,000 | Starting point | 50,000 |
+| Depreciation | +6,000 | Expense without current cash payment | 56,000 |
+| Receivables rise by 4,000 | −4,000 | Revenue exceeds collections by this change | 52,000 |
+| Supplies inventory falls by 3,000 | +3,000 | Supplies used exceed supplies bought; the difference was paid for earlier | 55,000 |
+| Payables fall by 1,000 | −1,000 | Cash paid to suppliers exceeds this year's purchases | 54,000 |
+| Contract liabilities rise by 7,000 | +7,000 | Cash precedes the corresponding tutoring revenue | 61,000 |
 
-Here **CFO = 80,000** and **net accruals = income − CFO = 0**. Zero net accruals do not mean zero accrual components. Several adjustments offset. CFO also does not prove every sale was collected: the increase in receivables says otherwise. Cash collected for next year's courses brings an obligation to teach them.
+Here **CFO = 61,000** and **net accruals = income − CFO = −11,000**. The negative sign means operating cash exceeded income this year; it is not a sign of better or worse performance by itself. Net accruals also summarize components that can offset one another. CFO does not prove every sale was collected: the increase in receivables says otherwise. Cash collected for next term's sessions brings an obligation to provide them.
 
 For these simplified balances, an increase in a prepaid operating expense subtracts from income in the CFO reconciliation; a decrease adds back. Explain the payment and consumption dates rather than memorizing a sign without a reason.
 
@@ -41,20 +43,20 @@ The cash-flow statement also separates **investing** cash, such as equipment pur
 
 ## Receivables: estimate first, then write off
 
-Suppose gross customer receivables are 10,000 and the supplied estimate of uncollectible amounts is 4%. The required allowance is 400. Because the allowance already has a 100 credit balance, record only **300 additional expense**: Dr Bad debt expense 300; Cr Allowance 300. Net receivables are 10,000 − 400 = **9,600**. The allowance is a contra-asset, not cash reserved in a bank account.
+Suppose gross customer receivables are 20,000 and the supplied estimate of uncollectible amounts is 3%. The required allowance is 600. Because the allowance already has a 250 credit balance, record only **350 additional expense**: Dr Bad debt expense 350; Cr Allowance 350. Net receivables are 20,000 − 600 = **19,400**. The allowance is a contra-asset, not cash reserved in a bank account.
 
-Next, write off a particular 200 account: Dr Allowance 200; Cr Receivables 200. Gross receivables become 9,800 and the allowance becomes 200, so net receivables remain **9,600**. The earlier estimate recognized the loss; this write-off uses the allowance. This is a supplied-percentage teaching case, not a complete expected-credit-loss estimation model.
+Next, write off a particular 150 account: Dr Allowance 150; Cr Receivables 150. Gross receivables become 19,850 and the allowance becomes 450, so net receivables remain **19,400**. The earlier estimate recognized the loss; this write-off uses the allowance. This is a supplied-percentage teaching case, not a complete expected-credit-loss estimation model.
 
 A lender should ask what supports the estimate: customer aging, collection history, disputes, and current conditions. An estimate deserves evidence; its existence alone is not evidence of manipulation.
 
 ## Inventory: allocate a common pool of costs
 
-Start with 10 units at 5 each, buy 10 at 7, and sell 12. There are 20 units costing 120, leaving eight units. Ignore losses and taxes.
+Start with 6 units at 10 each, buy 9 at 12, and sell 10. There are 15 units costing 60 + 108 = 168, leaving five units. Ignore losses and taxes.
 
 | Method | COGS | Ending inventory | Check |
 |---|---:|---:|---:|
-| FIFO | 10(5) + 2(7) = 64 | 8(7) = 56 | 64 + 56 = 120 |
-| Periodic weighted average | 12(120/20) = 72 | 8(120/20) = 48 | 72 + 48 = 120 |
+| FIFO | 6(10) + 4(12) = 108 | 5(12) = 60 | 108 + 60 = 168 |
+| Periodic weighted average | 10(168/15) = 112 | 5(168/15) = 56 | 112 + 56 = 168 |
 
 FIFO assigns the oldest costs to sales. Periodic weighted average divides total available cost by total available units before allocating it. Cost-flow assumptions need not describe which physical unit a customer received. Cash paid for inventory is unchanged by this cost allocation, although reported COGS and ending inventory differ.
 
@@ -68,13 +70,19 @@ $$Income=CFO+Accruals.$$
 
 This is true by construction. A forecast of next year's income is a different claim requiring evidence or supplied assumptions. Recall @dechow1994: accrual accounting can help measure performance when cash timing obscures economic activity. That usefulness is compatible with accrual and cash components having different average persistence in a sample.
 
-Two invented firms each have income 100 and average assets 1,000. A has CFO 80 and accruals 20; B has CFO 20 and accruals 80. Use the illustrative rule
+A forecast needs a rule, and the rule is an assumption, not a consequence of the identity. Lab 2 supplies an illustrative rule for constructed firms:
 
 $$\widehat{Income}_{t+1}/Assets=0.010+0.85(CFO_t/Assets)+0.75(Accruals_t/Assets).$$
 
-For A: .010 + .85(.08) + .75(.02) = **.093**. For B: .010 + .85(.02) + .75(.08) = **.087**. With next year's denominator held at 1,000, those are forecasts of **93 and 87**. Equal slopes of .80 instead produce **90 for both**. The identity did not choose the slopes; different assumptions change the forecast difference.
+Work it for **Firm C**, a constructed firm with net income 100, CFO 50, and average assets 1,000. Its accruals are 100 − 50 = 50.
 
-Collecting last year's receivable creates cash this year without new revenue. That is a timing example. It cannot by itself demonstrate which earnings component predicts future earnings better across continuing businesses.
+| Step | Calculation | Result |
+|---|---|---:|
+| Scale each component by average assets | 50/1,000 and 50/1,000 | .050 and .050 |
+| Apply the rule | .010 + .85(.050) + .75(.050) | .090 |
+| Convert to dollars, holding next year's assets at 1,000 | .090 × 1,000 | 90 |
+
+The intercept and the two slopes come from the supplied rule, not from Firm C's statements. If you change a slope, you change the forecast without changing a single number Firm C reported. Lab 2 asks you to apply the same rule to two other firms and then to change the slopes. Record your own forecasts before class on Day 14.
 
 ## Sloan: definitions before coefficients
 
@@ -82,11 +90,11 @@ Collecting last year's receivable creates cash this year without new revenue. Th
 
 The original accrual calculation is the change in noncash current assets, less the change in current liabilities excluding short-term debt and taxes payable, less depreciation/amortization. Its cash component is earnings minus that measure. Variables are scaled by **average total assets**. This historical balance-sheet construction and today's reported CFO decomposition need not agree, especially when acquisitions or other nonoperating balance changes intervene.
 
-Table 3 Panel A's pooled prediction has intercept .011, accrual slope **.765**, and cash-flow slope **.855**. Replacing .01 of scaled accruals with .01 of scaled cash flows, holding current earnings fixed, increases fitted future earnings by (.855 − .765)(.01) = **.0009 of assets**, or **0.09 percentage points**. The table reports a test of slope equality; students read that reported comparison, not estimate a regression. Demand changes, measurement differences, or unusual events can make any firm's outcome differ from the fit. A large accrual is not an individual fraud diagnosis.
+Table 3 Panel A reports a pooled prediction of next year's scaled earnings from this year's scaled accrual and cash-flow components. Before reading its coefficients, identify the outcome, the earnings measure, and the denominator, and compare each with the classroom rule. The table reports a test of slope equality; students read that reported comparison, not estimate a regression. Demand changes, measurement differences, or unusual events can make any firm's outcome differ from the fit. A large accrual is not an individual fraud diagnosis.
 
 ## Future returns are a separate question
 
-Sloan's Table 6 reports year-t+1 size-adjusted portfolio returns of .049 for the lowest accrual decile and −.055 for the highest: a **10.4-percentage-point historical spread**. The intermediate series is not strictly decreasing. Returns subtract a size-matched buy-and-hold benchmark and include distributions; measurement begins four months after fiscal year-end. That delay addresses information availability, but a modern test still needs actual release dates.
+Table 6 asks a different question: how did next year's stock returns differ across portfolios ranked by accruals? Its returns subtract a size-matched buy-and-hold benchmark and include distributions, and measurement begins four months after fiscal year-end. That delay addresses information availability, but a modern test still needs actual release dates. Use the ten decile rows first: graph them, describe what happens between adjacent deciles, and show your own lowest-minus-highest subtraction. The first column also prints a "Hedge" row for a long-short portfolio; if you read it before doing your own subtraction, say so in your lab.
 
 The paper's uncertainty calculation uses annual portfolio returns. Ten published decile averages are not ten independent observations for a fresh t-test. Persistence differences alone do not imply unexploited returns: investors may already understand them. Risk benchmarks, costs, availability, and a new sample can alter the conclusion. No modern anomaly profit is promised.
 

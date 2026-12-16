@@ -13,8 +13,12 @@ Week 8 questions 1–3 are due Tuesday; 4–5 Thursday. Required drills are **1,
 :::
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 8 company prompt](../appendices/a04-tesla-rivian.qmd#company-c08) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Company connection: Meta's server lives"}
+In January 2025, Meta completed a review of the useful lives of its servers and network assets. Effective January 1, 2025, it increased the estimated useful life of most of them to 5.5 years. For servers and network assets already in service at December 31, 2024, Meta reported that the change reduced 2025 depreciation expense by \$2.92 billion and increased 2025 net income by \$2.59 billion, or \$1.00 per diluted share. [Meta FY2025 Form 10-K, Note 1](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/R10.htm)
+
+**Why a useful-life change affects cost allocation.** Depreciation spreads an asset's cost, less any residual value, over the years the asset is expected to serve. A longer estimated life spreads the same remaining cost over more years. Each remaining year therefore carries less expense, and later years carry expense that would otherwise have ended sooner. A change in an estimate like this is applied from the date of the change forward; earlier years' statements are not redone.
+
+On Day 15 your table acts as an audit committee deciding whether the evidence supports the longer life. Before class, ask what the change did to reported earnings, whether it brought in any cash, and what records about the equipment itself would test the estimate. The [company appendix](../appendices/a04-tesla-rivian.qmd#company-sources-by-meeting) lists every company source used in the course.
 :::
 <!-- company-context-end -->
 
@@ -28,26 +32,26 @@ A donor deciding whether to fund replacement equipment and a lender estimating c
 
 ## Equipment: cost and allocation
 
-A community training center pays 12,000 for a machine, 1,000 for delivery, and 2,000 for installation. It also prepays 1,200 for next year's insurance. Under the case assumptions, equipment cost is **15,000**; insurance is a separate prepaid asset, expensed as coverage is consumed. It is not part of equipment cost.
+A regional print shop, a constructed case, pays 20,000 for a press, 1,500 for delivery, and 2,500 for installation. It also prepays 1,800 for next year's insurance. Under the case assumptions, equipment cost is **24,000**; insurance is a separate prepaid asset, expensed as coverage is consumed. It is not part of equipment cost. (The machine on Day 15 workbook p. 6 uses different amounts; work it yourself.)
 
-The machine is ready for use immediately and has a four-year useful life and 3,000 residual value. Straight-line depreciation allocates the depreciable amount over the service period:
+The press is ready for use immediately and has a five-year useful life and 4,000 residual value. Straight-line depreciation allocates the depreciable amount over the service period:
 
-$$Annual\ depreciation=(15,000-3,000)/4=3,000.$$
+$$Annual\ depreciation=(24,000-4,000)/5=4,000.$$
 
-Record **Dr Depreciation expense 3,000; Cr Accumulated depreciation 3,000**. The credit is a contra-asset, leaving original equipment cost visible. Cash does not change at this entry. After two full years the carrying amount is 15,000 − 6,000 = **9,000**. Depreciation allocates cost; it does not estimate a new resale price every year.
+Record **Dr Depreciation expense 4,000; Cr Accumulated depreciation 4,000**. The credit is a contra-asset, leaving original equipment cost visible. Cash does not change at this entry. After two full years the carrying amount is 24,000 − 8,000 = **16,000**. Depreciation allocates cost; it does not estimate a new resale price every year.
 
 For partial years, apply the stated convention. An asset ready for use October 1 with full-year depreciation of 6,000 has three months' depreciation of **1,500** through December 31 under our monthly convention. Acquisition and readiness dates need not coincide in real cases.
 
 ## Disposal and impairment answer different questions
 
-If the machine is sold after Year 2 for 8,000, proceeds are 1,000 below its 9,000 carrying amount. Record **Dr Cash 8,000; Dr Accumulated depreciation 6,000; Dr Loss 1,000; Cr Equipment 15,000**. Remove both original cost and accumulated depreciation. Comparing proceeds with original cost would overstate the loss.
+If the press is sold after Year 2 for 14,500, proceeds are 1,500 below its 16,000 carrying amount. Record **Dr Cash 14,500; Dr Accumulated depreciation 8,000; Dr Loss 1,500; Cr Equipment 24,000**. Remove both original cost and accumulated depreciation. Comparing proceeds with original cost would overstate the loss.
 
-Now consider a **separate alternative**: the center keeps the machine, and an impairment review is warranted. Treat it as the entire relevant held-and-used asset group for this simplified ASC 360 exercise. Remaining undiscounted cash flows are 8,500 and fair value is 7,000. Apply the supplied two-step rule:
+Now consider a **separate alternative**: the shop keeps the press, and an impairment review is warranted. Treat it as the entire relevant held-and-used asset group for this simplified ASC 360 exercise. Remaining undiscounted cash flows are 15,200 and fair value is 12,500. Apply the supplied two-step rule:
 
-1. **Recoverability screen:** carrying amount 9,000 exceeds undiscounted cash flows 8,500.
-2. **Loss measurement:** write down to fair value 7,000, recognizing a **2,000 loss**.
+1. **Recoverability screen:** carrying amount 16,000 exceeds undiscounted cash flows 15,200.
+2. **Loss measurement:** write down to fair value 12,500, recognizing a **3,500 loss**.
 
-The 500 shortfall at the first step is not the measured loss. If undiscounted cash flows instead were 9,500, this screen would not trigger a loss, even with fair value below carrying amount. This held-and-used rule does not apply universally to goodwill, inventory, or assets held for sale. Real application requires the appropriate grouping and supported cash-flow estimates; the exercise supplies both. [SEC correspondence discussing ASC 360's cash-flow screen](https://www.sec.gov/Archives/edgar/data/23194/000119312512493782/filename1.htm).
+The 800 shortfall at the first step is not the measured loss. If undiscounted cash flows instead were 16,400, this screen would not trigger a loss, even with fair value below carrying amount. The first step decides **whether** to measure a loss; the second decides **how large** it is. This held-and-used rule does not apply universally to goodwill, inventory, or assets held for sale. Real application requires the appropriate grouping and supported cash-flow estimates; the exercise supplies both. [SEC correspondence discussing ASC 360's cash-flow screen](https://www.sec.gov/Archives/edgar/data/23194/000119312512493782/filename1.htm).
 
 The board should request evidence on condition, utilization, demand, maintenance, and replacement plans. “Management estimates it” is the start of the investigation, not its end.
 
@@ -59,6 +63,8 @@ In a separate simplified business acquisition, an acquirer pays 500 for all of a
 
 Under the general U.S. GAAP goodwill model, goodwill is not amortized and is subject to impairment testing. Eligible private companies and not-for-profit entities can elect an alternative including amortization over ten years or a justified shorter life. Entity and election matter. Our goodwill drill asks only the acquisition calculation; no goodwill-impairment calculation is required. [FASB ASU 2017-04](https://storage.fasb.org/ASU2017-04.pdf), [FASB ASU 2019-06](https://storage.fasb.org/ASU_2019-06.pdf).
 
+Keep two questions apart. **Recognition at acquisition** asks how to divide the price between identifiable assets, assumed liabilities, and the goodwill residual on the acquisition date. **Subsequent measurement** asks what happens to that goodwill in later years. The goodwill debate in @sec-debates uses Facebook's 2014 acquisition of WhatsApp: the acquisition-date allocation is recall of this section, and the debate concerns the later policy question. The common debate brief and Chapter 14 give the current testing schedule; this chapter asks for no impairment calculation.
+
 ## A capitalization model is sensitive to assumed life
 
 A startup expenses research spending of 90 at the end of Year 1, 120 at the end of Year 2, and 150 at the end of Year 3. An analyst separately constructs a hypothetical cost stock, with straight-line amortization starting in the year **after** each expenditure. This is neither a proposed universal recognition rule nor observed fair value.
@@ -68,7 +74,7 @@ A startup expenses research spending of 90 at the end of Year 1, 120 at the end 
 | 3 years | 90(1/3) = 30 | 120(2/3) = 80 | 150 | 260 | 30 + 40 = 70 | 150 − 70 = 80 |
 | 5 years | 90(3/5) = 54 | 120(4/5) = 96 | 150 | 300 | 18 + 24 = 42 | 150 − 42 = 108 |
 
-Cash spending is identical in both rows. A longer assumed life changes the modeled balance and income without discovering an additional dollar of future benefit. Evidence on product success, customer retention, obsolescence, and useful life is needed before treating a cost stock as decision-useful.
+Cash spending is identical in both rows. A longer assumed life changes the modeled balance and income without discovering an additional dollar of future benefit. Before treating a cost stock as decision-useful, ask what evidence would show how long the spending actually produces benefits. On Day 16 your table changes one cohort's life and defends the change.
 
 ## Market-to-book is not a missing-assets meter
 

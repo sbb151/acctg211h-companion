@@ -7,14 +7,18 @@ description: "Debt present value, effective interest, lease obligations, and cov
 ::: {.callout-note}
 ## Required route and preparation
 
-Allow **50 minutes** for the chapter and examples. Bring Chapter 2 present value and Chapter 5's liability definition. All numerical cases and contract clauses are constructed.
+Allow **50 minutes** for the chapter and examples. Bring Chapter 2 present value and Chapter 5's liability definition. All numerical cases and contract clauses are constructed except the Netflix covenant described below.
 
 Week 9 questions 1–3 are due before Tuesday March 16; 4–5 before Thursday March 18. Drills **1–6, 8, 9** are due Sunday March 21, 2027, 11:59 p.m. Eastern. Drill 7 and the final extension are optional. Quiz 3 on March 25 covers required Chapters 8–9. There is no Lab 4 submission.
+
+The worked bond, lease and contracts below use different amounts from the Day 17 and Day 18 workbook pages (pp. 10–12). Attempt those pages yourself in class.
 :::
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 9 company prompt](../appendices/a04-tesla-rivian.qmd#company-c09) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Company connection: Netflix's coverage test"}
+Netflix's Form 10-Q for the quarter ended June 30, 2024 describes a revolving credit facility in Note 6 (p. 16). The facility requires a **minimum** ratio of consolidated EBITDA to consolidated interest expense of 3.0 to 1.0, tested as of the last day of each fiscal quarter. Netflix reported that it was in compliance. [Netflix Q2 2024 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1065280/000106528024000200/nflx-20240630.htm)
+
+Notice what the disclosure does and does not tell you. It names the ratio, the floor, and the testing date, and it states compliance. It does not report the actual ratio, so the size of Netflix's margin above 3.0 is unknown from this note. On Day 17 your table reads the clause and works with it in class. The [company appendix](../appendices/a04-tesla-rivian.qmd#company-sources-by-meeting) lists every company source used in the course.
 :::
 <!-- company-context-end -->
 
@@ -26,56 +30,69 @@ An accounting amount is therefore useful both as information and as an input int
 
 ## Price a bond, then explain its interest expense
 
-A three-year bond promises annual coupons of 600 and principal of 10,000 at the end of Year 3. The market yield at issuance is 8%, with annual compounding and no issuance costs. Use the market rate to discount the promised cash flows:
+A three-year bond promises annual coupons of 800 and principal of 20,000 at the end of Year 3. The market yield at issuance is 6%, with annual compounding and no issuance costs. Use the market rate to discount the promised cash flows:
 
-$$Price=\frac{600}{1.08}+\frac{600}{1.08^2}+\frac{10,600}{1.08^3}=9,484.58.$$
+$$Price=\frac{800}{1.06}+\frac{800}{1.06^2}+\frac{20,800}{1.06^3}=18,930.80.$$
 
-The coupon rate is 600/10,000 = 6%. Since this is below the market yield, investors pay a **discount** to face value. Using the gross presentation, record **Dr Cash 9,484.58; Dr Discount on bonds 515.42; Cr Bonds payable 10,000**. The discount reduces the net carrying amount; it is not a separate resource.
+The coupon rate is 800/20,000 = 4%. Since this is below the market yield, investors pay a **discount** to face value. Using the gross presentation, record **Dr Cash 18,930.80; Dr Discount on bonds 1,069.20; Cr Bonds payable 20,000**. The discount reduces the net carrying amount; it is not a separate resource.
 
 The effective-interest method applies the issuance yield to the opening carrying amount:
 
 | Year 1 item | Calculation | Amount |
 |---|---|---:|
-| Interest expense | 9,484.58 × 8% | 758.77 |
-| Cash coupon | 10,000 × 6% | 600.00 |
-| Discount amortization | Expense − cash | 158.77 |
-| Ending carrying amount | Opening amount + amortization | 9,643.35 |
+| Interest expense | 18,930.80 × 6% | 1,135.85 |
+| Cash coupon | 20,000 × 4% | 800.00 |
+| Discount amortization | Expense − cash | 335.85 |
+| Ending carrying amount | Opening amount + amortization | 19,266.64 |
 
-Record **Dr Interest expense 758.77; Cr Cash 600; Cr Discount 158.77**. Expense exceeds cash interest because part of the borrowing cost is the increase from discounted proceeds toward the principal ultimately repaid. Round consistently; small rounding differences are acceptable.
+Record **Dr Interest expense 1,135.85; Cr Cash 800; Cr Discount 335.85**. Expense exceeds cash interest because part of the borrowing cost is the increase from discounted proceeds toward the principal ultimately repaid. The ending amount is computed from unrounded figures, so it differs by a cent from adding the rounded entries. Round consistently; small rounding differences are acceptable.
 
 At par, a 200,000 bond with a 5% coupon and 5% market yield starts at 200,000, with 10,000 annual cash interest and expense. With a coupon above the issuance market yield, the bond instead sells at a premium and expense is below its coupon. These exercises assume amortized cost and no subsequent modification, default, or fair-value election.
 
 ## A lease can create a recognized obligation
 
-For our lease bridge, the lessee owes 1,000 at each of the next two year-ends and discounts at 10%. Assume no prepayments, incentives, initial direct costs, purchase options, or other initial adjustments:
+For our lease bridge, the lessee owes 2,000 at each of the next three year-ends and discounts at 8%. Assume no prepayments, incentives, initial direct costs, purchase options, or other initial adjustments:
 
-$$Lease\ liability=1,000/1.10+1,000/1.10^2=1,735.54.$$
+$$Lease\ liability=2,000/1.08+2,000/1.08^2+2,000/1.08^3=5,154.19.$$
 
-Record **Dr Right-of-use asset 1,735.54; Cr Lease liability 1,735.54**. The asset describes a right to use the underlying property for a period; it does not claim ownership of that property. Topic 842 generally places both operating and finance leases on a lessee's balance sheet, subject to scope and elections such as the short-term exemption. Detailed classification and subsequent expense patterns are optional here. [FASB leases overview](https://fasb.org/projects/current-projects/leases-398331).
+Record **Dr Right-of-use asset 5,154.19; Cr Lease liability 5,154.19**. The asset describes a right to use the underlying property for a period; it does not claim ownership of that property. Topic 842 generally places both operating and finance leases on a lessee's balance sheet, subject to scope and elections such as the short-term exemption. Detailed classification and subsequent expense patterns are optional here. [FASB leases overview](https://fasb.org/projects/current-projects/leases-398331).
 
-## Contract A and Contract B: the same firm, different compliance
+## Two contracts: the same firm, different compliance
 
-The firm has bank loans 70, bonds 20, lease liabilities 10, EBITDA before permitted adjustments 24, and stock compensation 6, all in millions. EBITDA is an earnings subtotal before interest, taxes, depreciation, and amortization; **adjusted EBITDA** depends on which further adjustments a contract permits. Neither is automatically cash available to pay debt.
+A constructed firm has bank loans 50, bonds 30, lease liabilities 15, EBITDA before permitted adjustments 22, and stock compensation 4, all in millions. EBITDA is an earnings subtotal before interest, taxes, depreciation, and amortization; **adjusted EBITDA** depends on which further adjustments a contract permits. Neither is automatically cash available to pay debt.
 
-**Contract A** tests funded debt divided by trailing-twelve-month adjusted EBITDA at quarter-end, with a maximum of 3.50. Funded debt includes bank loans and bonds but excludes leases. Adjusted EBITDA adds stock compensation to the supplied 24 and permits no other add-backs. There are no waivers or cure rights in this numerical case.
+**Contract X** tests funded debt divided by trailing-twelve-month adjusted EBITDA at quarter-end, with a maximum of 4.00. Funded debt includes bank loans and bonds but excludes leases. Adjusted EBITDA adds stock compensation to the supplied 22 and permits no other add-backs. There are no waivers or cure rights in this numerical case.
 
-Debt = 70 + 20 = **90**; adjusted EBITDA = 24 + 6 = **30**; ratio = **3.00**. Define upper-limit ratio slack as **maximum minus actual**: 3.50 − 3.00 = **+0.50**, so the firm complies. Its debt headroom at fixed EBITDA is 3.50(30) − 90 = **15 million**, a different unit from ratio slack.
+Debt = 50 + 30 = **80**; adjusted EBITDA = 22 + 4 = **26**; ratio = 80/26 = **3.08**. Define upper-limit ratio slack as **maximum minus actual**: 4.00 − 3.08 = **+0.92**, so the firm complies. Its debt headroom at fixed EBITDA is 4.00(26) − 80 = **24 million**, a different unit from ratio slack.
 
-**Contract B** includes leases and prohibits the stock-compensation add-back, with the same limit. The ratio is 100/24 = **4.17** and slack is approximately **−0.67**: a violation under the supplied terms. Identical financial statements have produced different contractual conclusions.
+**Contract Y** includes leases and prohibits the stock-compensation add-back, with the same limit. The ratio is 95/22 = **4.32** and slack is approximately **−0.32**: a violation under the supplied terms. Identical financial statements have produced different contractual conclusions.
 
-For a **minimum** interest-coverage test, reverse the subtraction: actual minus minimum. If defined EBIT is 4.8 million, defined interest is 1.2 million, and the minimum is 3.0, actual coverage is 4.0 and slack is **+1.0**. Define the sign before interpreting it.
+### Floors and ceilings reverse the sign
+
+Slack should be positive when the firm complies, whichever direction the test runs. For a **maximum** (a ceiling, such as debt to EBITDA), slack is the maximum minus the actual ratio. For a **minimum** (a floor, such as interest coverage), reverse the subtraction: slack is the actual ratio minus the minimum. If defined EBITDA is 9.0 million, defined interest expense is 2.0 million, and the minimum is 3.0, actual coverage is 4.50 and slack is **+1.50**. Netflix's test is a floor of this kind. Define the sign before interpreting it.
 
 ## Falling performance and a threshold
 
-Return to Contract A. EBITDA before its permitted adjustment falls to 19 and the add-back remains 6. Adjusted EBITDA is **25**; debt remains 90. The ratio becomes **3.60**, with slack **−0.10**.
+Return to Contract X. EBITDA before its permitted adjustment falls to 15 and the add-back remains 4. Adjusted EBITDA is **19**; debt remains 80. The ratio becomes 80/19 = **4.21**, with slack **−0.21**.
 
-At fixed adjusted EBITDA, debt must fall to 3.50(25) = **87.5**. Repayment of **2.5 million** reaches the limit exactly. At fixed debt instead, adjusted EBITDA must reach 90/3.50 = **25.7143 million**. Those are separate scenarios, not two changes to combine.
+At fixed adjusted EBITDA, debt must fall to 4.00(19) = **76**. Repayment of **4 million** reaches the limit exactly. At fixed debt instead, adjusted EBITDA must reach 80/4.00 = **20 million**. Those are separate scenarios, not two changes to combine.
 
-A violation can alter control or bargaining rights without causing immediate liquidation or bankruptcy. Actual outcomes depend on contract terms, timing, cure provisions, waivers, and renegotiation. A maintenance test is checked periodically; an incurrence test applies when a specified action is taken. Do not assume all loans or bonds contain the same tests.
+A maintenance test is checked periodically; an incurrence test applies when a specified action is taken. Do not assume all loans or bonds contain the same tests.
+
+### From a calculated breach to an investment decision
+
+Keep four steps apart.
+
+1. **A calculated breach.** The ratio fails the test on a testing date. That is an arithmetic result under the contract's definitions.
+2. **The rights it activates.** The contract, not the arithmetic, says what the lender may then do. Typical rights include demanding repayment, raising the interest rate, or requiring consent for new spending. A breach can change control or bargaining rights without causing immediate liquidation or bankruptcy.
+3. **A later waiver or renegotiation.** The lender may agree not to exercise those rights, often in exchange for conditions or fees. A waiver is a decision made after the breach, so it is not visible in the ratio itself.
+4. **The investment response.** What the borrower then invests depends on the cash it has, the rights the lender holds, and what the two sides negotiate.
+
+Actual outcomes depend on contract terms, timing, cure provisions, waivers, and renegotiation. Our constructed Contract X grants no waiver or cure, which is why the remedies above are stated as repayment or higher earnings. On Day 18 a separate, expressly hypothetical round adds lender choices and asks your table to negotiate a decision.
 
 ## Evidence about investment and creditor control
 
-Read the **Chava–Roberts (2008) abstract**, about 15 minutes with the case. @chavaroberts2008 study how covenant violations and the associated transfer of control rights affect investment, using a regression-discontinuity design. [Publisher abstract](https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2008.01391.x).
+Read the **Chava–Roberts (2008) abstract**, about 15 minutes with the case. @chavaroberts2008 study how covenant violations and the associated transfer of control rights affect investment, using a regression-discontinuity design. [Publisher abstract](https://doi.org/10.1111/j.1540-6261.2008.01391.x). The direction of their result is that investment declines following a financial covenant violation, when creditors can use the threat of accelerating the loan to intervene. Read that result locally: it describes firms near their contractual thresholds in the authors' sample, not a fixed percentage that applies to every borrower.
 
 Weak demand could both reduce earnings and reduce desired investment. Merely comparing highly indebted firms with less indebted firms cannot distinguish that common cause from an effect of creditor control. A comparison close to each firm's contractual threshold seeks more similar observations on either side. Its causal interpretation still depends on assumptions, including continuity of other determinants and no sorting that defeats comparability at the cutoff. The constructed calculations do not perform that research design, and no universal percentage effect is assigned.
 

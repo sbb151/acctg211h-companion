@@ -7,14 +7,18 @@ description: "Ownership transactions, basic EPS, service-based equity awards, an
 ::: {.callout-note}
 ## Required route and preparation
 
-Allow **45 minutes** for the chapter and examples. Bring the distinction between an ownership transaction and income, and Chapter 4's effort incentives. All numerical company cases and histogram counts are constructed.
+Allow **45 minutes** for the chapter and examples. Bring the distinction between an ownership transaction and income, and Chapter 4's effort incentives. All numerical cases and histogram counts in the chapter are constructed; the only filed company numbers are in the Stanley Black & Decker table below.
 
 Week 10 questions 1–3 are due before Tuesday March 23, 4–5 before Thursday March 25. Drills **1–5, 7, 8** are due Sunday March 28, 2027, 11:59 p.m. Eastern. Drill 6 and the final extension are optional. Chapter 10 is **outside Quiz 3** and inside the later Quiz 4 range. No Lab 5 submission is required.
+
+The worked award, bonus and histogram below use different amounts from the Day 19 workbook (pp. 13–14). Attempt those pages yourself in class.
 :::
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 10 company prompt](../appendices/a04-tesla-rivian.qmd#company-c10) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Company connection: a restated denominator"}
+In a 2022 Form 10-K/A, Stanley Black & Decker restated its earnings per share for the year ended January 2, 2021 after correcting an error in how it had accounted for certain equity units. Basic EPS was \$7.85 both before and after the restatement. Diluted EPS changed from \$7.77 to \$7.46. [Restatement table, Form 10-K/A](https://www.sec.gov/Archives/edgar/data/93556/000009355622000004/R9.htm)
+
+On Day 19 you read diluted EPS directly from this table; you do not compute it. Before class, ask two questions. Which input to the diluted calculation, earnings or shares, did the restatement change more? And what would you need to learn, beyond the table, before concluding anything about whether anyone intended the error? The [company appendix](../appendices/a04-tesla-rivian.qmd#company-sources-by-meeting) lists every company source used in the course.
 :::
 <!-- company-context-end -->
 
@@ -34,13 +38,15 @@ $$Basic\ EPS=\frac{Net\ income-Preferred\ dividends}{Weighted\ average\ common\ 
 
 With income 2,400,000, preferred dividends 200,000, and one million weighted-average common shares, EPS is **\$2.20**. A year-end share count alone can misstate the denominator if shares changed during the year.
 
-For example, 800,000 shares outstanding from January 1 plus 240,000 issued July 1 gives 800,000 + 240,000(6/12) = **920,000 weighted-average shares**, using the supplied monthly convention. The new shares participate for half the year. Assume no splits, treasury changes, participating securities, or other complications unless a problem supplies them. Diluted EPS is optional.
+For example, 800,000 shares outstanding from January 1 plus 240,000 issued July 1 gives 800,000 + 240,000(6/12) = **920,000 weighted-average shares**, using the supplied monthly convention. The new shares participate for half the year. Assume no splits, treasury changes, participating securities, or other complications unless a problem supplies them.
+
+In this course's calculations, EPS means **basic** EPS. Diluted EPS adds shares that could be issued under options, convertible securities, and similar instruments; computing it is optional. When a filing reports diluted EPS, read it directly and note which denominator it uses.
 
 ## Employee service has a cost even without a cash payment
 
-Suppose an equity-classified restricted-stock-unit award has total grant-date fair value of 60,000 and requires three years of service starting January 1. Assume a single cliff-vesting service condition, straight-line expense, no forfeitures, no modification or remeasurement, and no shares issued during this year. Ignore taxes and diluted EPS.
+Suppose an equity-classified restricted-stock-unit award has total grant-date fair value of 90,000 and requires three years of service starting January 1. Assume a single cliff-vesting service condition, straight-line expense, no forfeitures, no modification or remeasurement, and no shares issued during this year. Ignore taxes and diluted EPS.
 
-Annual compensation expense is **60,000/3 = 20,000**. Record **Dr Compensation expense 20,000; Cr Additional paid-in capital 20,000**. If income before this expense was 120,000, net income becomes **100,000**. With 100,000 common shares outstanding all year and no preferred shares, basic EPS is **\$1.00**.
+Annual compensation expense is **90,000/3 = 30,000**. Record **Dr Compensation expense 30,000; Cr Additional paid-in capital 30,000**. If income before this expense was 180,000, net income becomes **150,000**. With 75,000 common shares outstanding all year and no preferred shares, basic EPS is **\$2.00**. The grant-date value stays fixed for this simple award; later changes in the share price do not change the expense.
 
 The entry has no current cash payment, but employees supplied services in exchange for an equity claim. Compensation expense reduces income and retained earnings; the APIC credit records the equity consideration. Both sides matter when explaining the effect on total equity.
 
@@ -48,13 +54,15 @@ A partial-year example uses the service period, not just the calendar-year label
 
 These are deliberately simple equity-classified service awards. Topic 718 distinguishes classification and award conditions; the rule cannot be applied unchanged to liability-classified or every performance/market-condition award. The grant-date measurement and equity credit are discussed in [SEC Staff Accounting Bulletin 120](https://www.sec.gov/rules-regulations/staff-guidance/staff-accounting-bulletins/staff-accounting-bulletin-120). Option pricing and those wider distinctions are extensions, not prerequisites for our calculations.
 
+The equity-compensation debate in @sec-debates returns to this example. Its motion asks whether a board should leave this expense out of its own **internal** operating-performance measure; GAAP expense and EPS stay as computed here. For the debate, the common brief adds a separate hypothetical assumption that the charge reduces operating profit. A company's public reconciliation of GAAP results to a non-GAAP measure is a third thing again: it shows how the company reports to investors, not how its board evaluates managers.
+
 ## A threshold can reward changing the number or the activity
 
-Return to the firm with income of 100,000 after equity compensation. A **separate cash bonus** of 2,000 is earned if net income **before this cash bonus but after equity compensation** reaches 105,000. That definition avoids a circular threshold calculation.
+Return to the firm with income of 150,000 after equity compensation. A **separate cash bonus** of 3,000 is earned if net income **before this cash bonus but after equity compensation** reaches 160,000. That definition avoids a circular threshold calculation.
 
-The manager proposes reducing an otherwise supported warranty expense estimate by 6,000. Before the cash bonus, income would become **106,000**, crossing the threshold. If the bonus is then recognized, final income is **104,000**. Changing an expense estimate does not itself create cash. Ask whether new product-quality, repair-cost, or claims evidence justifies the reduction independently of the bonus. An incentive to change an estimate does not establish that any particular revision is false.
+The manager proposes reducing an otherwise supported warranty expense estimate by 12,000. Before the cash bonus, income would become **162,000**, crossing the threshold. If the bonus is then recognized, final income is **159,000**. Changing an expense estimate does not itself create cash. Ask whether new product-quality, repair-cost, or claims evidence justifies the reduction independently of the bonus, and how much of it. An incentive to change an estimate does not establish that any particular revision is false.
 
-As a **separate alternative**, cancel 6,000 of employee training that otherwise would be expensed and paid this year. Income before the cash bonus again becomes 106,000. This changes a real activity and preserves 6,000 cash before the bonus payment. If the 2,000 bonus is paid now, the net current cash improvement is 4,000. Future service quality or employee retention may suffer. A decision can improve this year's accounting metric without improving the organization's long-run outcome.
+As a **separate alternative**, cancel 12,000 of employee training that otherwise would be expensed and paid this year. Income before the cash bonus again becomes 162,000. This changes a real activity and preserves 12,000 cash before the bonus payment. If the 3,000 bonus is paid now, the net current cash improvement is 9,000. A decision can improve this year's accounting metric without improving the organization's long-run outcome. Ask what the organization gives up later when it cuts the activity now.
 
 The comparison extends @sec-stewardship: incentives affect both effort and choices over what the performance measure records. An employee, board member, or lender needs evidence about the underlying activity as well as the reported number.
 
@@ -64,12 +72,12 @@ Before drawing the graph, predict what you would expect near a zero-profit thres
 
 | Interval | Count |
 |---|---:|
-| [−.02, −.01) | 18 |
-| [−.01, 0) | 10 |
-| [0, .01) | 24 |
-| [.01, .02) | 19 |
+| [−.02, −.01) | 15 |
+| [−.01, 0) | 8 |
+| [0, .01) | 21 |
+| [.01, .02) | 17 |
 
-The immediate neighbors of zero differ, 10 versus 24. Merging the negative intervals gives 28 and merging the nonnegative ones gives 43, losing the local shape. Bin width, scaling, sample selection, and the underlying economic distribution can affect that picture. These counts were invented for reasoning practice and are not empirical evidence.
+Each interval includes its left endpoint and excludes its right. The immediate neighbors of zero differ, 8 versus 21. Merging the negative intervals gives 23 and merging the nonnegative ones gives 38, losing the local shape. The Day 19 workbook uses its own invented counts; graph those yourself in class. Bin width, scaling, sample selection, and the underlying economic distribution can affect that picture. These counts were invented for reasoning practice and are not empirical evidence.
 
 Read the **Burgstahler–Dichev (1997) abstract**, about 20 minutes with the exercise. @burgstahlerdichev1997 reports distributional patterns around earnings decreases and losses in historical data. Such patterns motivate questions about reporting behavior; they do not identify which individual firm manipulated earnings. [Published article](https://doi.org/10.1016/S0165-4101(97)00017-7).
 
@@ -77,9 +85,15 @@ Similarly, a correlation between equity pay and misconduct can reflect selection
 
 ## A bounded project question
 
-After Quiz 3, complete the in-class bridge: name an accounting question, outcome, explanatory measure, available source, comparison, information dates, and one competing explanation. State a result that would change your view. Use the supplied 12-retailer panel and distinguish current-vintage historical observations from information available at a past decision date.
+After Quiz 3, your group plans the retailer comparison on workbook p. 15. Every team uses the same measures on the supplied panel of 12 retailers:
 
-The proposal is due **March 30 before class**. The Canvas project brief supplies the verified WRDS panel, formula workbook, printable tables, dictionary, source manifest, and a calculator route. All teams compare simple earnings and CFO benchmarks descriptively, with two exhibits and one justified sensitivity. The gallery is due April 18, feedback arrives by April 22, and the report is due April 29 before class. This class bridge is participation work, not an additional graded report. It does not require a WRDS pull or the legacy earnings-management notebook. Your five weekly reading answers and selected drills are the required Week 10 submissions.
+- **Outcome.** Next year's net income divided by that year's average assets (the average of opening and closing total assets).
+- **Two benchmarks.** This year's net income rate (NI over average assets) and this year's operating cash flow rate (CFO over average assets). Each is a simple forecast of next year's NI rate.
+- **Comparison.** For each benchmark, take the absolute forecast error for each retailer and average it separately by prediction year. Use all 24 matched pairs first: 12 retailers in each of fiscal 2022 and fiscal 2023.
+
+Before you open the Analysis or Outcomes tabs, the data tables, or any worked row in the project materials, record four things. **Date your prediction** of which benchmark will have the lower mean absolute error, and name the investor or board member whose decision it informs. **Preselect one sensitivity** that follows from a measurement concern, such as removing a company whose reporting scope changed. **Disclose prior exposure**: list any outcomes you have already seen. Note that the historical sheet already contains fiscal 2023, which is the outcome for the fiscal 2022 prediction. Finally, name one competing explanation and a result that would change your advice. Keep the original prediction even if later evidence changes your view.
+
+The one-page group proposal is due **March 30 before 9:05 a.m. Eastern**. The Canvas project brief supplies the verified WRDS panel, formula workbook, printable tables, dictionary, source manifest, and a calculator route; the panel stays inside the enrolled course. The gallery is due April 18, feedback arrives by April 22, and the report is due April 29 before 9:05 a.m. Eastern. The in-class planning is participation work, not an additional graded report. It does not require a WRDS pull or the legacy earnings-management notebook. Your five weekly reading answers and selected drills are the required Week 10 submissions.
 
 {{< include ../drills/drill-wk10.qmd >}}
 

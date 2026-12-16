@@ -15,8 +15,8 @@ Quiz 1 remains at the beginning of Day 8 and covers the required material in Cha
 
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 4 company prompt](../appendices/a04-tesla-rivian.qmd#company-c04) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Classroom cases this week"}
+Day 7 asks you to evaluate a fictional issuer that shows investors only some of its reports. Day 8 applies the contract example at the end of this chapter to a fictional repair shop. Both cases are constructed; neither describes an actual company. The documented Wells Fargo case comes later, in @sec-performance. An optional EV service-manager prompt remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c04).
 :::
 <!-- company-context-end -->
 ## The report does not reveal everything
@@ -64,13 +64,21 @@ This is a further version of the same model, not an additional report after the 
 
 ## How much is information worth for a decision?
 
-Consider a **separate prospective investment decision at the end of Year 1**. An investor can pay \$700 now for a claim to the same kind of Year 2 payoff. The investor has not bought it yet and can decline. This choice is distinct from valuing the claim already owned by the model enterprise.
+Consider a **separate prospective investment decision at the end of Year 1**. An investor can pay \$650 now for a claim to the same kind of Year 2 payoff. The investor has not bought it yet and can decline, earning zero. This choice is distinct from valuing the claim already owned by the model enterprise.
 
-Without a report, the claim is worth \$600, so the investor declines. With the noisy report, she buys only after a favorable result: \$720 value minus \$700 price gives \$20 of expected net benefit. A favorable report occurs with probability 0.5, so the expected benefit of having the report **before paying its fee** is \$10. An \$8 fee paid at that decision date leaves \$2 net benefit.
+Work through the decision in three steps. Record an action for each information set before computing what the report is worth.
 
-With perfect information she would buy only in the high state, when value is \$800. The expected benefit would be 0.5(\$800 − \$700) = \$50. This is an upper comparison for the information choices in this particular decision, not a general market price for perfect information.
+| Information when deciding | Value of the claim | Action at \$650 | Gain from the action |
+|---|---:|---|---:|
+| No report | \$600 | Pass | \$0 |
+| Favorable report | \$720 | Buy | \$70 |
+| Unfavorable report | \$480 | Pass | \$0 |
 
-Notice why the report helps: the investor changes her action. More precise information need not change every decision. If the price were low enough that she would buy after either report, this report would have no gross decision value in the simplified setting, even though it changes her valuation.
+Without a report the investor passes and earns zero. With the report she buys only after a favorable result. A favorable report occurs with probability 0.5, so the expected benefit of having the report **before paying its fee** is 0.5(\$70) + 0.5(\$0) = \$35. That is the most she would pay for the report. A \$20 fee paid at that decision date leaves \$15 of expected net benefit.
+
+With perfect information she would buy only in the high state, when value is \$800. The expected benefit would be 0.5(\$800 − \$650) = \$75. This is an upper comparison for the information choices in this particular decision, not a general market price for perfect information.
+
+Notice why the report helps: the investor changes her action. More precise information need not change every decision. If the price were low enough that she would buy after either report, this report would have no gross decision value in the simplified setting, even though it changes her valuation. On Day 7 your table repeats these steps at a different price and then changes how common high firms are.
 
 ## Who produces the report, and why believe it? {#sec-signaling}
 
@@ -100,18 +108,22 @@ For Campus Curb, compare the founders' unsupported sales forecast with a report 
 
 Internal controls can separate authorization, custody, and recordkeeping; reconciliations can expose differences; outside confirmation can test whether a balance exists. These mechanisms have costs and do not remove all judgment. Their purpose is to make relevant claims more dependable and errors more likely to be detected.
 
+A preparer also chooses which reports to show. A set of reports that someone selected after the outcomes were known can look accurate even when the reporting process is not. When you evaluate a track record, ask what was left out and when each report was dated relative to the decision it supposedly informed.
+
 ## Valuation and stewardship ask different questions
 
 An investor wants to know what cash flows to expect. A compensation committee also wants to know what performance reveals about management's actions. A favorable demand shock may increase value while saying little about whether a manager worked well.
 
-Use a one-period version of Campus Curb to make the distinction. A manager chooses ordinary or extra effort. Extra effort costs the manager \$30 in personal effort; ordinary effort costs zero. Good operating outcomes generate \$200 for the business and bad outcomes \$50. The good-outcome probability is 80% with extra effort and 40% with ordinary effort. The manager is risk neutral, can accept or reject a contract, and has an outside option worth \$40. Outcomes are observable; effort is not.
+Use a separate one-period enterprise to make the distinction; it is not Offer A. Good output pays \$200 and bad output pays \$50. A manager chooses ordinary or extra effort. Ordinary effort costs the manager nothing and gives good output a 40% chance. Extra effort costs the manager \$30 in personal effort and raises that chance to 80%. Both owner and manager are risk neutral. The owner observes output; only the manager observes effort. The manager can earn \$40 elsewhere (i.e., the **outside option**) and can accept or reject a contract. We assume the manager accepts when expected pay less effort cost exactly equals \$40.
 
-| Contract | Expected manager payoff: ordinary effort | Expected manager payoff: extra effort | Chosen effort |
+| Contract | Expected pay less effort cost: ordinary effort | Expected pay less effort cost: extra effort | Chosen effort |
 |---|---:|---:|---|
 | Fixed pay of \$40 | \$40 | \$40 − \$30 = \$10 | Ordinary |
-| \$20 base + \$80 if outcome is good | \$20 + 0.4(\$80) = \$52 | \$20 + 0.8(\$80) − \$30 = \$54 | Extra |
+| \$20 base + \$80 if output is good | \$20 + 0.4(\$80) = \$52 | \$20 + 0.8(\$80) − \$30 = \$54 | Extra |
 
-Both contracts meet the manager's outside option at the chosen effort. The bonus changes behavior. Expected business receipts are \$110 with ordinary effort and \$170 with extra effort. Expected compensation is \$40 under the fixed contract and \$84 under the bonus contract. Expected receipts less compensation rise from \$70 to \$86 in this example. We compare two feasible contracts; we have not proved that the second is optimal among all contracts.
+Under the fixed wage the manager chooses ordinary effort and is exactly indifferent between this job and the outside option. The acceptance assumption settles that tie. Without it, the most you can say is conditional: if the manager accepts, the owner's expected payoff follows; if the manager declines, the contract never operates. Under the bonus contract the manager strictly prefers to accept and chooses extra effort.
+
+The bonus changes behavior. Expected output is \$110 with ordinary effort and \$170 with extra effort. Expected pay is \$40 under the fixed contract and \$84 under the bonus contract. The owner's expected payoff, expected output less expected pay, rises from \$70 to \$86 in this example. We compare two feasible contracts; we have not proved that the second is optimal among all contracts.
 
 A bad outcome still occurs 20% of the time under extra effort. An outcome alone does not perfectly reveal an action. An additional measure—such as a maintenance log or peer benchmark—can help when it provides information about effort beyond the measures already used. This is the central intuition of Holmstrom's informativeness principle [@holmstrom1979]. Adding redundant metrics is not automatically helpful.
 

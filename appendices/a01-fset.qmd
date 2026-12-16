@@ -2,6 +2,10 @@
 
 The FSET traces one event across the accounting equation, income statement, and cash-flow statement. This appendix completes the operating-company example in @sec-first-accruals. It does not use the earlier present-value model's balances.
 
+::: {.callout-important title="Use this appendix as a self-check after your first Day 10 attempt"}
+This appendix works every December adjustment, including the four dated records (E1, C1, D1 and P1) that your table attempts in class. Attempt those rows and the statements on workbook pp. 15–17 first, then use the appendix to check and correct your work. The unadjusted transactions and the three guided adjustments (insurance, subscription and interest) are already worked in the chapter.
+:::
+
 ## How to read a row
 
 Use signed changes. Revenue increases income and equity; expense decreases them. The income columns **explain** the change in equity; do not add income to equity again when checking the equation. An increase in accumulated depreciation reduces net assets.
@@ -22,7 +26,7 @@ The company starts with zero balances. Cash-flow categories are operating (O), i
 | Borrow | Cash +10,000 | Note +10,000 | — | — | — | +10,000 F |
 | Buy equipment | Equipment +3,600; cash −3,600 | — | — | — | — | −3,600 I |
 | Prepay insurance | Prepaid +3,000; cash −3,000 | — | — | — | — | −3,000 O |
-| Buy supplies | Supplies +1,200; cash −1,200 | — | — | — | −1,200 O |
+| Buy supplies | Supplies +1,200; cash −1,200 | — | — | — | — | −1,200 O |
 | Collect subscription advance | Cash +5,000 | Unearned revenue +5,000 | — | — | — | +5,000 O |
 
 After these transactions, assets are 23,000 (cash 15,200, equipment 3,600, prepaid insurance 3,000, supplies 1,200); liabilities are 15,000; equity is 8,000. Income is zero at this intermediate, unadjusted stage.

@@ -7,15 +7,22 @@ description: "Use the FASB framework to evaluate reporting choices, then build C
 # From Economic Questions to Accounting Reports {#sec-standards}
 
 ::: {.callout-note title="Your route through this chapter"}
-**Week 5 · Required:** read through *A reporting choice for the class* before Day 9; finish the Campus Curb example before Day 10. Allow 50–65 minutes for the chapter across the two meetings, 15–20 minutes for the selected framework paragraphs, and 25 minutes for Week 5 drills. Full conceptual-framework chapters and the closing extension are optional.
+**Week 5 · Required:** read through *Three amounts for the same scooters* before Day 9; finish the Campus Curb operating case before Day 10. Allow 50–65 minutes for the chapter across the two meetings, 15–20 minutes for the selected framework paragraphs, and 25 minutes for Week 5 drills. Full conceptual-framework chapters and the closing extension are optional.
 
 You should be able to separate definition, recognition, measurement, and disclosure; explain the roles of the framework and GAAP; and prepare linked statements from basic transactions and adjustments.
 :::
 
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 5 company prompt](../appendices/a04-tesla-rivian.qmd#company-c05) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Company connection: Anthropic's registration statement"}
+On Day 9 your table acts as a supplier deciding whether to extend 60-day credit to Anthropic, PBC. The evidence is the company's original registration statement on Form S-1, filed with the SEC on October 26, 2026 (accession 0001628280-26-067168). Everyone uses this original filing, so the whole class sees the same periods. Your table will find it on EDGAR during class; finding it is part of the exercise.
+
+Two reading habits will help.
+
+- **Check the column before you quote a number.** A registration statement presents several periods side by side. Annual columns cover completed fiscal years and are normally audited. Interim columns cover part of a year, such as six months, and are usually labeled unaudited. Note the period, the unit (e.g., millions of dollars), and the sign before you use any amount.
+- **Read the notes, not only the statements.** The statements give amounts. The notes explain what those amounts include, how they were measured, and where risks are concentrated, such as who collects payment from customers on the company's behalf. A credit decision can turn on a single note.
+
+After class, keep the [original filing](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm) for reference. An optional EV prompt on stocks and flows remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c05).
 :::
 <!-- company-context-end -->
 ## What report would you design?
@@ -66,13 +73,17 @@ Our prior present-value examples supplied entity cash flows under explicit assum
 
 A number in the statements and an explanation in the notes do different jobs. A delivery asset's carrying amount does not tell users its estimated useful life or how that estimate was chosen. Reporting an estimate without explaining its basis can leave a reader unable to interpret it. Notes supplement the statements; they are not permission to omit an entry required by GAAP.
 
-## A reporting choice for the class
+## Three amounts for the same scooters
 
-Campus Curb paid \$3,600 for scooters. After one month their carrying amount under the supplied cost-allocation policy is \$3,500. A documented offer to buy the used scooters is \$3,200. The founders estimate \$4,200 of discounted net cash flows from continuing to operate them. You have not yet assessed the forecasts' assumptions or the offer's terms.
+A brief illustration shows why measurement questions cannot be collapsed. Campus Curb paid \$3,600 for scooters. After one month their carrying amount under the supplied cost-allocation policy is \$3,500. A documented offer to buy the used scooters is \$3,200. The founders estimate \$4,200 of discounted net cash flows from continuing to operate them. You have not yet assessed the forecasts' assumptions or the offer's terms.
 
-For a **hypothetical standard-setting exercise**, compare a cost-based report, a report using the proposed sale amount, and a report using the operating forecast. Each group represents an investor, lender, manager-evaluation committee, or preparer. Identify the decision, the attribute measured, supporting evidence, and information still needed. Propose a measurement policy and accompanying note.
+| Amount | What it measures | Evidence it needs |
+|---|---|---|
+| \$3,500 | Acquisition cost not yet allocated to expense | The purchase invoice and the depreciation policy |
+| \$3,200 | Proceeds if this particular offer were accepted, before any selling costs | The written offer and its terms |
+| \$4,200 | Value from continued use under management's assumptions | The forecast, its assumptions, and the discount rate |
 
-This exercise asks what a rule should achieve. It does not claim that the three amounts are interchangeable GAAP choices. In particular, operating value may include resources and activities beyond the scooters themselves, and an offer may not establish a market-participant fair value.
+None of the three is the scooters' "true" amount. Each answers a different question, and each depends on different evidence. Before choosing one, ask whose decision the number is meant to inform. The comparison is hypothetical. It does not claim that the three amounts are interchangeable GAAP choices. In particular, operating value may include resources and activities beyond the scooters themselves, and an offer may not establish a market-participant fair value.
 
 Standards also affect incentives and impose costs. The political-economy perspective associated with @wattszimmerman1978 encourages us to ask who benefits, who bears costs, and who participates in the process. It does not establish that every existing rule is optimal or that every disagreement is regulatory capture.
 
@@ -89,31 +100,27 @@ We now leave the one-asset valuation model and use a **new, self-contained opera
 | Buy \$1,200 of supplies for cash. | Exchange cash for supplies. |
 | Receive \$5,000 for a nonrefundable stand-ready delivery subscription covering December through March evenly. | Increase cash and a contract liability, called unearned revenue here. |
 
-Cash is now \$15,200. That is not profit: it includes owner financing, borrowing, and payment for future service.
+Cash is now \$15,200. That is not profit: it includes owner financing, borrowing, and payment for future service. Before any adjustment, total assets are \$23,000 (cash \$15,200, equipment \$3,600, prepaid insurance \$3,000, and supplies \$1,200). They equal the \$10,000 loan plus \$5,000 of unearned revenue plus \$8,000 of contributed equity.
 
 ### Accrual accounting asks what happened during the period
 
 **Accrual accounting** recognizes the effects of activity and obligations in the appropriate periods even when cash moves at another time. It can require recording a payment first as a resource or obligation, and then recognizing its use or satisfaction. Other entries record activity before cash is collected or paid. Accruals need not all involve uncertain estimates.
 
-At December 31, these seven facts require adjustments:
+At December 31, seven facts require adjustments. Each one should trace to a record. We work the first three here; they are also the three your instructor models at the start of Day 10.
 
-| Fact and stated policy | Amount | Effect on net assets and income |
-|---|---:|---|
-| One of the three insured months has elapsed. | \$1,000 | Reduce prepaid insurance; recognize insurance expense. |
-| Scooters have a three-year useful life, zero residual value, and straight-line depreciation. | 100 | Increase accumulated depreciation; recognize depreciation expense. |
-| One of four subscription months has been provided evenly. | 1,250 | Reduce unearned revenue; recognize service revenue. |
-| A count shows \$300 of unused supplies. | 900 | Reduce supplies; recognize supplies expense. |
-| A separate completed delivery job has an undisputed \$800 invoice, due in January; assume full collection. | 800 | Increase receivables; recognize service revenue. |
-| Couriers earned \$1,500 for December work, payable in January. | 1,500 | Increase wages payable; recognize wages expense. |
-| One month's interest has accumulated on the December 1 loan. | 50 | Increase interest payable; recognize interest expense. |
+| Record | Fact and stated policy | Amount | Effect on net assets and income |
+|---|---|---:|---|
+| Insurance policy (I1) | One of the three insured months, December through February, has elapsed. | \$1,000 | Reduce prepaid insurance; recognize insurance expense. |
+| Subscription contract (S1) and service log | One of four equal subscription months, December through March, has been provided. | 1,250 | Reduce unearned revenue; recognize service revenue. |
+| Signed loan note (N1) | One month's interest has accumulated on the \$10,000 loan at 6% annually. | 50 | Increase interest payable; recognize interest expense. |
 
-The interest is \$10,000 × 6% × 1/12. It is owed because time passed under the contract. A missing bill does not remove the obligation. The depreciation estimate, in contrast, depends on assumptions about useful life and residual value. Both are accounting entries, but their evidentiary questions differ.
+The interest is \$10,000 × 6% × 1/12. It is owed because time passed under the contract. A missing bill does not remove the obligation. Other adjustments depend on estimates, such as a useful life and a residual value. Both kinds are accounting entries, but their evidentiary questions differ.
 
-**Accumulated depreciation** is a contra-asset: it reduces equipment's carrying amount while preserving the original equipment cost in the records. Increasing this contra-asset by \$100 reduces net assets by \$100.
+**Accumulated depreciation** is a contra-asset: it reduces equipment's carrying amount while preserving the original equipment cost in the records. Increasing this contra-asset reduces net assets by the same amount.
 
 ### Use the financial statement effects template
 
-The **FSET** records each event's effects on assets, liabilities, equity, income, and cash flows. Income is shown separately to explain its contribution to equity; do not add it to the accounting equation a second time. For example:
+The **FSET** records each event's effects on assets, liabilities, equity, income, and cash flows. Income is shown separately to explain its contribution to equity; do not add it to the accounting equation a second time. The three worked adjustments look like this:
 
 | Adjustment | Assets | Liabilities | Equity via income | Income explanation | Cash |
 |---|---:|---:|---:|---|---:|
@@ -121,10 +128,24 @@ The **FSET** records each event's effects on assets, liabilities, equity, income
 | December subscription service | \$0 | −\$1,250 | +\$1,250 | Revenue +\$1,250 | \$0 |
 | Interest accrued | \$0 | +\$50 | −\$50 | Expense +\$50 | \$0 |
 
-Check that each row satisfies changes in assets = changes in liabilities + changes in equity. All seven adjustments have zero cash effect: the associated cash either moved earlier or will move later. [The FSET appendix](../appendices/a01-fset.qmd) provides the complete worked template and the corresponding journal entries.
+Check that each row satisfies changes in assets = changes in liabilities + changes in equity. All seven adjustments have zero cash effect: the associated cash either moved earlier or will move later.
 
-### Prepare the statements
+### Your turn on Day 10: four dated records
 
+Read the four dated business records on workbook p. 14. Enter the adjustments on p. 15. In class, one person reads the record and cites it, one enters the calculation and the signed account changes, and one checks the equation.
+
+| Record and date | What the record shows |
+|---|---|
+| E1 · Equipment register · Dec 1 | Fleet placed in service. Cost \$3,600, allocated evenly over 36 months, expected residual value \$0. |
+| C1 · Stockroom count · Dec 31 | Unused supplies costing \$300 at close; December purchases cost \$1,200. |
+| D1 · Delivery receipt · Dec 30 | Customer signed for a completed job. Invoice \$800 on account, due in January; assume full collection. |
+| P1 · Approved payroll · Dec 31 | \$1,500 approved for December courier shifts, to be paid in full with January payroll. |
+
+For each record, ask what economic event occurred, which accounts change, and whether cash moves. Then use all seven adjustments to prepare four statements: the December income statement, the statement of changes in equity, the December 31 balance sheet, and the December statement of cash flows. Workbook pp. 16–17 give the lines to complete.
+
+After your first attempt, check your work. [The FSET appendix](../appendices/a01-fset.qmd) works all seven adjustments, the journal entries, and the adjusted balances. The box below gives the completed statements. Your table also explains in class how operating cash flow, ending cash, and net income can differ in amount and sign; write that explanation before opening the box.
+
+::: {.callout-note title="Check after your Day 10 attempt: the December statements" collapse="true"}
 | December income statement | Amount |
 |---|---:|
 | Subscription and delivery revenue | \$2,050 |
@@ -156,6 +177,7 @@ The equity statement explains \$6,500 closing equity: zero opening balance + \$8
 | **Increase in cash** | **\$15,200** |
 
 The company has cash and a loss. That is not a contradiction: much of its cash came from financing and advance payment. Its future viability cannot be determined from one month's loss or cash balance alone.
+:::
 
 ### Ask a better question than “what does every entry signal?”
 
@@ -183,6 +205,6 @@ For the end-of-unit memo, use the separate assignment in the class packet. It as
 
 ## Optional extension: institutions and disagreement
 
-Compare the decision usefulness of the reporting alternatives in the class exercise with their implementation costs and incentives. Who supplies the evidence? Who can verify it? Which users can obtain extra information privately? Would a uniform convention improve comparisons even if it is imperfect for one user?
+For a hypothetical standard-setting exercise, compare reports built on each of the three scooter amounts. Weigh their decision usefulness against their implementation costs and incentives. Who supplies the evidence? Who can verify it? Which users can obtain extra information privately? Would a uniform convention improve comparisons even if it is imperfect for one user?
 
 The IASB's 2018 framework revision and FASB's framework should be identified separately when comparing stewardship discussions. Both conceptual reasoning and evidence can inform standard setting, but neither turns every disputed measurement into a uniquely correct answer. The remainder of the book examines what users do with accounting numbers and where those numbers' limits matter.

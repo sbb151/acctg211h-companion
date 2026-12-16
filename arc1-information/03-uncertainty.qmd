@@ -5,15 +5,19 @@ description: "Separate expected income from news, expected losses from priced ri
 # Value and Income Under Uncertainty {#sec-uncertainty}
 
 ::: {.callout-note title="Your route through this chapter"}
-**Week 3 · Required:** the main text and Week 3 drills. Read through *The same enterprise with an uncertain final receipt* and answer reading questions 1–3 before the first meeting; finish the main text and questions 4–5 before the second. Allow 45–60 minutes for text and worked examples, plus 20 minutes for drills. Review @eq-economic-income if the distribution/value distinction is unfamiliar.
+**Week 3 · Required:** the main text and Week 3 drills. Read through *The same enterprise with an uncertain final receipt* and answer reading questions 1–3 before the first meeting; finish the main text and questions 4–5 before the second. Allow 45–60 minutes for text and worked examples, plus 20 minutes for drills. After Day 5, attempt and self-check all five drills. Submit your work by January 28 at 9:05 a.m. Eastern. Flag remaining difficulties on 2(c)–(e) and 3. We will revisit those steps on Day 6. No second upload is due.
+
+Review @eq-economic-income if the distribution/value distinction is unfamiliar.
 
 You should be able to compute expected payoffs, value our simplified uncertain enterprise, reconcile statements after news, and explain why a lower expected payoff is different from a risk premium. No calculus or statistical software is required.
 :::
 
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 3 company prompt](../appendices/a04-tesla-rivian.qmd#company-c03) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Company connection: when did NVIDIA's news arrive?"}
+On February 26, 2025, NVIDIA announced results for its fiscal quarter ended January 26, 2025. Its earnings Form 8-K was accepted by EDGAR, the SEC's filing system, at 4:21 p.m. Eastern that Wednesday. The regular stock-market session closes at 4:00 p.m. Before Day 6, open the two public records and answer one question: **which day's closing price is the first that could reflect the filing?** [NVIDIA earnings release](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025) · [EDGAR filing record](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/0001045810-25-000021-index.htm)
+
+The returns you will use in class come from a restricted course dataset and are not reproduced here. An optional EV continuation of this chapter's model remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c03).
 :::
 <!-- company-context-end -->
 ## An uncertain outcome need not be private information
@@ -34,13 +38,17 @@ $$
 
 The weights sum to one. They describe our uncertainty, not a promise to receive part of each outcome. The actual receipt will be \$880 or \$440; it will never be \$660 in this example. An expectation can be useful even though it is not a possible realization.
 
+Keep the probability and the outcome apart. Under the given odds, one outcome resolves which payment occurs. It does not tell you whether the odds were right. A single coin toss that lands heads is not evidence that heads had a probability above 0.5.
+
 A report that estimates \$660 has not necessarily made an error when the outcome is \$440. To judge the estimate, ask what information was available when it was made, whether the probability model was appropriate, and whether that model was applied honestly and correctly. A single unfavorable outcome cannot answer all those questions.
 
 ## The same enterprise with an uncertain final receipt
 
-Return to the Campus Curb model enterprise. Keep Year 1's net cash receipt of \$660 certain. Year 2's receipt is now \$880 or \$440, with equal probability. The annual rate remains 10%, the asset has no value after Year 2, all cash receipts are immediately distributed, and there is no debt. At acquisition, everyone knows this distribution.
+Return to Offer A from @sec-certainty. Keep Year 1's net cash receipt of \$660 certain and distribute it to the owner immediately. Year 2's receipt is now \$880 or \$440, with equal probability, so its prior expected amount is still \$660. The annual rate remains 10%, the asset has no value after Year 2, and there is no debt. At acquisition, everyone knows this distribution.
 
-At the **end of Year 1**, just after the first receipt and distribution, the demand state is publicly revealed. After revelation, the appropriate Year 2 receipt is known with certainty. This timing is essential: cash is received in Year 2, but news about that cash arrives in Year 1.
+The Day 4 operating reserve does not apply here. We return to full, immediate distribution, so no cash remains inside the firm at the end of Year 1. Changing two assumptions at once would make it impossible to tell which one moved the numbers.
+
+At the **end of Year 1**, just after the first receipt and distribution, the demand state is publicly revealed to everyone at the same instant. After revelation, the appropriate Year 2 receipt is known with certainty. This timing is essential: cash is received in Year 2, but news about that cash arrives in Year 1.
 
 | Time | Cash and information |
 |---|---|
@@ -57,9 +65,13 @@ $$
 
 This is the same initial value as in the certainty case. We held the expected cash flows constant and assumed risk neutrality. Uncertainty alone has not reduced the price under these assumptions.
 
+::: {.callout-important title="Stop here before Day 5"}
+The Day 5 preparation ends with this initial valuation. In class, your table will price the remaining claim before one public outcome and then reprice it afterward. Read the rest of the chapter after that class; it checks the same-instant comparison and prepares you for Day 6.
+:::
+
 ## Separate the passage of time from news
 
-At the end of Year 1, **after paying out the first receipt but just before learning the state**, only the Year 2 claim remains. Its expected value is \$660/1.10 = \$600. There is no retained cash to add. At the same date, immediately after revelation:
+At the end of Year 1, **after paying out the first receipt but just before learning the state**, only the Year 2 claim remains. Its expected value is \$660/1.10 = \$600. There is no retained cash to add, because the full \$660 has been distributed. At the same date, immediately after revelation, the claim is worth one of two amounts:
 
 $$
 V_{1,H}=\frac{880}{1.10}=800,
@@ -67,23 +79,23 @@ V_{1,H}=\frac{880}{1.10}=800,
 V_{1,L}=\frac{440}{1.10}=400.
 $$
 
-The state changes the remaining asset value by +\$200 or −\$200 relative to the \$600 expectation. First-year income includes that surprise:
+All three values describe the same instant. The state changes the remaining asset value by +\$200 or −\$200 relative to the \$600 expectation, and nothing else changed between those measurements. That difference is the **news**.
 
-| Year 1 item | High state | Low state |
-|---|---:|---:|
-| Expected income from opening value × 10% | \$114.55 | \$114.55 |
-| Unexpected change in remaining value | +200.00 | −200.00 |
-| **Realized economic income** | **\$314.55** | **−\$85.45** |
+Now split high-state income for Year 1. The normal return is what the owner expected to earn on the opening value, \$1,145.45 × 10% = \$114.55. The news adds \$200:
 
-Verify using distributions plus the change in value:
+| Year 1 item, high state | Amount |
+|---|---:|
+| Expected income from opening value × 10% | \$114.55 |
+| Unexpected change in remaining value | +200.00 |
+| **Realized economic income** | **\$314.55** |
 
-$$
-I_{1,H}=660+800-1{,}145.45=314.55,
-$$
+Verify using the distribution plus the change in value:
 
 $$
-I_{1,L}=660+400-1{,}145.45=-85.45.
+I_{1,H}=660+800-1{,}145.45=314.55.
 $$
+
+Before Day 6, apply the same steps to the low state. Ask what the normal return is, what the news is, and what their sum implies when the cash receipt is still \$660. Week 3 drill Problems 2(c)–(e) ask for the same split with different numbers.
 
 ::: {.callout-tip title="A repeatable method"}
 1. Mark the reporting date and list what is known **then**. Do not import news that arrives later.
@@ -94,16 +106,15 @@ $$
 Comparing 800 or 400 with the opening 1,145.45 would mix news with a year's operations and passage of time.
 :::
 
-Expected first-year income, assessed at time 0, remains \$114.55 because the positive and negative surprises average to zero. The expected value of an unexpected gain or loss is zero relative to the information used to form the expectation; realized gains and losses need not be zero.
-
-::: {.callout-warning title="Cash arrived, but there is a loss"}
-In the low state, Campus Curb receives \$660 and reports an economic loss. The bad news about the remaining asset more than offsets the expected return. Cash received this year does not summarize everything learned about future receipts.
-:::
+Assessed at time 0, the expected news is zero: the possible surprises are +\$200 and −\$200 with equal chances. The expected value of an unexpected gain or loss is zero relative to the information used to form the expectation; realized gains and losses need not be zero.
 
 ## Accounting for the state revelation
 
-Here is a present-value income statement that separates the two components. We use expected economic depreciation of \$545.45 before the state revision, then record the unexpected remeasurement separately.
+A present-value income statement can show the two components on separate lines. Start from net operating receipts of \$660. Subtract **expected** economic depreciation of \$545.45, the decline in value that everyone anticipated at acquisition. Then record the gain or loss from new information on its own line. For the high state, that gives \$660 − \$545.45 + \$200 = \$314.55, the same income as the bridge above.
 
+The other statements follow the habits from @sec-certainty. The balance sheet reports what remains just after the payout and the news. The statement of changes in equity starts from \$1,145.45, adds income or subtracts a loss, and subtracts the distribution. Because both states receive and distribute the same \$660, one cash-flow statement serves both. On Day 6 your table completes the high and low columns on workbook pp. 8–9 before the class checks them. Use the box below afterward.
+
+::: {.callout-note title="Check after Day 6: both states, side by side" collapse="true"}
 | Year 1 income statement | High | Low |
 |---|---:|---:|
 | Net operating receipts | \$660.00 | \$660.00 |
@@ -121,9 +132,10 @@ Here is a present-value income statement that separates the two components. We u
 | Closing delivery asset | 800.00 | 400.00 |
 | Closing liabilities | 0.00 | 0.00 |
 
-The cash-flow statement is identical in both states: \$660 from operations, \$660 distributed, and no net change in cash. The balance sheet and income statement differ because the same cash receipt accompanies different news.
+The cash-flow statement is identical in both states: \$660 from operations, \$660 distributed, and no net change in cash. The balance sheet and income statement differ because the same cash receipt accompanies different news. In the low state, Campus Curb receives \$660 and reports an economic loss: the bad news about the remaining asset more than offsets the expected return. Cash received this year does not summarize everything learned about future receipts. The probability-weighted mean of the two incomes is \$114.55.
 
 In Year 2 there is no further surprise. Income is \$80 in the high state or \$40 in the low state, each 10% of the corresponding opening value. Lifetime income is \$394.55 in the high state and −\$45.45 in the low state. Check those totals by subtracting the initial investment from lifetime cash distributions. Their average is the certainty case's \$174.55.
+:::
 
 These are statements under a stipulated measurement model. Whether GAAP recognizes a particular forecast revision, and where, depends on the relevant accounting requirements. Economic news is not automatically a GAAP entry.
 
@@ -138,6 +150,8 @@ Consider three claims paying in two years, discounted at 5% with risk-neutral in
 | 90% chance of \$1,000; 10% chance of zero | \$900 | \$816.33 |
 
 The third claim is worth \$90.70 less than the first because its expected receipt is \$100 lower. This is the present value of expected nonpayment. It does not isolate a separate “cost of not knowing.”
+
+Notice which input changed. All three rows use the same 5% rate. The possibility of default lowered **expected cash**, and discounting that smaller amount at the same rate produces the lower value. A higher discount rate would be a different explanation: it would lower the value of every row, including the certain payment. Before accepting a risk-premium explanation for a lower price, check whether expected cash or the rate is doing the work.
 
 Outside our risk-neutral model, investors may demand compensation for bearing priced risk. Which risks affect market prices depends on the economic setting, including how payoffs co-vary with other risks investors bear. Greater variation by itself is not a complete asset-pricing theory.
 
@@ -157,14 +171,16 @@ This week's numerical cases are constructed models, not empirical findings. You 
 
 Write two sentences before seeing data: one stating the model's prediction, and another describing a result that would make you question its application. This habit prepares you for the earnings-announcement evidence in @sec-emh. A model that can “explain” every possible outcome after the fact has not supplied a useful test.
 
+The NVIDIA exercise on Day 6 applies one of these questions, when the information became available, to a real filing. In the Week 6 earnings lab you will add a dated expectations benchmark and work with the lab's own return series.
+
 ## Check your understanding
 
-If the state is revealed only in Year 2, and no other news arrives in Year 1, the Year 1 closing expected asset value remains \$600. Explain why the timing of information changes the timing of remeasurement income, even though the ultimate cash outcomes are unchanged. Then work the drills.
+Suppose the state is revealed only in Year 2. Keep the first payout, the 50/50 odds, and the 10% rate fixed, and assume no other news arrives in Year 1. What is the remaining claim worth at the Year 1 reporting date, and what is Year 1 income? Explain why the timing of information changes the timing of remeasurement income, even though the ultimate cash outcomes are unchanged. Then work the drills.
 
-Before the drills, change just the payout in the original high-state case: keep the \$660 receipt as cash until the reporting instant instead of distributing it. What are total assets and income? Does retaining cash remove the news component?
+After Day 6, change just the payout in the original high-state case: keep the \$660 receipt as cash until the reporting instant instead of distributing it. What are total assets and income? Does retaining cash remove the news component?
 
-::: {.callout-note title="Check timing and retained cash" collapse="true"}
-With delayed revelation, income is \$660 + \$600 − \$1,145.45 = \$114.55. There is no state news yet, so do not use the eventual 800 or 400 early.
+::: {.callout-note title="Check after Day 6: timing and retained cash" collapse="true"}
+With delayed revelation, the remaining claim is still worth its expected \$600 at the reporting date, and income is \$660 + \$600 − \$1,145.45 = \$114.55. There is no state news yet, so do not use the eventual 800 or 400 early.
 
 With high-state revelation and retained cash, assets are \$660 cash + \$800 remaining claim = \$1,460. Distributions are zero, so income is still \$314.55. The news component remains +\$200; retaining the receipt changes where the owner's wealth sits, not what was learned about the final payment.
 :::

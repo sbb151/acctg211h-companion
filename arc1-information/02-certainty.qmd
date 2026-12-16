@@ -12,8 +12,8 @@ You should be able to calculate present value, prepare linked statements, separa
 
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 2 company prompt](../appendices/a04-tesla-rivian.qmd#company-c02) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Optional practice"}
+The Week 2 class meetings use the Campus Curb asset in this chapter, so its numbers carry from one meeting to the next. For extra practice after Day 3, the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c02) scales the same model to a constructed EV charging installation. It is optional, not on Quiz 1, and adds no submission.
 :::
 <!-- company-context-end -->
 ## Remove one difficulty before adding another
@@ -55,10 +55,16 @@ A delivery business uses up productive resources. We create a simplified **Campu
 
 It owns one delivery asset. Net operating cash receipts, after cash operating costs, will be \$660 at the end of each of two years. The asset has no resale value after Year 2. The annual interest rate is 10%. All facts are publicly known. The enterprise buys the asset at its present value and immediately distributes each year's \$660 to owners. There are no further contributions, borrowing, or other activities.
 
+We call this pair of \$660 receipts **Offer A**. It is the baseline for the next three class meetings. Day 3 values it, Day 4 changes how much cash the owner takes out, and Day 5 changes what everyone knows about the second receipt. The operations stay the same throughout, so any change in the numbers traces to the one assumption that changed.
+
 $$
 V_0=\frac{660}{1.10}+\frac{660}{(1.10)^2}
 =600+545.45=1{,}145.45.
 $$ {#eq-certain-value}
+
+Each receipt is discounted from its own year-end: the first by one year and the second by two.
+
+**Two different questions.** The income bridge in this chapter belongs to the original owner, who buys at model value and holds the asset. A buyer who is offered the asset today at some asking price faces a different decision: does the price fall below the value of what the buyer would receive? That comparison determines whether to buy. It does not change the asset's value or the owner's income below, which start from \$1,145.45 throughout. The Day 3 bids answer the buyer's question in class; the worked bridge here answers only the owner's.
 
 Owners contribute \$1,145.45 cash; the enterprise exchanges it for the asset. Immediately afterward:
 
@@ -103,10 +109,12 @@ Of the \$660 received, \$114.55 is a return on the investment and the remainder 
 Generating income and distributing cash are different events. If the enterprise instead kept the \$660 at year-end, it would have \$660 cash plus the \$600 asset. Total value would be \$1,260, with the same \$114.55 income. A distribution reduces cash and equity; it does not reduce income.
 :::
 
-**Try a partial distribution.** Suppose Campus Curb distributes only \$400 of Year 1's receipt and keeps the rest as cash at the reporting instant. Find closing cash, total assets, equity, and income before opening the answer. Everything else is unchanged.
+Keep two assets apart. The **productive asset** is the delivery asset, worth \$600 at the end of Year 1 because one \$660 receipt remains. **Retained cash** is whatever part of the first receipt the owner leaves inside the firm. The payout decision changes only the second. It cannot make the delivery asset more or less productive.
+
+**Try a partial distribution.** Suppose Campus Curb distributes \$500 of Year 1's receipt and keeps the rest as cash at the reporting instant. Find closing cash, total assets, equity, and income before opening the answer. Everything else is unchanged.
 
 ::: {.callout-note title="Check the partial-distribution case" collapse="true"}
-Cash is \$260. The delivery asset is still worth \$600, so total assets and equity are \$860. Income is \$400 + \$860 − \$1,145.45 = \$114.55. Counting the full receipt as a distribution would count the retained \$260 twice. Changing the payout alone has not changed this year's income; future returns on retained cash are outside this reporting instant.
+Cash is \$160. The delivery asset is still worth \$600, so total assets and equity are \$760. Income is \$500 + \$760 − \$1,145.45 = \$114.55. Counting the full receipt as a distribution would count the retained \$160 twice. Changing the payout alone has not changed this year's income; future returns on retained cash are outside this reporting instant.
 :::
 
 ## Four statements that tell one story
@@ -170,12 +178,12 @@ $$
 
 Accounting income becomes approximately \$660 − \$572.73 = \$87.27 each year. Use unrounded calculations and adjust the final cent when presenting a complete rounded schedule.
 
-| Convention | Year 1 income | Year 1 closing asset | Year 2 income |
-|---|---:|---:|---:|
-| Present-value model | \$114.55 | \$600.00 | \$60.00 |
-| Equal allocation of acquisition cost | About \$87.27 | About \$572.73 | About \$87.27 |
+| Convention | Year 1 income | Year 1 closing asset | Year 2 income | Year 2 closing asset |
+|---|---:|---:|---:|---:|
+| Present-value model | \$114.55 | \$600.00 | \$60.00 | \$0.00 |
+| Equal allocation of acquisition cost | About \$87.27 | About \$572.73 | About \$87.27 | \$0.00 |
 
-The convention changes reported income timing and carrying amounts. It does not change customer payments, productivity, or economic value in this example. Both conventions recognize the same lifetime cost.
+The convention changes reported income timing and the carrying amount at the end of Year 1. The **carrying amount** is the amount at which the asset appears on the balance sheet at a date. Both conventions start from the same acquisition cost and end at the same zero carrying amount, so both recognize the same lifetime cost of \$1,145.45. Neither changes customer payments, productivity, or economic value in this example.
 
 Later we ask whether a measure helps users predict cash flows, evaluate management, compare firms, or verify reports. Selecting the measure with the largest current profit is not a sufficient answer.
 

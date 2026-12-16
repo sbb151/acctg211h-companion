@@ -6,13 +6,13 @@ description: "Four bounded debates about disclosure, measurement and incentives,
 
 
 <!-- company-context-start -->
-::: {.callout-tip title="Tesla and Rivian connection"}
-Use [the Chapter 14 company prompt](../appendices/a04-tesla-rivian.qmd#company-c14) when directed in class. Reported facts and constructed assumptions are labeled separately; this connection adds no separate submission.
+::: {.callout-tip title="Shared evidence for the four debates"}
+Each debate has one common brief, and both teams use the same evidence. The goodwill brief supplies Facebook's acquisition-date allocation for WhatsApp; the equity-compensation brief supplies Salesforce's fiscal 2026 public reconciliation; the sustainability brief supplies one fictional water-intensive data center. The climate debate has no assigned numerical exhibit; one dated company fact is introduced in class after both teams have concluded. An optional EV prompt remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c14); it adds no requirement.
 :::
 <!-- company-context-end -->
 ## Required route and purpose
 
-Read this chapter and the short common brief for the debate you are preparing. No full paper or optional technical extension becomes required because it appears in a bibliography. The four debates occur April 20, April 22, April 27 and April 29, 2027.
+Read this chapter and the short common brief for the debate you are preparing. No full paper or optional technical extension becomes required because it appears in a bibliography. The four debates occur April 20, April 22, April 27 and April 29, 2027. The motions below are identical, word for word, to the motions in the common briefs. If a version anywhere else differs, the common brief controls.
 
 The course began with a user making a decision. Certainty linked cash flows to value; uncertainty and private information made that link harder. Accrual accounting addressed timing and measurement. Market evidence asked what reported numbers reveal. Internal accounting showed that reports also change choices. The debates bring those functions together.
 
@@ -26,47 +26,53 @@ Both teams must address the strongest objection to their assigned position. Rand
 
 ## Debate 1: mandatory climate-related disclosure
 
-**April 20. Resolved: A mandatory, standardized climate-related financial disclosure regime would improve capital allocation enough to justify its compliance costs.**
+**April 20. Resolved: The benefits of mandatory climate-related financial disclosure by U.S. public companies justify its costs.**
 
-Consider economically material risks to the reporting organization, usable measurement, enforcement and burdens on firms of different sizes. The affirmative should explain how information changes a decision. The negative should compare the proposed regime with a feasible alternative, including costs of missing or inconsistent information.
+Evaluate the hypothetical mandate described in the common brief: it standardizes material risk descriptions, methods, and selected quantitative exposure measures, with proportional requirements and independent enforcement. State any further design assumptions you need. Compare the mandate with existing reporting, including voluntary disclosure. A disclosure mandate is not a direct restriction on emissions.
 
-This is a policy comparison, not a claim that a particular current rule has already produced measured benefits. The SEC adopted climate-disclosure rules in 2024, stayed them during litigation and proposed rescinding them in May 2026. A proposal to rescind is not a completed rescission. The dated institutional note must be rechecked before the debate. [SEC May 29, 2026 fact sheet](https://www.sec.gov/files/33-11421-fact-sheet.pdf).
+Both sides have room on each side of the ledger. Possible benefits include comparability across firms, lower costs for users who would otherwise gather the information themselves, and accountability for how managers handle climate-related risks. Possible costs include preparation, assurance and verification, the loss of proprietary information, and noisy measurement. The affirmative should explain whose decision changes and what information is incremental to existing reporting. The negative should compare the mandate with a feasible alternative, including the costs of missing or inconsistent information. Either side should say what credible evidence would change its estimate, and whether a financial benefit to one investor establishes a social benefit.
 
-The common brief supplies a **constructed** benefit/cost comparison. It cannot establish the effect of an actual rule. IFRS-adoption findings or stock-price associations are not direct experiments on the proposed climate policy.
+This is a policy comparison, not a claim that a particular current rule has already produced measured benefits. The SEC adopted climate-disclosure rules in March 2024, stayed them in April 2024 pending judicial review, and proposed rescinding them on May 29, 2026 (Release 33-11421). On December 13, 2026, the [SEC docket](https://www.sec.gov/rules-regulations/2026/05/s7-2026-19) still listed the rescission as a proposal, and a proposal alone does not complete a rescission. Read p. 1 of the two-page [SEC fact sheet](https://www.sec.gov/files/33-11421-fact-sheet.pdf) only; its rationale is the agency's view. The debate concerns the hypothetical mandate above, so leave legal enforceability open, and check the instructor's dated update before the debate.
+
+There is no assigned numerical comparison. In class, after both teams have concluded, the instructor introduces one dated company fact for every role to use. A single realized loss can establish neither the value of a mandate nor its attribution to climate change. IFRS-adoption findings or stock-price associations are not direct experiments on the proposed climate policy.
 
 ## Debate 2: goodwill measurement
 
-**April 22. Resolved: For a public company, acquired goodwill should be remeasured annually with both upward and downward changes recognized in income, instead of the current impairment model.**
+**April 22. Resolved: U.S. public companies should remeasure acquired goodwill annually upward and downward through income instead of using the impairment model.**
 
-For this hypothetical proposal, remeasure only the acquired-goodwill component using an explicitly documented allocation of reporting-unit value; do not recognize new internally generated goodwill separately. This restriction does not solve the difficult problem of separating the acquired component from subsequently created value. Teams must address it.
+The proposal covers only acquired goodwill already on the books; do not recognize new internally generated goodwill separately. That restriction does not solve the difficult problem of separating the acquired component from value created later. Teams must address it.
 
-The required baseline is the public-company impairment model discussed in Chapter 8: goodwill is not routinely amortized, and impairment assessment occurs annually and between annual tests when qualifying circumstances arise. Eligible private-company/not-for-profit alternatives are outside this resolution. Annual impairment testing is not the same as unrestricted annual upward/downward remeasurement. [FASB ASU 2017-04](https://storage.fasb.org/ASU2017-04.pdf).
+The baseline is the U.S. public-company impairment model discussed in @sec-lta: goodwill is not routinely amortized, and it is tested for impairment annually and between annual tests when qualifying events trigger a review. There is no annual write-up. Private-company and not-for-profit alternatives are outside this resolution. Annual impairment testing is not the same as unrestricted annual upward and downward remeasurement. For the change that simplified the test, read only "What Are the Main Provisions?" in the Summary of [FASB ASU 2017-04](https://storage.fasb.org/ASU2017-04.pdf), printed p. 2. The Codification governs; the Update explains the change.
 
-Compare delayed recognition with estimation uncertainty, managerial discretion, verification cost and implications for contracts. Do not promise that a fair-value estimate removes discretion or that an impairment-only carrying amount is an observable current value.
+Both teams use one exhibit, on common brief p. 2: Facebook's acquisition-date allocation for WhatsApp, **preliminary as reported in the 2014 10-K** ([Note 2, p. 69](https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm)). Goodwill there is a residual, consideration less identifiable net assets, exactly as in @sec-lta. Check that the acquired-user intangible enters the identifiable net assets once. The allocation is recognition at the acquisition date; the debate is about what should happen to that goodwill afterward.
+
+Compare delayed recognition with estimation uncertainty, managerial discretion, verification cost and implications for contracts. The affirmative should propose an allocation of later growth that someone else could verify. The negative should explain how the existing impairment test could delay a loss or give a manager discretion. Do not promise that a fair-value estimate removes discretion or that an impairment-only carrying amount is an observable current value.
 
 ## Debate 3: share-based compensation and performance measures
 
-**April 27. Resolved: A board should exclude expense for equity-classified employee service awards from its primary annual operating-performance measure.**
+**April 27. Resolved: Boards should exclude expense for equity-classified employee service awards from their primary annual operating-performance measure.**
 
-Use the simple service awards from Chapter 10: grant-date value is supplied, service is recognized over the specified period, and no forfeiture, modification, tax or diluted-EPS complication is required. The proposal changes the board's internal primary performance measure, not GAAP recognition.
+Use §10.3 for the method. Apply it to the **Day 19 award** on p. 13 of the Days 11–20 workbook. Recognize the fixed grant-date value of \$60,000 evenly over three years. Assume vesting with no forfeiture or modification. The motion concerns the board's **internal** primary measure; GAAP expense, EPS, taxes and the award contract stay fixed. For this exercise, assume operating profit is \$100,000 after the annual charge. Keep this example separate from the Salesforce exhibit.
 
-Both sides must acknowledge that employee services have a cost even when payment is in shares. The affirmative can argue that a particular annual measure should separate compensation policy from operating execution, but must explain how the board will still hold decision-makers accountable for the cost. The negative can argue that exclusion rewards substitution toward stock pay or obscures resource use, but must consider whether supplementary measures address a real comparison problem. Assess a reconciled GAAP-to-adjusted measure and the incentives it creates.
+Both sides must acknowledge that employee services have a cost even when payment is in shares. The affirmative can argue that a particular annual measure should separate compensation policy from operating execution, but must explain how the board will still evaluate pay choices and dilution (i.e., the reduction in existing owners' percentage interest). The negative can argue that exclusion rewards substitution toward stock pay or obscures resource use, but must consider who controlled each grant and when, and whether supplementary measures address a real comparison problem.
 
-This replaces the earlier tax-deductibility resolution. No tax-law or option-pricing prerequisite is added.
+Both teams use one public exhibit, on common brief p. 3: Salesforce's reconciliation of GAAP to non-GAAP income from operations for the fiscal year ended January 31, 2026, with its notes 2 and 3 ([Salesforce fiscal 2026 results](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Fourth-Quarter-Fiscal-2026-Results/)). Note 3 explains that a small amount of stock-based compensation sits in a different reconciling line. Ask what else you would need to identify the awards this motion covers. Keep the public reconciliation separate from the board's internal measure: the release shows how Salesforce reports to investors, not how any board evaluates its managers, and it does not settle your vote.
 
 ## Debate 4: hidden characteristics and hidden actions
 
-**April 29. Resolved: The principal benefit of mandatory sustainability reporting is improved accountability for hidden actions, rather than better information about hidden characteristics.**
+**April 29. Resolved: The principal benefit of mandatory sustainability reporting is accountability for hidden actions rather than information about hidden characteristics.**
 
-Moral hazard is a form of information asymmetry. The distinction here is **hidden action versus hidden characteristics**, not moral hazard versus information. A report can affect both. Specify a setting, a stakeholder and an outcome before arguing which mechanism is primary.
+Moral hazard is a form of information asymmetry. The distinction here is **hidden action versus hidden characteristics**, not moral hazard versus information. Recall the definitions in @sec-foundations and the stewardship discussion in @sec-stewardship. A report can affect both. Neither side has to rule out the other benefit; the question is which is principal in the setting.
 
-For example, emissions information might help a lender distinguish otherwise similar borrowers and might also help a board evaluate a manager's subsequent choices. External harm is not automatically hidden action: an observable externality can still motivate policy. Reporting alone may not change behavior unless users can act on what is learned.
+Both teams use the same setting from common brief p. 4. A utility needs computing capacity. A bidder operates a fictional data center that uses large amounts of water for cooling. Before the contract is signed, the operator knows the cooling design and the utility cannot observe it. After signing, the utility cannot directly observe how the operator maintains the water recirculation system. Workload and weather are held fixed. One question concerns the utility's choice of supplier; another concerns its later oversight or renewal. Compare each with what the utility would do without mandatory reporting, and ask what evidence would establish which benefit is larger.
+
+External harm is not automatically hidden action: an observable externality can still motivate policy, and downstream harm can persist even when everyone is fully informed. Reporting alone may not change behavior unless users can act on what is learned. If you use optional evidence, identify its population, outcome and comparison.
 
 ## Classroom format and preparation
 
-The instructor randomly assigns **eight speaking teams**, two per debate, separately from project groups. Each student belongs to one speaking team and contributes to its argument; other students serve as the audience on that date. Three audience members provide advisory evaluations. Publish the team roster and positions by March 30 so preparation time is equal.
+The instructor randomly assigns **eight speaking teams**, two per debate, separately from project groups. Each student belongs to one speaking team and contributes to its argument; other students serve as the audience on that date. Three non-presenting audience members serve as advisory judges. Publish the team roster and positions by March 30 so preparation time is equal.
 
-Each team sends its constructive argument to the instructor and opponent **48 hours before its debate**, as the syllabus requires. At a 9:05 a.m. class time, deadlines are April 18, April 20, April 25 and April 27 at 9:05 a.m. Eastern. Begin with independent reasoning; follow the syllabus's debate-specific AI rules. There is no additional late-unit individual essay.
+Each team emails its constructive argument, with sources and two pages at most, to the instructor and the opposing team **48 hours before its debate**, as the syllabus requires. At a 9:05 a.m. class time, deadlines are April 18, April 20, April 25 and April 27 at 9:05 a.m. Eastern. Begin with independent reasoning; follow the syllabus's debate-specific AI rules. There is no additional late-unit individual essay.
 
 The first three meetings use a 60-minute debate: two 8-minute constructives, two 4-minute cross-examinations, two 5-minute rebuttals, two 3-minute conclusions, and 20 minutes of audience questions. Add a 5-minute opening, 7-minute evidence debrief and 3-minute exit note for a 75-minute meeting.
 
@@ -74,7 +80,7 @@ The final debate uses 45 minutes: two 6-minute constructives, two 3-minute cross
 
 ## Evaluation rubric
 
-The debate category remains **15% of the course**. The instructor assigns the grade using this rubric; peer evaluations inform feedback. Winning the audience vote does not determine the grade.
+The debate category remains **15% of the course**. The instructor assigns the grade using this rubric; peer evaluations inform feedback. Winning the audience vote does not determine the grade, and grades reflect the argument's quality, not the position assigned.
 
 | Component | Points | Evidence of successful work |
 |---|---:|---|
@@ -85,12 +91,20 @@ The debate category remains **15% of the course**. The instructor assigns the gr
 | Audience questions | 10 | Clear answers, acknowledged limits and useful clarification |
 | Total | 100 | |
 
-Within each component, full credit requires accuracy and support; roughly three-quarters indicates a sound argument with a material gap; half indicates partial understanding with weak support; minimal credit reflects unsupported or mistaken claims. The default is a shared team score, with contribution adjustments under the syllabus. Collect members' roles and the source list with the constructive.
+Within each component, full credit requires accuracy and support; roughly three-quarters indicates a sound argument with a material gap; half indicates partial understanding with weak support; minimal credit reflects unsupported or mistaken claims. The default is a shared team score, with contribution adjustments under the syllabus. Email the two-page constructive with your sources as directed in the common brief. I will record speaking roles in class. You have no separate role submission.
 
 ## Project feedback and retrospective
 
 Project preliminary findings use a common **one-page gallery exhibit due April 18 at 11:59 p.m. Eastern**, before all final reports. Each team receives one assigned peer response and instructor feedback by April 22. The same opportunity applies to every group, independent of enrollment. Selected exhibits may inform discussion; no group waits until after its final report to receive its first feedback.
 
-The project report is due **before class April 29**. It remains in its own 15% category. The final class's one-page retrospective is participation work: identify one durable insight, one revised belief supported by evidence, one topic that needed more time, and one change you would make to the course. It is not a substitute for the cumulative final.
+Before 9:05 a.m. Eastern on April 29, submit the group report and your individual two-entry AI evaluation log. You may use the printed critique without using AI. The report remains in its own 15% category.
+
+The last 20 minutes of April 29 belong to a one-page retrospective on workbook p. 19. **Bring one page to class for participation.** Use one course example and answer three questions:
+
+1. What decision do you now analyze differently?
+2. What calculation changed your interpretation?
+3. What information or incentive limitation remains?
+
+The 9:05 a.m. time for the page means bring it to class; no upload is due for it. From 10:00 to 10:08 annotate your page alone. Discuss it with a partner until 10:15. Use the last five minutes to share or submit it in class. The retrospective is participation work, not a separate reflection submission and not a substitute for the cumulative final.
 
 Optional further reading can deepen any debate. Required assessment uses the chapter's distinctions and supplied briefs rather than technical knowledge from optional originals.

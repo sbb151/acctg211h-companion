@@ -32,6 +32,8 @@ A result that differs from your prediction is an opportunity to investigate data
 
 ## Practice and feedback
 
-Drills provide individual practice and have self-check answers. Opening-unit due dates follow the relevant class demonstrations. The first quiz covers the required material in Chapters 1–3, and a short Week 5 memo assesses transfer to a new case. The FSET appendix shows how to connect transactions to statements and journal entries.
+Drills provide individual practice and have self-check answers. Opening-unit due dates follow the relevant class demonstrations. The first quiz covers the required material in Chapters 1–3, and a short Week 5 memo assesses transfer to a new case. The FSET appendix shows how to connect transactions to statements and journal entries; use it as a self-check after your first attempt at the Day 10 adjustments.
+
+Use the worked examples to practice the method. For a class exercise, make your own attempt before you open a **Check after** box. The PDF shows those checks in full. For each graded lab, keep your first calculations and mark corrections separately as we discuss them in class. I will post the review files after the lab deadline.
 
 Follow the syllabus's AI policy. Reading questions, drills, and quizzes require your own work without AI. For permitted work, form your own analysis first, use AI to question it, and document what you accepted or rejected. The correct-looking output of a tool is not a substitute for understanding why an accounting treatment or inference is justified.
