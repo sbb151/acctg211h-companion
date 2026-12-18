@@ -7,7 +7,7 @@ description: "Four bounded debates about disclosure, measurement and incentives,
 
 <!-- company-context-start -->
 ::: {.callout-tip title="Shared evidence for the four debates"}
-Each debate has one common brief, and both teams use the same evidence. The goodwill brief supplies Facebook's acquisition-date allocation for WhatsApp; the equity-compensation brief supplies Salesforce's fiscal 2026 public reconciliation; the sustainability brief supplies one fictional water-intensive data center. The climate debate has no assigned numerical exhibit; one dated company fact is introduced in class after both teams have concluded. An optional EV prompt remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c14); it adds no requirement.
+Each debate has one common brief, and both teams use the same evidence. The goodwill brief supplies Facebook's acquisition-date allocation for WhatsApp; the equity-compensation brief supplies Salesforce's fiscal 2026 public reconciliation; the controllability brief applies Chapter 12’s materials variances to a fictional plant manager’s bonus. The climate debate has no assigned numerical exhibit; one dated company fact is introduced in class after both teams have concluded. An optional EV prompt remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c14); it adds no requirement.
 :::
 <!-- company-context-end -->
 ## Required route and purpose
@@ -58,21 +58,27 @@ Both sides must acknowledge that employee services have a cost even when payment
 
 Both teams use one public exhibit, on common brief p. 3: Salesforce's reconciliation of GAAP to non-GAAP income from operations for the fiscal year ended January 31, 2026, with its notes 2 and 3 ([Salesforce fiscal 2026 results](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Fourth-Quarter-Fiscal-2026-Results/)). Note 3 explains that a small amount of stock-based compensation sits in a different reconciling line. Ask what else you would need to identify the awards this motion covers. Keep the public reconciliation separate from the board's internal measure: the release shows how Salesforce reports to investors, not how any board evaluates its managers, and it does not settle your vote.
 
-## Debate 4: hidden characteristics and hidden actions
+## Debate 4: the controllability principle
 
-**April 29. Resolved: The principal benefit of mandatory sustainability reporting is accountability for hidden actions rather than information about hidden characteristics.**
+**April 29. Resolved: Managers should be evaluated and compensated only on the basis of financial outcomes over which they have direct control.**
 
-Moral hazard is a form of information asymmetry. The distinction here is **hidden action versus hidden characteristics**, not moral hazard versus information. Recall the definitions in @sec-foundations and the stewardship discussion in @sec-stewardship. A report can affect both. Neither side has to rule out the other benefit; the question is which is principal in the setting.
+Suppose you run a plant. Headquarters negotiates a higher price for materials. Should that decision cost you part of your bonus?
 
-Both teams use the same setting from common brief p. 4. A utility needs computing capacity. A bidder operates a fictional data center that uses large amounts of water for cooling. Before the contract is signed, the operator knows the cooling design and the utility cannot observe it. After signing, the utility cannot directly observe how the operator maintains the water recirculation system. Workload and weather are held fixed. One question concerns the utility's choice of supplier; another concerns its later oversight or renewal. Compare each with what the utility would do without mandatory reporting, and ask what evidence would establish which benefit is larger.
+The **controllability principle** ties your evaluation to outcomes you can control. The word *only* matters. You can decide when to service a machine. You can influence how much material the machine wastes, but a defective batch can increase waste even if you maintain the machine well.
 
-External harm is not automatically hidden action: an observable externality can still motivate policy, and downstream harm can persist even when everyone is fully informed. Reporting alone may not change behavior unless users can act on what is learned. If you use optional evidence, identify its population, outcome and comparison.
+Both teams use the hypothetical plant on p. 4 of the common brief. Revisit the materials variances in @sec-performance. Headquarters selects the supplier and sets the purchase price. The plant manager schedules maintenance and trains employees. Both equipment settings and the quality of incoming material can affect waste. Headquarters cannot observe the manager’s effort.
+
+For 2,000 units, the standard allows 6,000 pounds at \$5 per pound. The plant buys and uses 6,300 pounds at \$5.30. The \$3,390 unfavorable variance consists of \$1,890 for price and \$1,500 for usage. Under the current plan, each dollar of excess materials cost reduces the manager’s bonus by 10 cents. Assume the bonus can absorb the entire reduction.
+
+Compare the bonus reduction under the current plan with the reduction if headquarters excludes the price variance. Does the remaining variance measure what the manager controlled? Explain what you would want to know about the batch and the manager’s response before you set pay.
+
+The affirmative should explain how to separate responsibility for a decision from exposure to a risk and still encourage the manager to limit waste. The negative should explain when a measure that includes some risk tells headquarters enough about effort to justify using it in pay. Distinguish investigating a variance from automatically charging it to an employee. State what evidence would change your conclusion.
 
 ## Classroom format and preparation
 
 The instructor randomly assigns **eight speaking teams**, two per debate, separately from project groups. Each student belongs to one speaking team and contributes to its argument; other students serve as the audience on that date. Three non-presenting audience members serve as advisory judges. Publish the team roster and positions by March 30 so preparation time is equal.
 
-Each team emails its constructive argument, with sources and two pages at most, to the instructor and the opposing team **48 hours before its debate**, as the syllabus requires. At a 9:05 a.m. class time, deadlines are April 18, April 20, April 25 and April 27 at 9:05 a.m. Eastern. Begin with independent reasoning; follow the syllabus's debate-specific AI rules. There is no additional late-unit individual essay.
+Each team emails its constructive argument, with sources and two pages at most, to the instructor and the opposing team **at least 48 hours before its debate**. Both sections use the same deadlines of April 18, April 20, April 25 and April 27 at 9:05 a.m. Eastern. Begin with independent reasoning; follow the syllabus's debate-specific AI rules. There is no additional late-unit individual essay.
 
 The first three meetings use a 60-minute debate: two 8-minute constructives, two 4-minute cross-examinations, two 5-minute rebuttals, two 3-minute conclusions, and 20 minutes of audience questions. Add a 5-minute opening, 7-minute evidence debrief and 3-minute exit note for a 75-minute meeting.
 
@@ -105,6 +111,6 @@ The last 20 minutes of April 29 belong to a one-page retrospective on workbook p
 2. What calculation changed your interpretation?
 3. What information or incentive limitation remains?
 
-The 9:05 a.m. time for the page means bring it to class; no upload is due for it. From 10:00 to 10:08 annotate your page alone. Discuss it with a partner until 10:15. Use the last five minutes to share or submit it in class. The retrospective is participation work, not a separate reflection submission and not a substitute for the cumulative final.
+Bring the page to your own section. No advance upload is due. Use the first eight minutes of the retrospective to annotate your page alone. Discuss it with a partner for seven minutes. Use the last five minutes to share or submit it in class. The retrospective is participation work, not a separate reflection submission and not a substitute for the cumulative final.
 
 Optional further reading can deepen any debate. Required assessment uses the chapter's distinctions and supplied briefs rather than technical knowledge from optional originals.

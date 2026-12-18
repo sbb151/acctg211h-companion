@@ -25,7 +25,7 @@ Each class meeting that uses a real company draws on one dated public source tie
 | Day 27 (Ch. 14) | **One dated company fact:** Supplied in class | Test a climate-disclosure argument after both teams conclude | In class |
 | Day 28 (Ch. 14) | **Facebook and WhatsApp:** [2014 Form 10-K, Note 2](https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm) | Use a preliminary acquisition-date allocation in the goodwill debate | Common brief |
 | Day 29 (Ch. 14) | **Salesforce:** [Fiscal 2026 results](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Fourth-Quarter-Fiscal-2026-Results/) | Compare a public non-GAAP reconciliation with a board's internal measure | Common brief |
-| Day 30 (Ch. 14) | **Fictional data center:** Common brief p. 4 | Compare supplier selection with later oversight | Common brief (constructed) |
+| Day 30 (Ch. 14) | **Fictional plant** (common brief p. 4) | Compare bonus reductions with and without the price variance | Common brief (constructed) |
 | Weeks 10–15 (Ch. 10, 14) | **12 retailers:** Supplied panel, enrolled course only | Compare two earnings benchmarks in the group project | Project |
 
 Days 3–5 and 7–8 deliberately use constructed enterprises so that one assumption can change at a time; a public company's many moving inputs would hide those comparisons. Day 10 uses the constructed Campus Curb operating case, and Days 11–12, 14, 16, 18, 20–21, 24–26 use constructed cases or published research tables.
