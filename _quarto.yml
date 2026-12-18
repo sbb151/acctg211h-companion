@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: _book
+  resources:
+    - CNAME
 
 book:
   title: "ACCTG 211H Companion"
@@ -17,7 +19,7 @@ book:
     treats accounting as the institutional response to specific information-economics
     problems and develops the relevant mechanics as students encounter the questions
     those mechanics are designed to answer.
-  site-url: https://sbb151.github.io/acctg211h-companion/
+  site-url: https://acctg211h.sambonsall.com/
   repo-url: https://github.com/sbb151/acctg211h-companion
   repo-actions: [edit, issue]
   sharing: [twitter, linkedin]

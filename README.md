@@ -66,4 +66,4 @@ Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-N
 
 If you use this material in your own teaching, please cite:
 
-> Bonsall, Samuel B., IV. *ACCTG 211H Companion: An Information-Economics Introduction to Financial and Managerial Accounting.* Smeal College of Business, Penn State, 2027. https://sbb151.github.io/acctg211h-companion/
+> Bonsall, Samuel B., IV. *ACCTG 211H Companion: An Information-Economics Introduction to Financial and Managerial Accounting.* Smeal College of Business, Penn State, 2027. https://acctg211h.sambonsall.com/
