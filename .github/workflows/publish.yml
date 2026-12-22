@@ -20,7 +20,7 @@ jobs:
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
         with:
-          version: 1.5.57   # pin to a known-good Quarto release
+          version: 1.8.25   # pin to a known-good Quarto release
 
       # If chapters embed Python code chunks, set up Python and pandas
       - name: Set up Python
