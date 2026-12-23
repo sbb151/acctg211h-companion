@@ -43,7 +43,15 @@ All amounts below are thousands of dollars. A project costs 1,500 now. The year-
 | 4 | 400 | 0 | 400 | .683013 | 273.205 |
 | 5 | 300 | 300 | 600 | .620921 | 372.553 |
 
-NPV is **298.275 thousand**, or about **$298,275**. At 15% it is **$81,663**; at 20% it is **−$96,065**. The changed rate changes the decision. It does not prove which rate is appropriate. The model needs a required return compatible with the cash-flow risks, currency and timing; students are given the rate rather than asked to estimate WACC.
+NPV is **298.275 thousand**, or about **$298,275**. At 15% it is **$81,663**; at 20% it is **−$96,065**. The changed rate changes the decision. It does not prove which rate is appropriate. The model needs a required return compatible with the cash-flow risks, currency and timing; students are given the rate rather than asked to estimate WACC. @fig-npv shows NPV at each rate from 0% to 25%.
+
+::: {#fig-npv}
+::: {.companion-figure data-figure="npv"}
+![](../figures/static/npv.png){fig-alt="Line graph of the project's net present value at discount rates from 0% to 25%. The line falls as the rate rises. At 10%, NPV is $298,275, so the project adds value. The line passes below zero between 17% and 18%."}
+:::
+
+NPV of the five-year project at each discount rate. The cash flows stay the same, and only the rate changes. The rate where the line crosses zero is covered in the optional extension at the end of this chapter.
+:::
 
 The **payback period** asks when undiscounted inflows recover the investment. Cumulative inflows after years 1–4 are 400, 900, 1,400 and 1,800. With cash arriving evenly during year 4, payback is 3 + 100/400 = **3.25 years**. Under strictly end-of-year receipts it is **4 years**. State the convention. Payback ignores time value and later cash flows, so it is not a replacement for NPV.
 
@@ -64,7 +72,15 @@ There are two decisions at two dates. At **time 0**, the firm decides whether to
 | Must commercialize in either state | −4 − 8/1.10 + [.5(16)+.5(4)]/1.10² = **−3.008** |
 | May decline commercialization after seeing demand | −4 + .5[−8+16/1.10]/1.10 = **−1.025** |
 
-The option to decline adds **1.983 million**, the present value of avoiding the weak-state loss. Both policies still have negative initial NPV, so the firm should decline the research investment if these are the only benefits. Valuable flexibility does not guarantee a valuable overall project.
+The option to decline adds **1.983 million**, the present value of avoiding the weak-state loss. Both policies still have negative initial NPV, so the firm should decline the research investment if these are the only benefits. Valuable flexibility does not guarantee a valuable overall project. @fig-decline puts both decisions in one tree.
+
+::: {#fig-decline}
+::: {.companion-figure data-figure="decline"}
+![](../figures/static/decline.png){fig-alt="Decision tree in millions of dollars. At time 0, the firm decides whether to pay $4 for research. Not paying is worth $0, and paying is worth −$1.025. At time 1, demand is strong or weak, each with probability 0.5, and the firm decides whether to launch for $8. If demand is strong, launching is worth +$6.545 and declining is worth $0. If demand is weak, launching is worth −$4.364 and declining is worth $0. At time 0, a firm that must launch in both states has −$3.008, and a firm that may decline has −$1.025. The option to decline adds $1.983."}
+:::
+
+The two-stage project, in millions of dollars. Each choice is valued at the time the firm makes it, and a heavy line marks the better one. The option to decline helps, but paying for the research is still worth less than \$0.
+:::
 
 NPV is capable of valuing this contingent policy. A calculation that already conditions the follow-on cost on success already includes that flexibility; do not add it again. Uncertainty alone is not option value. Value comes from a useful future choice informed by what is learned.
 

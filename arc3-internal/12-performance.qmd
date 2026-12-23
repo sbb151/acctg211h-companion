@@ -78,7 +78,15 @@ Net income is measured after interest, and equity is what remains after debt, so
 
 A division earns $40 million on average operating assets of $200 million. The supplied capital charge is 10%. ROI is **20%** and RI is **20 million**. A project adds profit $7 million and average operating assets $50 million. Its accounting return is **14%**. After acceptance, division ROI becomes 47/250 = **18.8%**; RI becomes 47−.10(250) = **22 million**.
 
-If paid solely to raise this year's ROI, the manager sees a lower rewarded metric. If paid solely to raise RI, the project adds **2 million**. These are predictions under the stated contract; career concerns, future rewards and nonfinancial goals can change behavior.
+If paid solely to raise this year's ROI, the manager sees a lower rewarded metric. If paid solely to raise RI, the project adds **2 million**. These are predictions under the stated contract; career concerns, future rewards and nonfinancial goals can change behavior. @fig-roi draws both measures in one picture.
+
+::: {#fig-roi}
+::: {.companion-figure data-figure="roi"}
+![](../figures/static/roi.png){fig-alt="Two rectangles side by side, with width for average operating assets and height for return. The division is $200 million wide and 20% high. The project is $50 million wide and 14% high. The average height with the project is 18.8%, which is ROI. A dashed line marks the 10% capital charge. The area above that line is residual income: $20 million from the division plus $2 million from the project."}
+:::
+
+The division and the project. Width is assets and height is return, so area is operating profit. ROI is the average height. RI is the area above the 10% capital charge.
+:::
 
 The calculation does not alone establish NPV. To connect the two, supply a cash-flow model. Suppose the project pays 7 million cash at year-end, returns its entire 50 million investment then, and has no other cash flows. Average operating assets are defined as 50 million for the full operating period; no depreciation is needed because capital is fully recovered. NPV = −50 + 57/1.10 = **1.818 million**. In this deliberately specified one-period case, positive RI and NPV recommendations agree. For a depreciating multi-year asset, use the full timeline; one year's accounting return is insufficient.
 
@@ -96,7 +104,15 @@ Standard quantity allowed for actual output = 2,000 × 3 = **6,000 pounds**. All
 | Usage variance | (Actual quantity − allowed quantity) × standard price | (300)(5) = 1,500 U |
 | Total | Price + usage | 3,390 U |
 
-For costs, “unfavorable” means higher than this benchmark, not automatically a bad decision. Better material might cost more but reduce failures. Cheaper material might cause more waste. Investigate price and usage together.
+For costs, “unfavorable” means higher than this benchmark, not automatically a bad decision. Better material might cost more but reduce failures. Cheaper material might cause more waste. Investigate price and usage together. @fig-variance draws the two variances as areas.
+
+::: {#fig-variance}
+::: {.companion-figure data-figure="variance"}
+![](../figures/static/variance.png){fig-alt="A rectangle for allowed cost, 6,000 pounds wide and $5.00 high, or $30,000. A strip across the top is the price variance: $0.30 times 6,300 pounds, or $1,890 unfavorable. A strip down the right side is the usage variance: 300 pounds times $5.00, or $1,500 unfavorable. The outline around everything is the actual cost of $33,390, which is $3,390 above the allowed cost."}
+:::
+
+Pounds run across and price runs up, so each area is a dollar amount, drawn to scale. The price strip covers every pound used. The usage strip is priced at the \$5.00 standard.
+:::
 
 Price variance is sometimes recorded on quantity **purchased**, while usage variance uses quantity **used**. Week 12 Drill 1 gives purchases and Drill 2 independently gives usage. Do not add these separate drills and call the total a materials-used reconciliation. Our worked bridge sets purchases equal to usage so it does reconcile.
 

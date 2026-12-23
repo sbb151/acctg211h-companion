@@ -1,0 +1,73 @@
+/* Companion figures. The four colours carry the same meaning as in the class slides:
+   value (blue) = what something is worth; income (teal) = income earned;
+   cash (amber) = cash received or paid; ask (vermilion) = someone else's price. */
+.companion-figure {
+  --cf-paper: #ffffff; --cf-ink: #17252d; --cf-ink-2: #41525b; --cf-ink-3: #5e6e76;
+  --cf-line: #c3cdd2; --cf-grid: #e6ebed; --cf-panel: #f5f7f8;
+  --cf-value: #1d4f91; --cf-value-soft: #e3ecf7;
+  --cf-income: #0a7466; --cf-income-soft: #d8eeea;
+  --cf-cash: #f0b53c; --cf-ask: #b23a1b;
+  margin-block: .5rem 0;
+}
+body.quarto-dark .companion-figure {
+  --cf-paper: #222222; --cf-ink: #f2f4f5; --cf-ink-2: #d3dade; --cf-ink-3: #aeb9bf;
+  --cf-line: #5a656b; --cf-grid: #3a4146; --cf-panel: #2b3034;
+  --cf-value: #5e9be6; --cf-value-soft: #26374c;
+  --cf-income: #1fa68f; --cf-income-soft: #1d3f3a;
+  --cf-cash: #f0b53c; --cf-ask: #e8674a;
+}
+.companion-figure.cf-ready > p, .companion-figure.cf-ready > .quarto-figure, .companion-figure.cf-ready > figure { display: none; }
+.cf-body { color: var(--cf-ink); text-align: left; margin-bottom: .75rem; }
+.cf-body svg { display: block; width: 100%; height: auto; overflow: visible; }
+.cf-body svg text { font-family: inherit; fill: var(--cf-ink-2); font-size: 15px; }
+.cf-body svg .cf-strong { fill: var(--cf-ink); font-weight: 700; }
+.cf-body svg .cf-tick { fill: var(--cf-ink-3); font-size: 14px; font-variant-numeric: tabular-nums; }
+/* Labels that a line may cross get an outline in the page colour. */
+.cf-body svg .cf-halo { paint-order: stroke; stroke: var(--cf-paper); stroke-width: 5px; stroke-linejoin: round; }
+.cf-body svg .cf-halo.cf-onpanel { stroke: var(--cf-panel); }
+.cf-body svg .cf-question { fill: var(--cf-ink); }
+.cf-body svg .cf-num { fill: var(--cf-ink); font-weight: 700; font-size: 19px; }
+
+.cf-controls { display: grid; gap: .75rem 1.5rem; margin-bottom: 1rem; }
+.cf-control { display: grid; gap: .15rem; }
+.cf-control label { display: flex; justify-content: space-between; gap: 1rem; font-weight: 600; color: var(--cf-ink); margin: 0; }
+.cf-control .cf-label { font-weight: 600; color: var(--cf-ink); margin-bottom: .25rem; }
+.cf-control output { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cf-body input[type=range] { width: 100%; height: 32px; margin: 0; accent-color: var(--cf-ink); cursor: pointer; }
+.cf-body input[type=range]:focus-visible, .cf-body select:focus-visible, .cf-steps button:focus-visible, .cf-data summary:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.cf-steps { display: flex; flex-wrap: wrap; gap: .5rem; border: 0; padding: 0; margin: 0; }
+.cf-steps button {
+  font: inherit; font-weight: 600; min-height: 40px; padding: .35rem .9rem; border-radius: 6px;
+  border: 1px solid var(--cf-line); background: var(--cf-paper); color: var(--cf-ink); cursor: pointer;
+}
+.cf-steps button:hover { border-color: var(--cf-ink); }
+.cf-steps button[aria-pressed=true] { background: var(--cf-ink); border-color: var(--cf-ink); color: var(--cf-paper); }
+.cf-body select { font: inherit; width: 100%; max-width: 26rem; min-height: 44px; padding: .35rem .6rem; border: 1px solid var(--cf-ink-3); border-radius: 6px; background: var(--cf-paper); color: var(--cf-ink); cursor: pointer; }
+.cf-legend { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0 0 .5rem; padding: 0; list-style: none; font-size: 15px; color: var(--cf-ink-2); }
+.cf-legend li { display: flex; align-items: center; gap: .45rem; margin: 0; }
+.cf-key { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+.cf-key.cf-bar { width: 3px; height: 18px; border-radius: 1px; }
+.cf-key.cf-area { width: 18px; height: 12px; border-radius: 2px; }
+.cf-key.cf-ring { border: 2px solid var(--cf-ink-3); }
+.cf-key.cf-dash { width: 0; height: 18px; border-left: 2px dashed var(--cf-ink); border-radius: 0; }
+.cf-key.cf-box { width: 18px; height: 12px; border: 1.25px dashed var(--cf-ink-3); border-radius: 2px; }
+.cf-key.cf-frame { border: 2.5px solid var(--cf-ink); }
+.cf-key.cf-made { border: 3px solid var(--cf-income); }
+.cf-key.cf-flat { width: 24px; height: 4px; }
+.cf-key.cf-soft { background: var(--cf-income-soft); border: 1.5px solid var(--cf-income); }
+/* A short piece of a drawn line: solid or dashed. The colour comes from the figure. */
+.cf-key.cf-rule { width: 24px; height: 4px; border-radius: 1px; }
+.cf-key.cf-rule.cf-broken { mask: repeating-linear-gradient(90deg, #000 0 7px, transparent 7px 11px); -webkit-mask: repeating-linear-gradient(90deg, #000 0 7px, transparent 7px 11px); }
+.cf-say { margin: .75rem 0 0; padding: .75rem 1rem; background: var(--cf-panel); border-radius: 6px; color: var(--cf-ink); min-height: 5.2em; }
+.cf-prompt { margin: 0 0 1rem; color: var(--cf-ink); }
+.cf-data { margin-top: .75rem; color: var(--cf-ink); }
+.companion-figure .cf-data summary { cursor: pointer; font-size: .95rem; color: var(--cf-ink-2); }
+.cf-data .cf-scroll { overflow-x: auto; }
+.cf-data table { width: 100%; margin: .5rem 0 0; border-collapse: collapse; font-size: .95rem; }
+.cf-data th, .cf-data td { padding: .35rem .75rem .35rem 0; border-bottom: 1px solid var(--cf-line); text-align: right; font-variant-numeric: tabular-nums; }
+.cf-data th:first-child { text-align: left; font-weight: 400; }
+.cf-data thead th { font-weight: 600; vertical-align: bottom; }
+@media (min-width: 640px) { .cf-controls.cf-two { grid-template-columns: 1fr 1fr; } }
+@media print { .cf-controls, .cf-prompt, .cf-data { display: none; } }
+/* Still images: the same drawing with the controls removed. */
+html.cf-static .cf-controls, html.cf-static .cf-prompt, html.cf-static .cf-data, html.cf-static .cf-say { display: none; }

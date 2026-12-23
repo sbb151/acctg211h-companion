@@ -38,7 +38,15 @@ $$Basic\ EPS=\frac{Net\ income-Preferred\ dividends}{Weighted\ average\ common\ 
 
 With income 2,400,000, preferred dividends 200,000, and one million weighted-average common shares, EPS is **\$2.20**. A year-end share count alone can misstate the denominator if shares changed during the year.
 
-For example, 800,000 shares outstanding from January 1 plus 240,000 issued July 1 gives 800,000 + 240,000(6/12) = **920,000 weighted-average shares**, using the supplied monthly convention. The new shares participate for half the year. Assume no splits, treasury changes, participating securities, or other complications unless a problem supplies them.
+For example, 800,000 shares outstanding from January 1 plus 240,000 issued July 1 gives 800,000 + 240,000(6/12) = **920,000 weighted-average shares**, using the supplied monthly convention. The new shares participate for half the year. Assume no splits, treasury changes, participating securities, or other complications unless a problem supplies them. @fig-shares draws the calculation as an area.
+
+::: {#fig-shares}
+::: {.companion-figure data-figure="shares"}
+![](../figures/static/shares.png){fig-alt="Shares outstanding during the year, drawn as areas. A block of 800,000 shares runs for all 12 months. A second block of 240,000 shares sits on top of it from July 1 through December 31, or 6 months. A line at 920,000 marks the weighted average. It cuts the second block in half, and the part above the line has the same area as the gap below the line from January through June."}
+:::
+
+Shares outstanding during the year. Time runs across, so a share issued on July 1 covers half the width. The weighted average is the level height that gives the same total area.
+:::
 
 In this course's calculations, EPS means **basic** EPS. Diluted EPS adds shares that could be issued under options, convertible securities, and similar instruments; computing it is optional. When a filing reports diluted EPS, read it directly and note which denominator it uses.
 
@@ -77,7 +85,18 @@ Before drawing the graph, predict what you would expect near a zero-profit thres
 | [0, .01) | 21 |
 | [.01, .02) | 17 |
 
-Each interval includes its left endpoint and excludes its right. The immediate neighbors of zero differ, 8 versus 21. Merging the negative intervals gives 23 and merging the nonnegative ones gives 38, losing the local shape. The Day 19 workbook uses its own invented counts; graph those yourself in class. Bin width, scaling, sample selection, and the underlying economic distribution can affect that picture. These counts were invented for reasoning practice and are not empirical evidence.
+Each interval includes its left endpoint and excludes its right. The immediate neighbors of zero differ, 8 versus 21. Merging the negative intervals gives 23 and merging the nonnegative ones gives 38, losing the local shape. The Day 19 workbook uses its own invented counts; graph those yourself in class. Bin width, scaling, sample selection, and the underlying economic distribution can affect that picture. These counts were invented for reasoning practice and are not empirical evidence. After you finish your sketch, open the box below and compare it with @fig-bins.
+
+::: {.callout-note title="Check after your sketch: the same counts in wider intervals" collapse="true"}
+
+::: {#fig-bins}
+::: {.companion-figure data-figure="bins"}
+![](../figures/static/bins.png){fig-alt="Two bar graphs of the same invented counts, by earnings divided by assets. With four intervals, the counts are 15, 8, 21, and 17, and the two next to zero are 8 and 21. With two wider intervals, the counts are 23 below zero and 38 at zero or above."}
+:::
+
+The same invented counts in narrow and wide intervals. Each interval includes its left endpoint, so an observation of exactly zero is counted on the right. Wider intervals hide what happens right next to zero.
+:::
+:::
 
 Read the **Burgstahler–Dichev (1997) abstract**, about 20 minutes with the exercise. @burgstahlerdichev1997 reports distributional patterns around earnings decreases and losses in historical data. Such patterns motivate questions about reporting behavior; they do not identify which individual firm manipulated earnings. [Published article](https://doi.org/10.1016/S0165-4101(97)00017-7).
 

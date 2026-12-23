@@ -81,7 +81,15 @@ The Summit Sound Festival is the assigned case for the April 1 class, and this s
 
 At 12,000 attendees, A earns 12,000(110)−450,000 = **870,000**; B earns 12,000(80)−150,000 = **810,000**.
 
-**Break-even and crossover answer different questions.** A **break-even point** compares one contract with zero profit: the attendance at which that contract's contribution just covers its own fixed cost. Break-even attendance is 450,000/110 = 4,090.9 for A and 150,000/80 = 1,875 for B. Rounded up to whole people, A needs **4,091**; at that attendance A's contribution is 4,091 × 110 = 450,010, which covers its fixed cost and leaves \$10. B needs exactly **1,875**. A **crossover point** (here, an indifference point) compares the two contracts with each other: the attendance at which they earn the same profit. Setting 110Q−450,000 = 80Q−150,000 gives **Q = 10,000**, where both contracts earn **650,000**. Above 10,000, A's larger contribution margin wins; below it, B's lower fixed commitment helps. Neither contract is anywhere near zero profit at the crossover.
+**Break-even and crossover answer different questions.** A **break-even point** compares one contract with zero profit: the attendance at which that contract's contribution just covers its own fixed cost. Break-even attendance is 450,000/110 = 4,090.9 for A and 150,000/80 = 1,875 for B. Rounded up to whole people, A needs **4,091**; at that attendance A's contribution is 4,091 × 110 = 450,010, which covers its fixed cost and leaves \$10. B needs exactly **1,875**. A **crossover point** (here, an indifference point) compares the two contracts with each other: the attendance at which they earn the same profit. Setting 110Q−450,000 = 80Q−150,000 gives **Q = 10,000**, where both contracts earn **650,000**. Above 10,000, A's larger contribution margin wins; below it, B's lower fixed commitment helps. Neither contract is anywhere near zero profit at the crossover. @fig-cvp marks both kinds of points.
+
+::: {#fig-cvp}
+::: {.companion-figure data-figure="cvp"}
+![](../figures/static/cvp.png){fig-alt="Line graph of profit from two festival contracts as attendance goes from zero to 12,000. Contract A is a solid line that starts at a loss of $450,000 and breaks even at 4,091. Contract B is a dashed line that starts at a loss of $150,000 and breaks even at 1,875. The lines cross at 10,000 attendees, where both contracts earn $650,000. At 12,000, A earns $870,000 and B earns $810,000."}
+:::
+
+Festival profit under each contract from zero through 12,000 attendees, the range where the cost terms hold. A contract breaks even where its own line crosses zero. The two contracts earn equal profit where their lines cross each other.
+:::
 
 **Stress the forecast directly, then check with leverage.** Suppose attendance falls 20% from 12,000 to 9,600, with prices and cost terms unchanged. Compute each profit directly first: A earns 9,600(110)−450,000 = **606,000**; B earns 9,600(80)−150,000 = **618,000**. B now earns more. Profit falls by 264,000 for A and 192,000 for B, or **30.345%** and **23.704%** of base profit.
 
@@ -96,7 +104,15 @@ Return to Lake Service and use separate annual figures for all services at both 
 | Revenue shares 60%/40% | 2.4 | 1.6 | 5.6 | 5.4 |
 | Floor-space shares 25%/75% | 1.0 | 3.0 | 7.0 | 4.0 |
 
-All figures are millions. Total profit remains **11 million**. The base changes each manager's reported performance without changing total resources used. Under floor space, the gap between the two shops widens from 0.2 million to 3.0 million. Ask whether a larger reported gap should change which manager you reward, and what each manager could do to reduce the charge. A plausible base relates to resource consumption, but floor space may explain occupancy cost better than legal support. Use separate bases if their information benefits justify the effort.
+All figures are millions. Total profit remains **11 million**. The base changes each manager's reported performance without changing total resources used. Under floor space, the gap between the two shops widens from 0.2 million to 3.0 million. Ask whether a larger reported gap should change which manager you reward, and what each manager could do to reduce the charge. A plausible base relates to resource consumption, but floor space may explain occupancy cost better than legal support. Use separate bases if their information benefits justify the effort. @fig-allocation shows what each base changes.
+
+::: {#fig-allocation}
+::: {.companion-figure data-figure="allocation"}
+![](../figures/static/allocation.png){fig-alt="Bars for two shops and the company under two allocation bases, in millions. By revenue, Shop A is charged $2.4 and reports $5.6 of profit, and Shop B is charged $1.6 and reports $5.4. By floor space, Shop A is charged $1.0 and reports $7.0, and Shop B is charged $3.0 and reports $4.0. The company has $11.0 of profit after $4.0 of overhead both times."}
+:::
+
+Annual profit of the two shops and the company, with \$4 million of headquarters overhead. The allocation base changes how each shop's bar is split. The company's bar stays the same.
+:::
 
 If a division appears unprofitable after allocation, closing it creates value only if the revenue and avoidable costs lost support that conclusion. Allocated corporate rent that continues after closure is not saved. Ask what changes, over what period, and who controls it.
 

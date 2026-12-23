@@ -95,6 +95,16 @@ $$
 I_{1,H}=660+800-1{,}145.45=314.55.
 $$
 
+@fig-news shows which part of that income comes from time and which part comes from news.
+
+::: {#fig-news}
+::: {.companion-figure data-figure="news"}
+![](../figures/static/news.png){fig-alt="Graph of the value of Campus Curb's claims when demand is high. The value starts at $1,145.45 at purchase and earns a normal return of $114.55 during Year 1. Three things then happen on one date, the end of Year 1. The owner receives $660 of cash, the remaining claim is worth $600 just before the news, and the news raises it by $200 to $800."}
+:::
+
+The value of Campus Curb's claims in Year 1 when demand is high. The normal return builds over the year. The \$200 of news arrives on a single date.
+:::
+
 Before Day 6, apply the same steps to the low state. Ask what the normal return is, what the news is, and what their sum implies when the cash receipt is still \$660. Week 3 drill Problems 2(c)–(e) ask for the same split with different numbers.
 
 ::: {.callout-tip title="A repeatable method"}
@@ -135,6 +145,16 @@ The other statements follow the habits from @sec-certainty. The balance sheet re
 The cash-flow statement is identical in both states: \$660 from operations, \$660 distributed, and no net change in cash. The balance sheet and income statement differ because the same cash receipt accompanies different news. In the low state, Campus Curb receives \$660 and reports an economic loss: the bad news about the remaining asset more than offsets the expected return. Cash received this year does not summarize everything learned about future receipts. The probability-weighted mean of the two incomes is \$114.55.
 
 In Year 2 there is no further surprise. Income is \$80 in the high state or \$40 in the low state, each 10% of the corresponding opening value. Lifetime income is \$394.55 in the high state and −\$45.45 in the low state. Check those totals by subtracting the initial investment from lifetime cash distributions. Their average is the certainty case's \$174.55.
+
+@fig-news-low compares the two states on the reporting date.
+
+::: {#fig-news-low}
+::: {.companion-figure data-figure="news-low"}
+![](../figures/static/news-low.png){fig-alt="Graph of the value of Campus Curb's claims when demand is low, with the high state shown as a dashed line. The value starts at $1,145.45 and earns a normal return of $114.55 during Year 1. At the end of Year 1, the owner receives $660 of cash and the remaining claim is worth $600 just before the news. On the same date, the news lowers it by $200 to $400. In the high state it would be $800."}
+:::
+
+The same date in both states. The news is +\$200 or −\$200. The normal return and the \$660 of cash do not change.
+:::
 :::
 
 These are statements under a stipulated measurement model. Whether GAAP recognizes a particular forecast revision, and where, depends on the relevant accounting requirements. Economic news is not automatically a GAAP entry.
@@ -151,7 +171,15 @@ Consider three claims paying in two years, discounted at 5% with risk-neutral in
 
 The third claim is worth \$90.70 less than the first because its expected receipt is \$100 lower. This is the present value of expected nonpayment. It does not isolate a separate “cost of not knowing.”
 
-Notice which input changed. All three rows use the same 5% rate. The possibility of default lowered **expected cash**, and discounting that smaller amount at the same rate produces the lower value. A higher discount rate would be a different explanation: it would lower the value of every row, including the certain payment. Before accepting a risk-premium explanation for a lower price, check whether expected cash or the rate is doing the work.
+Notice which input changed. All three rows use the same 5% rate. The possibility of default lowered **expected cash**, and discounting that smaller amount at the same rate produces the lower value. A higher discount rate would be a different explanation: it would lower the value of every row, including the certain payment. Before accepting a risk-premium explanation for a lower price, check whether expected cash or the rate is doing the work. @fig-risky keeps the two inputs apart.
+
+::: {#fig-risky}
+::: {.companion-figure data-figure="risky"}
+![](../figures/static/risky.png){fig-alt="Bars for two claims at a 5% rate. Claim A pays $1,000 for certain and is worth $907.03 today. Claim B has a 90% chance of $1,000 and a 10% chance of $0. Its expected cash is $900, which is $100 less, and it is worth $816.33, which is $90.70 less."}
+:::
+
+Two ways to lower a value. A chance of nonpayment lowers the expected cash of Claim B alone. A higher rate lowers the value of both claims.
+:::
 
 Outside our risk-neutral model, investors may demand compensation for bearing priced risk. Which risks affect market prices depends on the economic setting, including how payoffs co-vary with other risks investors bear. Greater variation by itself is not a complete asset-pricing theory.
 

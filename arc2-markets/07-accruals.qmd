@@ -35,7 +35,15 @@ Lantern Tutoring, a constructed tutoring business, reports net income of 50,000.
 | Payables fall by 1,000 | −1,000 | Cash paid to suppliers exceeds this year's purchases | 54,000 |
 | Contract liabilities rise by 7,000 | +7,000 | Cash precedes the corresponding tutoring revenue | 61,000 |
 
-Here **CFO = 61,000** and **net accruals = income − CFO = −11,000**. The negative sign means operating cash exceeded income this year; it is not a sign of better or worse performance by itself. Net accruals also summarize components that can offset one another. CFO does not prove every sale was collected: the increase in receivables says otherwise. Cash collected for next term's sessions brings an obligation to provide them.
+Here **CFO = 61,000** and **net accruals = income − CFO = −11,000**. The negative sign means operating cash exceeded income this year; it is not a sign of better or worse performance by itself. Net accruals also summarize components that can offset one another. CFO does not prove every sale was collected: the increase in receivables says otherwise. Cash collected for next term's sessions brings an obligation to provide them. @fig-cfo takes the same steps one at a time.
+
+::: {#fig-cfo}
+::: {.companion-figure data-figure="cfo"}
+![](../figures/static/cfo.png){fig-alt="Lantern's path from net income of $50,000 to operating cash flow of $61,000. Depreciation adds $6,000 and gives $56,000. A rise in receivables subtracts $4,000 and gives $52,000. A fall in supplies inventory adds $3,000 and gives $55,000. A fall in payables subtracts $1,000 and gives $54,000. A rise in contract liabilities adds $7,000 and gives $61,000."}
+:::
+
+Lantern's path from net income to operating cash flow. An arrow to the right is added, and an arrow to the left is subtracted. Each arrow starts where the last one ended.
+:::
 
 For these simplified balances, an increase in a prepaid operating expense subtracts from income in the CFO reconciliation; a decrease adds back. Explain the payment and consumption dates rather than memorizing a sign without a reason.
 
@@ -58,7 +66,15 @@ Start with 6 units at 10 each, buy 9 at 12, and sell 10. There are 15 units cost
 | FIFO | 6(10) + 4(12) = 108 | 5(12) = 60 | 108 + 60 = 168 |
 | Periodic weighted average | 10(168/15) = 112 | 5(168/15) = 56 | 112 + 56 = 168 |
 
-FIFO assigns the oldest costs to sales. Periodic weighted average divides total available cost by total available units before allocating it. Cost-flow assumptions need not describe which physical unit a customer received. Cash paid for inventory is unchanged by this cost allocation, although reported COGS and ending inventory differ.
+FIFO assigns the oldest costs to sales. Periodic weighted average divides total available cost by total available units before allocating it. Cost-flow assumptions need not describe which physical unit a customer received. Cash paid for inventory is unchanged by this cost allocation, although reported COGS and ending inventory differ. @fig-layers splits the same \$168 both ways.
+
+::: {#fig-layers}
+::: {.companion-figure data-figure="layers"}
+![](../figures/static/layers.png){fig-alt="Two drawings of the $168 cost of 15 units, with units across and cost per unit up. FIFO: the 10 units sold are 6 at $10 and 4 at $12, so COGS is $108, and the 5 units left at $12 make ending inventory $60. Weighted average: every unit costs $11.20, so COGS is $112 and ending inventory is $56. Both pairs add up to $168."}
+:::
+
+The cost of the 15 units available. Width is units and height is cost per unit, so area is cost. A method decides how the \$168 is split. It does not change the \$168.
+:::
 
 For the FIFO/average-cost inventory examples here, compare cost with **net realizable value** (estimated selling price less completion, disposal, and transportation costs). If cost is 40,000 and NRV is 37,000, record a 3,000 write-down: Dr Inventory loss or COGS 3,000; Cr Inventory 3,000. The resulting carrying value is 37,000. LIFO and retail-method scope is different and is excluded. [FASB ASU 2015-11](https://storage.fasb.org/ASU_2015-11.pdf).
 

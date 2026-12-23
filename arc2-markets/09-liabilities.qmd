@@ -45,7 +45,15 @@ The effective-interest method applies the issuance yield to the opening carrying
 | Discount amortization | Expense − cash | 335.85 |
 | Ending carrying amount | Opening amount + amortization | 19,266.64 |
 
-Record **Dr Interest expense 1,135.85; Cr Cash 800; Cr Discount 335.85**. Expense exceeds cash interest because part of the borrowing cost is the increase from discounted proceeds toward the principal ultimately repaid. The ending amount is computed from unrounded figures, so it differs by a cent from adding the rounded entries. Round consistently; small rounding differences are acceptable.
+Record **Dr Interest expense 1,135.85; Cr Cash 800; Cr Discount 335.85**. Expense exceeds cash interest because part of the borrowing cost is the increase from discounted proceeds toward the principal ultimately repaid. The ending amount is computed from unrounded figures, so it differs by a cent from adding the rounded entries. Round consistently; small rounding differences are acceptable. @fig-bond follows the debt through all three years.
+
+::: {#fig-bond}
+::: {.companion-figure data-figure="bond"}
+![](../figures/static/bond.png){fig-alt="Line graph of the carrying amount of a three-year, $20,000 bond with a 4% coupon, issued at a 6% market yield. The issue price is $18,930.80. During Year 1, interest expense adds $1,135.85 and the cash coupon takes off $800.00, so the carrying amount is $19,266.64. The line repeats the same pattern and is at $20,000 at the end of Year 3, when the principal is due."}
+:::
+
+The debt on a three-year, \$20,000 bond issued at a 6% market yield. Interest expense adds to the debt during the year, and the cash coupon takes some off at year-end. After the last coupon, the debt equals the \$20,000 principal. Amounts are rounded, so a sum can differ by a cent.
+:::
 
 At par, a 200,000 bond with a 5% coupon and 5% market yield starts at 200,000, with 10,000 annual cash interest and expense. With a coupon above the issuance market yield, the bond instead sells at a premium and expense is below its coupon. These exercises assume amortized cost and no subsequent modification, default, or fair-value election.
 
@@ -75,7 +83,15 @@ Slack should be positive when the firm complies, whichever direction the test ru
 
 Return to Contract X. EBITDA before its permitted adjustment falls to 15 and the add-back remains 4. Adjusted EBITDA is **19**; debt remains 80. The ratio becomes 80/19 = **4.21**, with slack **−0.21**.
 
-At fixed adjusted EBITDA, debt must fall to 4.00(19) = **76**. Repayment of **4 million** reaches the limit exactly. At fixed debt instead, adjusted EBITDA must reach 80/4.00 = **20 million**. Those are separate scenarios, not two changes to combine.
+At fixed adjusted EBITDA, debt must fall to 4.00(19) = **76**. Repayment of **4 million** reaches the limit exactly. At fixed debt instead, adjusted EBITDA must reach 80/4.00 = **20 million**. Those are separate scenarios, not two changes to combine. @fig-covenant draws the limit and shows both scenarios.
+
+::: {#fig-covenant}
+::: {.companion-figure data-figure="covenant"}
+![](../figures/static/covenant.png){fig-alt="Two drawings of Contract X, each with a bar for $80 million of debt above four equal blocks of adjusted EBITDA. With blocks of $26 million, the limit is $104 million, the ratio is 3.08, slack is +0.92, and debt headroom is $24 million, so the firm complies. With blocks of $19 million, the limit is $76 million, the ratio is 4.21, slack is −0.21, and debt is $4 million over the limit, so the firm fails the test."}
+:::
+
+Contract X's limit is four times adjusted EBITDA, so the limit moves whenever EBITDA moves. The ratio tells you how many blocks of EBITDA it takes to match the debt.
+:::
 
 A maintenance test is checked periodically; an incurrence test applies when a specified action is taken. Do not assume all loans or bonds contain the same tests.
 

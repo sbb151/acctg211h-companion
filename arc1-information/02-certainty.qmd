@@ -45,7 +45,15 @@ $$
 | Value of remaining claim | \$907.03 | \$952.38 | \$0 after collection |
 | Cash received | — | \$0 | \$1,000 |
 
-The claim gains \$45.35 in Year 1 without a cash receipt. That is **accretion of the discount**: the payment is one year closer. It equals 5% of opening value, subject to rounding. At maturity, the \$1,000 receipt includes recovery of the investment, not just the final year's income.
+The claim gains \$45.35 in Year 1 without a cash receipt. That is **accretion of the discount**: the payment is one year closer. It equals 5% of opening value, subject to rounding. At maturity, the \$1,000 receipt includes recovery of the investment, not just the final year's income. @fig-accretion follows the value from one date to the next.
+
+::: {#fig-accretion}
+::: {.companion-figure data-figure="accretion"}
+![](../figures/static/accretion.png){fig-alt="Line graph of the value of $1,000 due in two years at 5%. The value is $907.03 today and $952.38 at the end of Year 1, a gain of $45.35 with no cash received. The $1,000 is due at the end of Year 2."}
+:::
+
+The value of \$1,000 due in two years. At 5%, the value rises by \$45.35 during Year 1, and no cash arrives.
+:::
 
 Why is present value the price in this model? If an identical certain payment could be obtained more cheaply by lending, buyers would choose lending. If the claim offered a better return than the borrowing cost, investors could borrow to acquire it. Under our trading assumptions, those opportunities prevent different prices for identical payments. This is a no-arbitrage argument; it depends on the relevant trades being possible.
 
@@ -113,9 +121,17 @@ Keep two assets apart. The **productive asset** is the delivery asset, worth \$6
 
 **Try a partial distribution.** Suppose Campus Curb distributes \$500 of Year 1's receipt and keeps the rest as cash at the reporting instant. Find closing cash, total assets, equity, and income before opening the answer. Everything else is unchanged.
 
-::: {.callout-note title="Check the partial-distribution case" collapse="true"}
-Cash is \$160. The delivery asset is still worth \$600, so total assets and equity are \$760. Income is \$500 + \$760 − \$1,145.45 = \$114.55. Counting the full receipt as a distribution would count the retained \$160 twice. Changing the payout alone has not changed this year's income; future returns on retained cash are outside this reporting instant.
+::::: {.callout-note title="Check the partial-distribution case" collapse="true"}
+Cash is \$160. The delivery asset is still worth \$600, so total assets and equity are \$760. Income is \$500 + \$760 − \$1,145.45 = \$114.55. Counting the full receipt as a distribution would count the retained \$160 twice. Changing the payout alone has not changed this year's income; future returns on retained cash are outside this reporting instant. @fig-payout shows which amounts a payout changes.
+
+::: {#fig-payout}
+::: {.companion-figure data-figure="payout"}
+![](../figures/static/payout.png){fig-alt="Three bars for the end of Year 1 after a $500 payout. Total assets are $760: a delivery asset of $600 and cash of $160. The $500 paid to the owner is outlined beside them. Equity is $760. Year 1 income is $114.55."}
 :::
+
+Total assets, equity, and income at the end of Year 1. A larger payout leaves less cash, so assets and equity are lower. Income stays at \$114.55.
+:::
+:::::
 
 ## Four statements that tell one story
 
@@ -155,7 +171,7 @@ The statements reconcile. Cash generated differs from income; income and distrib
 
 ## Complete the enterprise's life
 
-In Year 2 the asset produces its final \$660 and has no remaining value. Economic depreciation is \$600, income is \$60, and the distribution is \$660.
+In Year 2 the asset produces its final \$660 and has no remaining value. Economic depreciation is \$600, income is \$60, and the distribution is \$660. @fig-receipt splits each \$660 into capital recovered and income.
 
 | Item | Year 1 | Year 2 | Lifetime total |
 |---|---:|---:|---:|
@@ -163,6 +179,14 @@ In Year 2 the asset produces its final \$660 and has no remaining value. Economi
 | Economic depreciation | 545.45 | 600.00 | 1,145.45 |
 | Economic income | 114.55 | 60.00 | 174.55 |
 | Closing asset after distribution | 600.00 | 0.00 | — |
+
+::: {#fig-receipt}
+::: {.companion-figure data-figure="receipt"}
+![](../figures/static/receipt.png){fig-alt="Two $660 cash receipts drawn to scale, each split into two parts. Year 1: $545.45 is capital recovered and $114.55 is income. Year 2: $600.00 is capital recovered and $60.00 is income."}
+:::
+
+Each \$660 receipt under the present-value model, drawn to scale. Capital recovered equals economic depreciation for the year. Over both years it adds up to the \$1,145.45 invested.
+:::
 
 Lifetime income is receipts less the initial investment: \$1,320 − \$1,145.45 = \$174.55. Both annual incomes were knowable at acquisition. The income statements record performance but add no **new valuation information** to what everyone already knew.
 

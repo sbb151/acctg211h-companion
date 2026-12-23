@@ -83,7 +83,15 @@ A brief illustration shows why measurement questions cannot be collapsed. Campus
 | \$3,200 | Proceeds if this particular offer were accepted, before any selling costs | The written offer and its terms |
 | \$4,200 | Value from continued use under management's assumptions | The forecast, its assumptions, and the discount rate |
 
-None of the three is the scooters' "true" amount. Each answers a different question, and each depends on different evidence. Before choosing one, ask whose decision the number is meant to inform. The comparison is hypothetical. It does not claim that the three amounts are interchangeable GAAP choices. In particular, operating value may include resources and activities beyond the scooters themselves, and an offer may not establish a market-participant fair value.
+None of the three is the scooters' "true" amount. Each answers a different question, and each depends on different evidence. Before choosing one, ask whose decision the number is meant to inform. The comparison is hypothetical. It does not claim that the three amounts are interchangeable GAAP choices. In particular, operating value may include resources and activities beyond the scooters themselves, and an offer may not establish a market-participant fair value. @fig-amounts puts the evidence beside each amount.
+
+::: {#fig-amounts}
+::: {.companion-figure data-figure="amounts"}
+![](../figures/static/amounts.png){fig-alt="Three panels for the same scooters, one month after purchase. The carrying amount is $3,500. It is the acquisition cost not yet allocated to expense, and its evidence is the purchase invoice and the depreciation policy. The documented offer is $3,200. It is the proceeds if this offer is accepted, before any selling costs, and its evidence is the written offer and its terms. The founders' estimate is $4,200. It is the value from continued use under their assumptions, and its evidence is the forecast, its assumptions, and the discount rate."}
+:::
+
+Three amounts for the same scooters. The bars are drawn to scale. Each amount depends on different evidence.
+:::
 
 Standards also affect incentives and impose costs. The political-economy perspective associated with @wattszimmerman1978 encourages us to ask who benefits, who bears costs, and who participates in the process. It does not establish that every existing rule is optimal or that every disagreement is regulatory capture.
 
@@ -128,7 +136,15 @@ The **FSET** records each event's effects on assets, liabilities, equity, income
 | December subscription service | \$0 | −\$1,250 | +\$1,250 | Revenue +\$1,250 | \$0 |
 | Interest accrued | \$0 | +\$50 | −\$50 | Expense +\$50 | \$0 |
 
-Check that each row satisfies changes in assets = changes in liabilities + changes in equity. All seven adjustments have zero cash effect: the associated cash either moved earlier or will move later.
+Check that each row satisfies changes in assets = changes in liabilities + changes in equity. All seven adjustments have zero cash effect: the associated cash either moved earlier or will move later. @fig-timing shows both cases for the three worked adjustments.
+
+::: {#fig-timing}
+::: {.companion-figure data-figure="timing"}
+![](../figures/static/timing.png){fig-alt="Cash and income by month for the three worked adjustments, as of the end of December. Insurance: $3,000 of cash was paid in December, and expense is $1,000 in each month from December through February. Subscription: $5,000 of cash was received in December, and revenue is $1,250 in each month from December through March. Interest: expense is $50 in each month from December through May, and the first cash payment of $300 is due June 1."}
+:::
+
+Cash moves on one date. Expense or revenue is recorded month by month, before or after the cash. Each block is one month's share. Later months are outlined.
+:::
 
 ### Your turn on Day 10: four dated records
 

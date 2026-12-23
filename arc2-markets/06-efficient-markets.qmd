@@ -22,7 +22,15 @@ On Day 6 you located when NVIDIA's news reached the market, but you had no dated
 
 ## An increase can still disappoint
 
-Cedar Outfitters, a constructed retailer, announces annual earnings per share (EPS) of \$2.30. Last year's comparable EPS was \$2.05. A forecast published two weeks before the announcement was \$2.42. Earnings **increased by \$0.25** and **fell short of the forecast by \$0.12**. These comparisons answer different questions. News is the difference between what was learned and what was expected; it is not simply the sign of profit or its change from last year.
+Cedar Outfitters, a constructed retailer, announces annual earnings per share (EPS) of \$2.30. Last year's comparable EPS was \$2.05. A forecast published two weeks before the announcement was \$2.42. Earnings **increased by \$0.25** and **fell short of the forecast by \$0.12**. These comparisons answer different questions. News is the difference between what was learned and what was expected; it is not simply the sign of profit or its change from last year. @fig-surprise puts all three amounts on one line.
+
+::: {#fig-surprise}
+::: {.companion-figure data-figure="surprise"}
+![](../figures/static/surprise.png){fig-alt="Three amounts of earnings per share on one line, drawn to scale. Last year was $2.05, the announced amount is $2.30, and the forecast was $2.42. An arrow from last year to the announced amount shows a change of +$0.25. An arrow from the forecast back to the announced amount shows −$0.12."}
+:::
+
+Cedar's announced EPS and two benchmarks, drawn to scale. The arrows point in opposite directions because the two comparisons start from different amounts.
+:::
 
 A useful benchmark carries a date. The forecast must have been available **before** the announcement, or it cannot describe what investors expected when the news arrived. The forecast and actual number must also use the same accounting definition and share basis. A forecast of adjusted EPS cannot automatically be compared with GAAP EPS. Nor does a forecast necessarily describe every investor's expectations. In this example it is a supplied benchmark, not an observed consensus we have independently verified.
 
@@ -61,7 +69,15 @@ Cedar released its results after the close on a Tuesday, so day 0 is Wednesday. 
 | 0 | −3.1% | −0.8% | −2.3% |
 | +1 | 0.5% | 0.7% | −0.2% |
 
-The three-day CAR is 0.2% − 2.3% − 0.2% = **−2.3%**. The same release also announced a plan to close stores. Even with correct arithmetic, this window cannot identify the EPS-only effect: investors received a bundle of news. A negative CAR does not establish impending bankruptcy or job losses.
+The three-day CAR is 0.2% − 2.3% − 0.2% = **−2.3%**. The same release also announced a plan to close stores. Even with correct arithmetic, this window cannot identify the EPS-only effect: investors received a bundle of news. A negative CAR does not establish impending bankruptcy or job losses. @fig-car builds the sum one day at a time.
+
+::: {#fig-car}
+::: {.companion-figure data-figure="car"}
+![](../figures/static/car.png){fig-alt="Two linked graphs for days −1, 0, and +1. The upper graph has bars for the market return and Cedar's return: 0.4% and 0.6%, then −0.8% and −3.1%, then 0.7% and 0.5%. The gap between each pair is the abnormal return: +0.2%, −2.3%, and −0.2%. The lower graph adds the three gaps end to end, and they reach −2.3%."}
+:::
+
+Cedar's invented returns. The abnormal return is the gap between Cedar and the market. The lower graph adds the gaps end to end. After day +1, the sum is the three-day CAR.
+:::
 
 A **market model** supplies a different benchmark, $\alpha+\beta R_{market}$. You need not estimate one. With supplied $\alpha=0$, $\beta=1.2$, a market return of 1.5%, and a stock return of 3.2%, the predicted return is 1.8% and AR is **1.4%**. Beta and the benchmark choice matter. Keep all returns in compatible units.
 

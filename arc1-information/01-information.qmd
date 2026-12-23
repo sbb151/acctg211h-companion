@@ -43,7 +43,15 @@ Different problems require different responses. We need more precise language th
 | A founder knows that half the scooters have damaged batteries but does not tell a prospective investor. | One party already knows a relevant fact the other lacks. | **Information asymmetry: hidden information** |
 | After receiving investment, a founder can skip maintenance, and investors cannot observe that choice directly. | One party cannot observe another's action. | **Information asymmetry: hidden action** |
 
-**Adverse selection** arises when hidden information affects who is willing to enter a transaction or which terms they accept. **Moral hazard** arises when imperfectly observed actions affect the outcome of a relationship. These labels describe features of an economic arrangement; they do not require an assumption that everyone is dishonest.
+**Adverse selection** arises when hidden information affects who is willing to enter a transaction or which terms they accept. **Moral hazard** arises when imperfectly observed actions affect the outcome of a relationship. These labels describe features of an economic arrangement; they do not require an assumption that everyone is dishonest. @fig-sightlines draws the three situations side by side.
+
+::: {#fig-sightlines}
+::: {.companion-figure data-figure="sightlines"}
+![](../figures/static/sightlines.png){fig-alt="Three panels with founders on the left, investors on the right, and a fact between them. Shared uncertainty: neither side can know whether a storm will interrupt deliveries. Hidden information: founders know the batteries are damaged, and investors cannot see it. Before the deal, this can lead to adverse selection. Hidden action: founders choose whether to skip maintenance, and investors cannot see the choice. After the deal, this can lead to moral hazard."}
+:::
+
+What each side can see. A solid line reaches the fact. A line that stops at a wall does not.
+:::
 
 A founder may honestly know more about scooter condition than an investor. A capable employee may reasonably dislike a compensation plan that makes pay depend on weather. Reporting and contracts must work in settings containing honest mistakes, ordinary uncertainty, and conflicting incentives as well as deliberate deception.
 
@@ -67,7 +75,15 @@ But \$900 is below the reliable owner's minimum price. Reliable owners withdraw.
 
 The result is a market in repair-prone scooters, with reliable scooters excluded despite the potential gains from trading them. This is adverse selection: the price offered to a mixed pool changes who remains in it. The logic follows the problem made famous by @akerlof1970. Our example loses some beneficial trade; it does not predict that every market with asymmetric information completely collapses.
 
-An average price is not automatically an equilibrium price. Ask: *Who would accept it? Given those participants, what would buyers pay?* Beliefs about quality and participation must be consistent.
+An average price is not automatically an equilibrium price. Ask: *Who would accept it? Given those participants, what would buyers pay?* Beliefs about quality and participation must be consistent. @fig-lemons asks both questions of the scooter market.
+
+::: {#fig-lemons}
+::: {.companion-figure data-figure="lemons"}
+![](../figures/static/lemons.png){fig-alt="Twenty scooters, 10 reliable and 10 needing repairs, above a price axis. Buyers offer the $900 average. Reliable owners need at least $1,000, so the offer is $100 too low and they refuse. Owners of scooters that need repairs accept because they need only $400."}
+:::
+
+The scooter market when buyers cannot see condition. With equal numbers of each type, the \$900 average is less than the \$1,000 that a reliable owner needs.
+:::
 
 In class you will play this market twice. In the public round each seller shows the scooter's type. Before the concealed round, every card is collected, the whole balanced set is privately shuffled, and each seller receives a fresh card face down. A seller's new type therefore tells no one anything about the first round. Every seller records a response to the \$900 offer before anyone reveals a type. A small class can trade differently from this benchmark, which is why the class tally records refusals as well as sales.
 
@@ -95,7 +111,15 @@ A report organizes answers to recurring questions:
 | **Statement of changes in equity** | Why did owners' recorded claims change? | Contributions, income or loss, and distributions. |
 | **Notes** | What do the numbers mean, and what qualifications matter? | Methods, commitments, and uncertainty. |
 
-For now, learn the questions rather than detailed formats. The next chapter builds small, complete statements in a world simple enough to check every number.
+For now, learn the questions rather than detailed formats. The next chapter builds small, complete statements in a world simple enough to check every number. @fig-statements shows which question each statement answers.
+
+::: {#fig-statements}
+::: {.companion-figure data-figure="statements"}
+![](../figures/static/statements.png){fig-alt="One set of Campus Curb records feeds four statements, and each answers a question. Balance sheet, on one date: what resources and obligations exist? Income statement, over a period: what performance is reported? Statement of cash flows, over a period: where did cash come from, and where did it go? Statement of changes in equity, over a period: why did owners' recorded claims change? Notes run under all four: what do the numbers mean, and what qualifications matter?"}
+:::
+
+One set of records and four statements. The balance sheet describes one date. The other three describe a period that ends on that date. The notes explain all four.
+:::
 
 The **accounting equation** is
 

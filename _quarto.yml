@@ -71,6 +71,7 @@ format:
     include-after-body: accessibility/footer.html
     filters:
       - accessibility/tables.lua
+      - figures/figures.lua
     toc: true
     toc-depth: 3
     code-fold: false

@@ -14,7 +14,15 @@ Always check:
 
 $$\Delta A=\Delta L+\Delta E.$$
 
-A balanced row is necessary for consistency. It does not prove that the transaction occurred or that its measurement is correct.
+A balanced row is necessary for consistency. It does not prove that the transaction occurred or that its measurement is correct. @fig-template shows how one event moves through the template.
+
+::: {#fig-template}
+::: {.companion-figure data-figure="template"}
+![](../figures/static/template.png){fig-alt="One event in the template: insurance used, $1,000. Assets fall by 1,000 because prepaid insurance falls by 1,000. Liabilities do not change. Equity falls by 1,000. Income falls by 1,000 because expense rises by 1,000, which explains the change in equity. Cash flow does not change. The check reads −1,000 = 0 − 1,000."}
+:::
+
+One event in the template. The change in assets equals the change in liabilities plus the change in equity. The lower boxes explain changes already counted above, so do not add them again.
+:::
 
 ## December transactions before adjustment
 
