@@ -40,14 +40,14 @@ A job candidate might investigate whether disappointing news changes expected hi
 
 Before interpreting earnings news, understand what enters the number. In this simplified application of Topic 606, identify the customer contract and distinct performance obligations, determine the transaction price, allocate it using relative standalone selling prices, and recognize revenue when or as each obligation is satisfied. These steps organize the analysis; contractual details can change its result. [FASB revenue-recognition overview](https://fasb.org/projects/recently-completed-projects/revenue-recognition-summary).
 
-A vendor collects \$900 for a product delivered today and support over the next twelve months. The standalone prices are \$800 and \$400. Assume distinct obligations and evenly delivered support; ignore costs and taxes.
+Suppose you run Maple Bikes, a made-up company that sells electric bikes. A customer pays you \$900 for a bike delivered today and 12 months of service, one tune-up a month. The standalone prices are \$800 for the bike and \$400 for the service. Assume distinct obligations and evenly delivered service; ignore costs and taxes.
 
 | Calculation | Result |
 |---|---:|
 | Total standalone prices | 800 + 400 = 1,200 |
-| Product allocation | 900 × 800/1,200 = 600 |
-| Support allocation | 900 × 400/1,200 = 300 |
-| Support revenue each month | 300/12 = 25 |
+| Bike allocation | 900 × 800/1,200 = 600 |
+| Service allocation | 900 × 400/1,200 = 300 |
+| Service revenue each month | 300/12 = 25 |
 
 At delivery: **Dr Cash 900; Cr Revenue 600; Cr Contract liability 300.** A credit to the liability records the remaining service obligation. After one month: **Dr Contract liability 25; Cr Service revenue 25.** There is no second cash receipt. Predicting cash correctly while recognizing the entire 900 as current revenue would still overpredict earnings.
 

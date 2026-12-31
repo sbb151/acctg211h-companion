@@ -7,7 +7,7 @@ description: "Four bounded debates about disclosure, measurement and incentives,
 
 <!-- company-context-start -->
 ::: {.callout-tip title="Shared evidence for the four debates"}
-Each debate has one common brief, and both teams use the same evidence. The goodwill brief supplies Facebook's acquisition-date allocation for WhatsApp; the equity-compensation brief supplies Salesforce's fiscal 2026 public reconciliation; the controllability brief applies Chapter 12’s materials variances to a fictional plant manager’s bonus. The climate debate has no assigned numerical exhibit; one dated company fact is introduced in class after both teams have concluded. An optional EV prompt remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c14); it adds no requirement.
+Each debate has one common brief, and both teams use the same evidence. The goodwill brief supplies Facebook's acquisition-date allocation for WhatsApp; the equity-compensation brief supplies Salesforce's fiscal 2026 public reconciliation; the controllability brief applies Chapter 12’s materials variances to a plant manager’s bonus at Blue Door Pizza, a made-up company that makes frozen pizzas. The climate debate has no assigned numerical exhibit; one dated company fact is introduced in class after both teams have concluded. An optional EV prompt remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c14); it adds no requirement.
 :::
 <!-- company-context-end -->
 ## Required route and purpose
@@ -66,7 +66,7 @@ Suppose you run a plant. Headquarters negotiates a higher price for materials. S
 
 The **controllability principle** ties your evaluation to outcomes you can control. The word *only* matters. You can decide when to service a machine. You can influence how much material the machine wastes, but a defective batch can increase waste even if you maintain the machine well.
 
-Both teams use the hypothetical plant on p. 4 of the common brief. Revisit the materials variances in @sec-performance. Headquarters selects the supplier and sets the purchase price. The plant manager schedules maintenance and trains employees. Both equipment settings and the quality of incoming material can affect waste. Headquarters cannot observe the manager’s effort.
+Both teams use the Blue Door Pizza plant on p. 4 of the common brief. Revisit the materials variances in @sec-performance. Headquarters selects the supplier and sets the purchase price. The plant manager schedules maintenance and trains employees. Both equipment settings and the quality of incoming material can affect waste. Headquarters cannot observe the manager’s effort.
 
 For 2,000 units, the standard allows 6,000 pounds at \$5 per pound. The plant buys and uses 6,300 pounds at \$5.30. The \$3,390 unfavorable variance consists of \$1,890 for price and \$1,500 for usage. Under the current plan, each dollar of excess materials cost reduces the manager’s bonus by 10 cents. Assume the bonus can absorb the entire reduction.
 

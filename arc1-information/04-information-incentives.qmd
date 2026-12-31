@@ -16,7 +16,7 @@ Quiz 1 remains at the beginning of Day 8 and covers the required material in Cha
 
 <!-- company-context-start -->
 ::: {.callout-tip title="Classroom cases this week"}
-Day 7 asks you to evaluate a fictional issuer that shows investors only some of its reports. Day 8 applies the contract example at the end of this chapter to a fictional repair shop. Both cases are constructed; neither describes an actual company. The documented Wells Fargo case comes later, in @sec-performance. An optional EV service-manager prompt remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c04).
+Day 7 asks you to evaluate a made-up analyst who sells a report for \$8 and shows you only some past reports. Day 8 applies the contract example at the end of this chapter to Lake Printing, a made-up shop that prints custom T-shirts, mostly for student clubs. Both cases are constructed; neither describes an actual company. The documented Wells Fargo case comes later, in @sec-performance. An optional EV service-manager prompt remains in the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c04).
 :::
 <!-- company-context-end -->
 ## The report does not reveal everything
@@ -127,7 +127,7 @@ Several mechanisms need to be distinguished:
 | Routine accounting recognition | A transaction, obligation, or use of resources | Interest accumulated under a known loan contract. |
 | Estimation | A model applied to incomplete evidence | An estimate of uncollectible customer balances. |
 | Verifiable disclosure | Truthful evidence that can be checked if released | A signed customer contract shown to an investor. |
-| Costly signaling | An observable action that different types have different incentives to take | A warranty that is more expensive for sellers of unreliable scooters. |
+| Costly signaling | An observable action that different types have different incentives to take | A warranty that is more expensive for sellers of unreliable laptops. |
 | Misstatement | A depiction inconsistent with the relevant facts or requirements | Omitting interest merely because no bill has arrived. |
 
 A useful number need not be a costly signal. A cost by itself does not make a statement true. Equally, an estimate that later differs from the realization need not have been a misstatement.
@@ -150,7 +150,7 @@ A preparer also chooses which reports to show. A set of reports that someone sel
 
 An investor wants to know what cash flows to expect. A compensation committee also wants to know what performance reveals about management's actions. A favorable demand shock may increase value while saying little about whether a manager worked well.
 
-Use a separate one-period enterprise to make the distinction; it is not Offer A. Good output pays \$200 and bad output pays \$50. A manager chooses ordinary or extra effort. Ordinary effort costs the manager nothing and gives good output a 40% chance. Extra effort costs the manager \$30 in personal effort and raises that chance to 80%. Both owner and manager are risk neutral. The owner observes output; only the manager observes effort. The manager can earn \$40 elsewhere (i.e., the **outside option**) and can accept or reject a contract. We assume the manager accepts when expected pay less effort cost exactly equals \$40.
+Use a separate one-period enterprise to make the distinction; it is not Offer A. On Day 8 the enterprise is Lake Printing, and its **output** is the cash from sales less the cost of the shirts. Good output pays \$200 and bad output pays \$50. A manager chooses ordinary or extra effort. Ordinary effort costs the manager nothing and gives good output a 40% chance. Extra effort costs the manager \$30 in personal effort and raises that chance to 80%. Both owner and manager are risk neutral. The owner observes output; only the manager observes effort. The manager can earn \$40 elsewhere (i.e., the **outside option**) and can accept or reject a contract. We assume the manager accepts when expected pay less effort cost exactly equals \$40.
 
 | Contract | Expected pay less effort cost: ordinary effort | Expected pay less effort cost: extra effort | Chosen effort |
 |---|---:|---:|---|

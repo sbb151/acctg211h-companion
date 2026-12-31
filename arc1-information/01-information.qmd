@@ -61,9 +61,9 @@ A nonprofit director and a donor both know that next month's fundraising revenue
 
 ## Why hidden information can prevent useful trade {#sec-lemons}
 
-Suppose students are selling used scooters. Half are reliable and half need repairs. A buyer values a reliable scooter at \$1,200 and a repair-prone scooter at \$600. A reliable scooter's owner will sell for at least \$1,000; a repair-prone scooter's owner will sell for at least \$400.
+Suppose students on campus are selling used laptops because they have new ones. Half are reliable. Half shut down without warning and need repairs. A buyer values a reliable laptop at \$1,200 and a laptop that needs repairs at \$600. The owner of a reliable laptop will sell for at least \$1,000; the owner of a laptop that needs repairs will sell for at least \$400.
 
-If condition is observable, both kinds can trade. A reliable scooter can sell at any price between \$1,000 and \$1,200, and a repair-prone scooter at any price between \$400 and \$600. For each scooter, the buyer values it more than its current owner does. A price inside the interval makes both parties better off. A price at an endpoint leaves one party indifferent (i.e., no better or worse off than without the trade): at \$1,000 the reliable seller gains nothing, and at \$1,200 the buyer gains nothing. The total gain from a reliable trade is \$200 wherever the price falls; the price only divides it.
+If condition is observable, both kinds can trade. A reliable laptop can sell at any price between \$1,000 and \$1,200, and a laptop that needs repairs at any price between \$400 and \$600. For each laptop, the buyer values it more than its current owner does. A price inside the interval makes both parties better off. A price at an endpoint leaves one party indifferent (i.e., no better or worse off than without the trade): at \$1,000 the reliable seller gains nothing, and at \$1,200 the buyer gains nothing. The total gain from a reliable trade is \$200 wherever the price falls; the price only divides it.
 
 Now suppose sellers know condition but buyers cannot tell the difference. If both types were offered, the buyer's average valuation would be
 
@@ -71,35 +71,35 @@ $$
 0.5(1{,}200)+0.5(600)=900.
 $$
 
-But \$900 is below the reliable owner's minimum price. Reliable owners withdraw. Buyers must revise their beliefs about the scooters still offered: the original half-and-half composition no longer describes the market. If only repair-prone scooters remain, a buyer values a scooter at \$600.
+But \$900 is below the reliable owner's minimum price. Reliable owners withdraw. Buyers must revise their beliefs about the laptops still offered: the original half-and-half composition no longer describes the market. If only laptops that need repairs remain, a buyer values a laptop at \$600.
 
-The result is a market in repair-prone scooters, with reliable scooters excluded despite the potential gains from trading them. This is adverse selection: the price offered to a mixed pool changes who remains in it. The logic follows the problem made famous by @akerlof1970. Our example loses some beneficial trade; it does not predict that every market with asymmetric information completely collapses.
+The result is a market in laptops that need repairs, with reliable laptops excluded despite the potential gains from trading them. This is adverse selection: the price offered to a mixed pool changes who remains in it. The logic follows the problem made famous by @akerlof1970. Our example loses some beneficial trade; it does not predict that every market with asymmetric information completely collapses.
 
-An average price is not automatically an equilibrium price. Ask: *Who would accept it? Given those participants, what would buyers pay?* Beliefs about quality and participation must be consistent. @fig-lemons asks both questions of the scooter market.
+An average price is not automatically an equilibrium price. Ask: *Who would accept it? Given those participants, what would buyers pay?* Beliefs about quality and participation must be consistent. @fig-lemons asks both questions of the laptop market.
 
 ::: {#fig-lemons}
 ::: {.companion-figure data-figure="lemons"}
-![](../figures/static/lemons.png){fig-alt="Twenty scooters, 10 reliable and 10 needing repairs, above a price axis. Buyers offer the $900 average. Reliable owners need at least $1,000, so the offer is $100 too low and they refuse. Owners of scooters that need repairs accept because they need only $400."}
+![](../figures/static/lemons.png){fig-alt="Twenty laptops, 10 reliable and 10 needing repairs, above a price axis. Buyers offer the $900 average. Reliable owners need at least $1,000, so the offer is $100 too low and they refuse. Owners of laptops that need repairs accept because they need only $400."}
 :::
 
-The scooter market when buyers cannot see condition. With equal numbers of each type, the \$900 average is less than the \$1,000 that a reliable owner needs.
+The market for used laptops when buyers cannot see condition. With equal numbers of each type, the \$900 average is less than the \$1,000 that a reliable owner needs.
 :::
 
-In class you will play this market twice. In the public round each seller shows the scooter's type. Before the concealed round, every card is collected, the whole balanced set is privately shuffled, and each seller receives a fresh card face down. A seller's new type therefore tells no one anything about the first round. Every seller records a response to the \$900 offer before anyone reveals a type. A small class can trade differently from this benchmark, which is why the class tally records refusals as well as sales.
+In class you will play this market twice. In the public round each seller shows the laptop's type. Before the concealed round, every card is collected, the whole balanced set is privately shuffled, and each seller receives a fresh card face down. A seller's new type therefore tells no one anything about the first round. Every seller records a response to the \$900 offer before anyone reveals a type. A small class can trade differently from this benchmark, which is why the class tally records refusals as well as sales.
 
 ### Would an inspection help?
 
-Suppose a trusted inspector can perfectly verify condition for \$50, paid by the buyer. The scooter proves reliable and sells for \$1,100. The buyer receives something worth \$1,200 and pays \$1,150 in total, a gain of \$50. The seller receives \$1,100 for a scooter worth \$1,000 to them, a gain of \$100. Together they gain \$150, the \$200 surplus less the fee. Inspection can restore that trade.
+Suppose a trusted inspector can perfectly verify condition for \$50, paid by the buyer. The laptop proves reliable and sells for \$1,100. The buyer receives something worth \$1,200 and pays \$1,150 in total, a gain of \$50. The seller receives \$1,100 for a laptop worth \$1,000 to them, a gain of \$100. Together they gain \$150, the \$200 surplus less the fee. Inspection can restore that trade.
 
 The buyer pays the fee once the inspection occurs, whether or not a sale follows. A buyer who inspects and then walks away has lost the fee. A buyer who declines inspection in advance pays nothing. The fee is a cost of learning, incurred before the buyer knows what the inspection will show.
 
-The assumptions matter: the inspection is accurate, buyers trust it, the result cannot be forged, and the fee is small enough relative to the gains from trade. An inspection costing \$250 would exceed the \$200 total gains available from trading this reliable scooter.
+The assumptions matter: the inspection is accurate, buyers trust it, the result cannot be forged, and the fee is small enough relative to the gains from trade. An inspection costing \$250 would exceed the \$200 total gains available from trading this reliable laptop.
 
 Other arrangements can help: warranties, repeated dealings, reputation, legal remedies, or a seller retaining exposure to future failures. Each has costs and limitations. Accounting and auditing belong to this larger family of institutions that help people transact despite unequal information.
 
-## From scooters to financial reports
+## From used laptops to financial reports {#from-scooters-to-financial-reports}
 
-Campus Curb's founders are offering claims on a business rather than selling individual scooters. The information gap is more complicated, but a similar problem remains. If outsiders cannot distinguish an attractive opportunity from a weak one, they may offer terms that attractive firms refuse. Useful projects may fail to attract resources.
+Campus Curb's founders are offering claims on a business rather than selling used laptops. The information gap is more complicated, but a similar problem remains. If outsiders cannot distinguish an attractive opportunity from a weak one, they may offer terms that attractive firms refuse. Useful projects may fail to attract resources.
 
 A report organizes answers to recurring questions:
 
@@ -156,7 +156,7 @@ Your task is to interpret the comparison, not reproduce the statistical analysis
 ## Check your understanding
 
 1. A seller and buyer both know a battery has a 20% chance of failing. Is unequal information necessary for this uncertainty? What additional fact would create an asymmetry?
-2. Why is \$900 not a sustainable price at which both scooter types sell?
+2. Why is \$900 not a sustainable price at which both laptop types sell?
 3. Why might a lender want both cash-flow information and a list of unpaid obligations?
 4. Construct a numerical example of a balanced but false report.
 5. A report causes investors to offer Campus Curb less money. Does that establish that it was unhelpful?

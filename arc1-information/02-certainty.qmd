@@ -13,7 +13,7 @@ You should be able to calculate present value, prepare linked statements, separa
 
 <!-- company-context-start -->
 ::: {.callout-tip title="Optional practice"}
-The Week 2 class meetings use the Campus Curb asset in this chapter, so its numbers carry from one meeting to the next. For extra practice after Day 3, the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c02) scales the same model to a constructed EV charging installation. It is optional, not on Quiz 1, and adds no submission.
+The Week 2 class meetings use the Campus Curb asset in this chapter, so its numbers carry from one meeting to the next. For extra practice after Day 3, the [company appendix](../appendices/a04-tesla-rivian.qmd#company-c02) applies the same model to a made-up charging station for electric cars. It is optional, not on Quiz 1, and adds no submission.
 :::
 <!-- company-context-end -->
 ## Remove one difficulty before adding another

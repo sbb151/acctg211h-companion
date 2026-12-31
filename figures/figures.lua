@@ -5,7 +5,7 @@ function Div(div)
   if FORMAT:match('html') and div.classes:includes('companion-figure') then
     quarto.doc.add_html_dependency({
       name = 'companion-figures',
-      version = '1.4.0',
+      version = '1.4.1',
       scripts = {{path = 'companion-figures.js', afterBody = true}},
       stylesheets = {'companion-figures.css'}
     })

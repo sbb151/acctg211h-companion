@@ -82,12 +82,14 @@
   // A horizontal arrow with its tip at x2
   const arrow = (x1, x2, y, stroke) => { const d = Math.sign(x2 - x1); return s('g', {}, [line(x1, y, x2 - d * 9, y, stroke, 4), s('path', { d: `M${x2} ${y}l${-d * 12} -7.5v15z`, fill: stroke })]); };
 
-  // One scooter. A broken one carries a cross, and one that has left the market is dashed.
-  const scooter = (x, y, k, broken, gone) => {
-    const ink = 'var(--cf-ink)', g = s('g', { transform: `translate(${x} ${y}) scale(${k})`, fill: 'none', stroke: ink, 'stroke-width': 2.4, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+  // Small line drawings, 28 units wide
+  const icon = (x, y, k, kids) => s('g', { transform: `translate(${x} ${y}) scale(${k})`, fill: 'none', stroke: 'var(--cf-ink)', 'stroke-width': 2.4, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, kids);
+  const scooter = (x, y, k) => icon(x, y, k, [s('circle', { cx: 5, cy: 23, r: 3.6 }), s('circle', { cx: 23, cy: 23, r: 3.6 }), s('path', { d: 'M8.600 23H19.400L15.500 4M11.500 4H18' })]);
+  // One laptop. A broken one carries a cross, and one that has left the market is dashed.
+  const laptop = (x, y, k, broken, gone) => {
+    const g = icon(x, y, k, [s('path', { d: 'M5 3H23V18H5ZM5 18L1.500 24.500H26.500L23 18' })]);
     if (gone) put(g, { opacity: 0.35, 'stroke-dasharray': '1.500 4' });
-    g.append(s('circle', { cx: 5, cy: 23, r: 3.6 }), s('circle', { cx: 23, cy: 23, r: 3.6 }), s('path', { d: 'M8.600 23H19.400L15.500 4M11.500 4H18' }));
-    if (broken) g.append(s('path', { d: 'M2 7l7 7M9 7l-7 7', stroke: 'var(--cf-ask)', 'stroke-dasharray': 'none' }));
+    if (broken) g.append(s('path', { d: 'M10.500 7l7 7M17.500 7l-7 7', stroke: 'var(--cf-ask)' }));
     return g;
   };
 
@@ -178,7 +180,7 @@
   // Chapter 11: Summit Sound Festival. The cost terms hold from zero through 12,000 attendees.
   const CONTRACTS = { A: { fixed: 450000, unit: 125 - 15 }, B: { fixed: 150000, unit: 125 - 45 } };
   const contract = (name, q) => { const c = CONTRACTS[name]; return { fixed: c.fixed, unit: c.unit, profit: q * c.unit - c.fixed, even: Math.ceil(c.fixed / c.unit) }; };
-  // Lake Service, in millions: 8 and 7 before shared costs of 4. Step 0 has no charge, 1 uses revenue and 2 uses floor space.
+  // Lake Printing, in millions: 8 and 7 before shared costs of 4. Step 0 has no charge, 1 uses revenue and 2 uses floor space.
   const allocation = (step) => {
     const share = [0, 60, 25][step], a = 4 * share / 100, b = step ? 4 - a : 0;
     return { a: { share, charge: a, profit: 8 - a }, b: { share: step ? 100 - share : 0, charge: b, profit: 7 - b }, all: { charge: 4, profit: 8 + 7 - 4 } };
@@ -276,13 +278,13 @@
     + 'Hidden information: founders know the batteries are damaged, and investors cannot see it. Before the deal, this can lead to adverse selection. '
     + 'Hidden action: founders choose whether to skip maintenance, and investors cannot see the choice. After the deal, this can lead to moral hazard.';
 
-  // ---------- the scooter market ----------
+  // ---------- the used-laptop market ----------
   FIGURES.lemons = (root) => {
     let share = 0.5, step = STATIC ? 1 : 0, W = 0;
     const N = 20;
     const plot = h('div', { class: 'cf-plot' }), say = h('p', { class: 'cf-say', 'aria-live': 'polite' }), data = dataBox();
     const mix = slider({
-      label: 'Reliable share of the scooters', min: 10, max: 90, step: 5, value: 50,
+      label: 'Reliable share of the laptops', min: 10, max: 90, step: 5, value: 50,
       format: (v) => v + '%', change: (v) => { share = v / 100; draw(W); },
     });
     root.append(
@@ -298,21 +300,21 @@
       const poolRows = N / perRow, top = 26 + poolRows * rowH + 14;
       const x0 = wide ? 122 : 12, x1 = W - (wide ? 24 : 16), X = (v) => x0 + (v - 350) / 900 * (x1 - x0);
       const bandY = top + 74, bandGap = wide ? 82 : 104, axisY = bandY + bandGap + 58, H = axisY + 46;
-      const label = `Of ${N} scooters, ${nRel} are reliable and ${N - nRel} need repairs. Buyers ${step === 2 ? 'would now pay' : 'offer'} ${usd(price)}. `
-        + `Reliable owners need at least $1,000; owners of scooters that need repairs need at least $400.`;
+      const label = `Of ${N} laptops, ${nRel} are reliable and ${N - nRel} need repairs. Buyers ${step === 2 ? 'would now pay' : 'offer'} ${usd(price)}. `
+        + `Reliable owners need at least $1,000; owners of laptops that need repairs need at least $400.`;
       const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': label });
 
-      // the pool of scooters
+      // the pool of laptops
       svg.append(text(0, 15, left ? `Still offered: ${N - nRel} that need repairs` : `Offered for sale: ${nRel} reliable, ${N - nRel} that need repairs`, 'cf-strong'));
       for (let i = 0; i < N; i++) {
         const c = i % perRow, r = Math.floor(i / perRow);
-        svg.append(scooter(c * cell, 24 + r * rowH, k, i >= nRel, left && i < nRel));
+        svg.append(laptop(c * cell, 24 + r * rowH, k, i >= nRel, left && i < nRel));
       }
 
       // the price axis
       const ticks = [400, 600, 800, 1000, 1200];
       ticks.forEach((v) => svg.append(line(X(v), bandY - 30, X(v), axisY, 'var(--cf-grid)', 1), text(X(v), axisY + 20, usd(v), 'cf-tick', 'middle')));
-      svg.append(line(x0, axisY, x1, axisY, 'var(--cf-line)', 1), text(x1, axisY + 42, 'Price of one scooter', 'cf-tick', 'end'));
+      svg.append(line(x0, axisY, x1, axisY, 'var(--cf-line)', 1), text(x1, axisY + 42, 'Price of one laptop', 'cf-tick', 'end'));
 
       // the offer
       const px = X(price), above = top + 22;
@@ -339,17 +341,17 @@
         svg.append(line(a, y, b, y, 'var(--cf-ask)', 2), line(b, y - 5, b, y + 5, 'var(--cf-ask)', 2), text(b + 8, y + 5, usd(1000 - price) + ' too low', '', 'start'));
       }
 
-      plot.replaceChildren(legend([['', 'var(--cf-ask)', 'Least the owner will accept'], ['', 'var(--cf-value)', 'Most a buyer would pay if the type were known'], ['cf-bar', 'var(--cf-value)', step === 2 ? 'What buyers will pay for an unknown scooter' : 'Offer for an unknown scooter']]), svg);
+      plot.replaceChildren(legend([['', 'var(--cf-ask)', 'Least the owner will accept'], ['', 'var(--cf-value)', 'Most a buyer would pay if the type were known'], ['cf-bar', 'var(--cf-value)', step === 2 ? 'What buyers will pay for an unknown laptop' : 'Offer for an unknown laptop']]), svg);
 
       const pct = Math.round(share * 100), avg = usd(m.average);
       say.textContent = [
-        `Buyers cannot tell the types apart, so they value a scooter at the average of the pool: ${pct}% × $1,200 + ${100 - pct}% × $600 = ${avg}.`,
+        `Buyers cannot tell the types apart, so they value a laptop at the average of the pool: ${pct}% × $1,200 + ${100 - pct}% × $600 = ${avg}.`,
         m.stays ? `Every owner accepts. ${avg} is at least the $1,000 that a reliable owner needs, so the pool does not change.`
-          : `Owners of scooters that need repairs accept. Reliable owners need $1,000, so they refuse ${avg} and withdraw.`,
+          : `Owners of laptops that need repairs accept. Reliable owners need $1,000, so they refuse ${avg} and withdraw.`,
         m.stays ? `No owner withdrew, so the average still describes the pool. Buyers can offer up to ${avg}, and both types trade. Hidden information does not stop every market.`
-          : `Only scooters that need repairs remain, so buyers will pay at most $600. The ${avg} average described a pool that no longer exists. Each reliable scooter that goes unsold loses a possible gain of $200.`,
+          : `Only laptops that need repairs remain, so buyers will pay at most $600. The ${avg} average described a pool that no longer exists. Each reliable laptop that goes unsold loses a possible gain of $200.`,
       ][step];
-      data.set(table(['Type', 'Scooters in the first pool', 'Least the owner accepts', 'Most a buyer pays if type is known', `Response to ${avg}`], [
+      data.set(table(['Type', 'Laptops in the first pool', 'Least the owner accepts', 'Most a buyer pays if type is known', `Response to ${avg}`], [
         ['Reliable', String(nRel), '$1,000', '$1,200', m.stays ? 'Accept' : 'Refuse'], ['Needs repairs', String(N - nRel), '$400', '$600', 'Accept']]));
     };
     return draw;

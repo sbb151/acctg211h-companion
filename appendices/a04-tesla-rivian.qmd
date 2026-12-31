@@ -6,7 +6,7 @@ description: "Where each company source appears in the course, the selected Rivi
 
 Each class meeting that uses a real company draws on one dated public source tied to one decision. This appendix lists those sources in one place, keeps the one Rivian application the course uses in class, and collects optional practice prompts about two electric-vehicle (EV) makers, Tesla and Rivian. The instructor selects company applications within existing class time. They add no full annual-report reading, no new submission, and no facts to memorize for an exam.
 
-**Evidence rule.** Keep three kinds of number apart. **Reported** figures come from a company's filing or release, with its date and units. **Constructed** examples supply teaching assumptions, not any company's actual forecasts, contracts, unit costs or employee behavior. **Research** findings come from published studies and describe their samples. Campus Curb and the other constructed cases remain the small models used to learn mechanics; keep their balances separate from company observations.
+**Evidence rule.** Keep three kinds of number apart. **Reported** figures come from a company's filing or release, with its date and units. **Constructed** examples are made up. They supply teaching assumptions, not any company's actual forecasts, contracts, unit costs or employee behavior. **Research** findings come from published studies and describe their samples. Campus Curb and the other constructed cases remain the small models used to learn mechanics; keep their balances separate from company observations.
 
 ## Company sources by meeting {#company-sources-by-meeting}
 
@@ -25,7 +25,7 @@ Each class meeting that uses a real company draws on one dated public source tie
 | Day 27 (Ch. 14) | **One dated company fact:** Supplied in class | Test a climate-disclosure argument after both teams conclude | In class |
 | Day 28 (Ch. 14) | **Facebook and WhatsApp:** [2014 Form 10-K, Note 2](https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm) | Use a preliminary acquisition-date allocation in the goodwill debate | Common brief |
 | Day 29 (Ch. 14) | **Salesforce:** [Fiscal 2026 results](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Fourth-Quarter-Fiscal-2026-Results/) | Compare a public non-GAAP reconciliation with a board's internal measure | Common brief |
-| Day 30 (Ch. 14) | **Fictional plant** (common brief p. 4) | Compare bonus reductions with and without the price variance | Common brief (constructed) |
+| Day 30 (Ch. 14) | **Blue Door Pizza:** A made-up company (common brief p. 4) | Compare bonus reductions with and without the price variance | Common brief (constructed) |
 | Weeks 10–15 (Ch. 10, 14) | **12 retailers:** Supplied panel, enrolled course only | Compare two earnings benchmarks in the group project | Project |
 
 Days 3–5 and 7–8 deliberately use constructed enterprises so that one assumption can change at a time; a public company's many moving inputs would hide those comparisons. Day 10 uses the constructed Campus Curb operating case, and Days 11–12, 14, 16, 18, 20–21, 24–26 use constructed cases or published research tables.
@@ -51,7 +51,7 @@ Use consolidated net income when comparing with consolidated CFO. Common-stockho
 
 This is the one EV application the course uses in class, at the start of Day 22 with @sec-decentralization. Rivian moves from a gross loss of 1,200 in 2024 to gross profit of 144 in 2025 while reporting operating losses in both years. Compute the gross-profit change and reconcile 2025 gross profit to the operating loss using operating expenses of 3,729. Source: Rivian Form 10-K, printed p. 75.
 
-Self-check: gross profit improves by 1,344; 144 minus 3,729 equals (3,585). These are reported totals. Neither gross profit nor two years of revenue and operating income supplies the fixed/variable cost split needed for contribution-margin analysis; that split is not reported. Use the constructed festival case for the mechanics, then identify the missing company information.
+Self-check: gross profit improves by 1,344; 144 minus 3,729 equals (3,585). These are reported totals. Neither gross profit nor two years of revenue and operating income supplies the fixed/variable cost split needed for contribution-margin analysis; that split is not reported. Use the made-up Summit Sound Festival for the mechanics, then identify the missing company information.
 
 ## Company questions for Chapters 8–10 {#company-c08}
 
@@ -63,29 +63,29 @@ The chapters' own company callouts carry these questions. They replace the EV pr
 
 ## Optional EV practice prompts
 
-These prompts transfer each chapter's ideas to the two EV makers on the source card. They are optional, take two to five minutes, and are not assessed. Prompts labeled **constructed** make no claim about either company's actual decisions, contracts or people.
+These prompts apply each chapter's ideas to the two EV makers on the source card. They are optional, take two to five minutes, and are not assessed. Prompts labeled **made up** supply numbers or roles that we invented. They make no claim about either company's actual decisions, contracts or people.
 
 ### Chapter 1: Who needs information? {#company-c01}
 
 Imagine applying to work for Tesla or supplying parts to Rivian. What report would change your decision? Identify one question about resources, one about obligations, and one about how management uses entrusted resources.
 
-**Constructed used-EV transfer:** a seller knows a used Tesla's battery condition and the buyer does not. Explain hidden information and selection. A future maintenance choice that a customer cannot observe instead involves hidden action. These hypothetical roles make no allegation about Tesla, Rivian, or a particular seller.
+**Made up, a used car:** a seller knows a used Tesla's battery condition and the buyer does not. Explain hidden information and selection. A future maintenance choice that a customer cannot observe instead involves hidden action. These hypothetical roles make no allegation about Tesla, Rivian, or a particular seller.
 
 ### Chapter 2: Model value and reported assets {#company-c02}
 
-Optional practice after Day 3. **Constructed:** a charging installation costs its model present value and pays 60 at each of two year-ends, then expires. Cash flows are certain, the rate is 10%, and every receipt is distributed. Compute opening value, value immediately after the first distribution, and first-year economic income. Explain why this does not prescribe either company's GAAP balance-sheet value.
+Optional practice after Day 3. **Made up:** suppose you buy a charging station for electric cars. After its costs, it brings you 60 at each of two year-ends, and then it is worn out. The cash flows are certain, the rate is 10%, and every receipt goes straight to you. You pay exactly what those receipts are worth today. Compute opening value, value immediately after the first distribution, and first-year economic income. Explain why this does not prescribe either company's GAAP balance-sheet value.
 
 Self-check: opening value 104.13; remaining value 54.55; income 10.41. The first receipt includes both return of capital and income.
 
 ### Chapter 3: News and uncertainty {#company-c03}
 
-Optional practice after Day 6. **Constructed continuation:** the installation still pays 60 in year 1. Year-2 cash is now 80 or 40 with equal probabilities; everyone initially knows these probabilities. The state is learned at the end of year 1, just after the first distribution. Compare the two end-year-1 values and economic incomes. Does uncertainty by itself establish that someone has private information?
+Optional practice after Day 6. **Made up, the same charging station:** it still pays 60 in year 1. Year-2 cash is now 80 or 40 with equal probabilities; everyone initially knows these probabilities. The state is learned at the end of year 1, just after the first distribution. Compare the two end-year-1 values and economic incomes. Does uncertainty by itself establish that someone has private information?
 
 Self-check: values 72.73/36.36; incomes 28.60/(7.77); expected income 10.41. These are teaching cash flows, not Tesla or Rivian guidance.
 
 ### Chapter 4: Reports and incentives {#company-c04}
 
-**Constructed:** an EV service manager receives a bonus for completed jobs. Identify a potentially hidden action, a noisy outcome, and a verification method. Compare completed jobs with a measure that also considers verified repair quality. What behavior could the added measure distort? The exercise does not describe an actual company's compensation plan.
+**Made up:** suppose you own a service center that repairs electric cars. Its manager receives a bonus for completed jobs. Identify a potentially hidden action, a noisy outcome, and a verification method. Compare completed jobs with a measure that also considers verified repair quality. What behavior could the added measure distort? The exercise does not describe an actual company's compensation plan.
 
 ### Chapter 5: What does a statement measure? {#company-c05}
 
@@ -93,21 +93,21 @@ Use the source card to locate a stock measured at a date and a flow measured ove
 
 ### Chapter 6: News requires expectations {#company-c06}
 
-Tesla's annual revenue changes in the source card do not by themselves identify an earnings surprise or an abnormal stock return. What expectation, release timestamp, market comparison, and competing news would an announcement analysis need? Lab 1's returns are constructed; do not describe them as Tesla observations.
+Tesla's annual revenue changes in the source card do not by themselves identify an earnings surprise or an abnormal stock return. What expectation, release timestamp, market comparison, and competing news would an announcement analysis need? Lab 1's returns are made up; do not describe them as Tesla observations.
 
 ### Chapter 7: Earnings and operating cash {#company-c07}
 
-For 2025, compute **CFO minus consolidated net income** for each company. Find at least one reconciliation category in the indicated cash-flow statement. Explain why the gap alone is not a measure of fraud or discretionary accruals. Explain why negative net income and less-negative CFO can coexist.
+For 2025, compute **CFO minus consolidated net income** for each company. Find at least one reconciliation category in the indicated cash-flow statement. Explain why the gap alone is not a measure of fraud or of changes that a manager chose. Explain why negative net income and less-negative CFO can coexist.
 
 Self-check: Tesla 10,892; Rivian 2,847. The full reconciliations include noncash adjustments and operating-asset/liability changes. No single adjustment should be assumed to explain the entire gap. These two-company observations do not reproduce Sloan's sample, earnings measure, or return test.
 
 ### Chapter 12: Evaluate a manager's choices {#company-c12}
 
-**Constructed:** an EV service center is judged on jobs completed, cost, repair quality, and operating capital. Use the chapter's matched ROI/RI and variance examples to ask what the manager controls and what demand, parts quality, or equipment condition also affects. Name an independent check and a potential unintended response. A variance is a reason to investigate, not proof of low effort.
+**Made up:** your service center from Chapter 4 is judged on jobs completed, cost, repair quality, and operating capital. Use the chapter's matched ROI/RI and variance examples to ask what the manager controls and what demand, parts quality, or equipment condition also affects. Name an independent check and a potential unintended response. A variance is a reason to investigate, not proof of low effort.
 
 ### Chapter 13: Investment requires incremental cash flows {#company-c13}
 
-**Constructed:** Tesla or Rivian is considering a charging, service, or manufacturing project. Use the chapter's supplied cash flows and discount rate, not invented company forecasts. State the alternative, timing, opportunity costs, and information that a project sponsor might privately hold. Keep the same underlying states and costs when valuing flexibility. Growth, expenditure, or a prominent product announcement alone does not establish positive NPV.
+**Made up:** suppose Tesla or Rivian is considering a charging, service, or manufacturing project. Use the chapter's supplied cash flows and discount rate, not invented company forecasts. State the alternative, timing, opportunity costs, and information that a project sponsor might privately hold. Keep the same underlying states and costs when valuing flexibility. Growth, expenditure, or a prominent product announcement alone does not establish positive NPV.
 
 ### Chapter 14: Familiar firms, precise policy claims {#company-c14}
 

@@ -9,7 +9,7 @@ description: "Local knowledge, delegated decisions, contribution margin and the 
 
 Read through **What cost information can establish** and work the examples. The final extension is optional. Week 11 questions 1–3 are due before Tuesday March 30; 4–5 before Thursday April 1. Read Hayek (1945), **Sections III–IV only**, through Canvas. Drills **2–5 and 7–8** are due Sunday April 4, 2027, 11:59 p.m. Eastern; 1 and 6 are optional. This chapter is in Quiz 4. The supplied-data project proposal is due March 30 before 9:05 a.m. Eastern; keep your dated prediction and sensitivity rule as submitted. Its separate brief and files are available from Week 10. No new individual lab is assigned.
 
-The Lake Service figures and the Summit Sound Festival below are the same constructed cases used in class on March 30 and April 1. Their worked base cases are retrieval. The class adds facts that are not in this chapter.
+The Lake Printing figures and the Summit Sound Festival below are the same constructed cases used in class on March 30 and April 1. Their worked base cases are retrieval. The class adds facts that are not in this chapter.
 :::
 
 <!-- company-context-start -->
@@ -20,11 +20,11 @@ Day 22 opens with one page of Rivian's fiscal 2025 Form 10-K (p. 75), discussed 
 
 ## Who should decide?
 
-Lake Service, a constructed business, runs two EV repair shops, A and B. It describes no actual company's delegation policy. Each shop's manager knows its service queues, staffing, and parts delays; headquarters sees capital needs and purchasing opportunities across both shops. Who should schedule shifts, hire staff, approve suppliers, and authorize a new facility?
+Lake Printing is a made-up company that prints custom T-shirts, mostly for student clubs. It has two shops, A and B, and each fills small online orders from many campuses. The case describes no actual company's delegation policy. Each shop's manager knows its waiting orders, staffing, and supply delays; headquarters sees capital needs and purchasing opportunities across both shops. Who should schedule shifts, hire staff, approve suppliers, and authorize a new facility?
 
 @hayek1945 emphasizes knowledge of particular circumstances held by people close to the activity. Moving every decision to the center can discard that information or require costly communication. Delegation lets the local manager act on it. Delegation also gives someone with their own preferences discretion over the organization's resources. A manager might prefer convenient hours, an oversized staff or a project that expands their role.
 
-The choice depends on both **information and incentives**. One arrangement lets a shop manager adapt opening hours within a budget, coordinates repair-quality procedures across both shops, and has the center evaluate a large capital investment using local forecasts and independent evidence. No single organizational level must own every decision. The same reasoning applies to charities, hospital departments and university colleges.
+The choice depends on both **information and incentives**. One arrangement lets a shop manager adapt opening hours within a budget, coordinates print-quality procedures across both shops, and has the center evaluate a large capital investment using local forecasts and independent evidence. No single organizational level must own every decision. The same reasoning applies to charities, hospital departments and university colleges.
 
 Internal accounting helps the manager choose and helps others evaluate that choice. These uses can conflict. A cost allocated for performance reporting need not be avoidable when making a particular decision.
 
@@ -55,7 +55,7 @@ Contribution margin pays for fixed costs and then contributes to operating incom
 
 ## A complete contribution-margin example
 
-Lake Service's shop A charges $40 per job, incurs $25 variable cost per job and has $120,000 of fixed cost per month. Each month it handles 11,000 jobs:
+At Lake Printing, a job is one customer's order, often for two shirts. Shop A charges $40 per job, incurs $25 variable cost per job (e.g., shirts and ink) and has $120,000 of fixed cost per month. Each month it handles 11,000 jobs:
 
 | Item | Calculation | Dollars |
 |---|---|---:|
@@ -97,7 +97,7 @@ Operating leverage gives the same percentages as a check. At 12,000 attendees A'
 
 ## Allocation changes the reported comparison
 
-Return to Lake Service and use separate annual figures for all services at both shops. Before shared costs, shop A earns $8 million and shop B earns $7 million, each after its own traceable fixed costs. They share $4 million of headquarters overhead. A generates 60% of revenue but occupies only 25% of the floor space.
+Return to Lake Printing for a separate and larger case. These annual figures do not come from the monthly ones. Before shared costs, shop A earns $8 million and shop B earns $7 million, each after its own traceable fixed costs. They share $4 million of headquarters overhead. A generates 60% of revenue but occupies only 25% of the floor space.
 
 | Allocation | A overhead | B overhead | A profit | B profit |
 |---|---:|---:|---:|---:|
@@ -108,10 +108,10 @@ All figures are millions. Total profit remains **11 million**. The base changes 
 
 ::: {#fig-allocation}
 ::: {.companion-figure data-figure="allocation"}
-![](../figures/static/allocation.png){fig-alt="Bars for two shops and the company under two allocation bases, in millions. By revenue, Shop A is charged $2.4 and reports $5.6 of profit, and Shop B is charged $1.6 and reports $5.4. By floor space, Shop A is charged $1.0 and reports $7.0, and Shop B is charged $3.0 and reports $4.0. The company has $11.0 of profit after $4.0 of overhead both times."}
+![](../figures/static/allocation.png){fig-alt="Bars for Lake Printing's two shops and the whole company under two allocation bases, in millions. By revenue, Shop A is charged $2.4 and reports $5.6 of profit, and Shop B is charged $1.6 and reports $5.4. By floor space, Shop A is charged $1.0 and reports $7.0, and Shop B is charged $3.0 and reports $4.0. The company has $11.0 of profit after $4.0 of overhead both times."}
 :::
 
-Annual profit of the two shops and the company, with \$4 million of headquarters overhead. The allocation base changes how each shop's bar is split. The company's bar stays the same.
+Annual profit of Lake Printing's two shops and the whole company, with \$4 million of headquarters overhead. The allocation base changes how each shop's bar is split. The company's bar stays the same.
 :::
 
 If a division appears unprofitable after allocation, closing it creates value only if the revenue and avoidable costs lost support that conclusion. Allocated corporate rent that continues after closure is not saved. Ask what changes, over what period, and who controls it.
