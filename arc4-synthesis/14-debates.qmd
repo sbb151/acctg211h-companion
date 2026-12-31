@@ -52,7 +52,7 @@ Compare delayed recognition with estimation uncertainty, managerial discretion, 
 
 **April 27. Resolved: Boards should exclude expense for equity-classified employee service awards from their primary annual operating-performance measure.**
 
-Use §10.3 for the method. Apply it to the **Day 19 award** on p. 13 of the Days 11–20 workbook. Recognize the fixed grant-date value of \$60,000 evenly over three years. Assume vesting with no forfeiture or modification. The motion concerns the board's **internal** primary measure; GAAP expense, EPS, taxes and the award contract stay fixed. For this exercise, assume operating profit is \$100,000 after the annual charge. Keep this example separate from the Salesforce exhibit.
+Use §10.3 for the method. Apply it to the **Day 19 award**. Recognize the fixed grant-date value of \$60,000 evenly over three years. Assume vesting with no forfeiture or modification. The motion concerns the board's **internal** primary measure; GAAP expense, EPS, taxes and the award contract stay fixed. For this exercise, assume operating profit is \$100,000 after the annual charge. Keep this example separate from the Salesforce exhibit.
 
 Both sides must acknowledge that employee services have a cost even when payment is in shares. The affirmative can argue that a particular annual measure should separate compensation policy from operating execution, but must explain how the board will still evaluate pay choices and dilution (i.e., the reduction in existing owners' percentage interest). The negative can argue that exclusion rewards substitution toward stock pay or obscures resource use, but must consider who controlled each grant and when, and whether supplementary measures address a real comparison problem.
 
